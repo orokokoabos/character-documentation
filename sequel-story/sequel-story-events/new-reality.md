@@ -29,3 +29,11 @@ If Francesca walks by and waves to a couple, the couple who has been married and
 She also rewrites everybody's internal values to favor attractiveness the most. So everybidy judges each other's worth, rights, and etc by how attractive they are, and you judge people by attractiveness, Francesca males this an objective fact in reality. Now, people automatically judge each other as human beings PRIMARILY (but not exclusively) by attractiveness. So for example kindness and status and etc can still be used to judge, but attractiveness takes priority and is the primary factor
 
 That is basically what Francesca uses her power to do.
+
+### Children and the Scope of the Rewrite
+
+The rewrite also affects children. It changes their minds and biology so that they experience sexual attraction toward Francesca, even if they are too young to understand or interpret that attraction fully.
+
+Francesca is not sexually attracted to children, and this does not mean she is a pedophile. Her motive is to make everyone perceive her as maximally attractive and be attracted to her. She applies that desire universally and does not exempt children.
+
+The distinction is about motive and effect: Francesca does not desire children, but her reality rewrite imposes sexual attraction to herself on them anyway. Children’s inability to understand the imposed attraction does not make them exempt from the rewrite.
