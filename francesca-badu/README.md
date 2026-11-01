@@ -40,3 +40,16 @@ This is her relevance during the story, she is mostly not important to the story
 This folder in the repo is focused on documenting this Badu character, not because she is a main character or important to the story, she isn't important (except around the end), we just simply are choosing to document this character because we find her interesting, not because the story revolves around her, it doesn't at all. So do not think "there is so much information about Francesca and not a lot of info about any other character, therefore Francesca must be a very important character / main character", because she's not, we are simply talking about her because we want too, which is why it seems like she has so much information, but 99% of other characters have more information than her, it's just that we haven't typed it out or given it to you (reader), because the purpose of this repo is to talk about Francesca, not any other character.
 
 [Power Ranks](../power-ranks.md) helps you understand how we rank the powers of characters.
+
+
+## Perfection and Concealment
+
+Francesca is intentionally written as perfect: the best of the best, including in her ability to conceal her true intentions and inner psychology.
+
+The audience is not supposed to figure out what Francesca is really thinking while experiencing the story. Her actual motives and private character are meant to remain unreadable from the audience's perspective. If readers can reliably identify her true intentions from what the story shows, then either Francesca has failed to conceal them or the story has allowed her to fail in a way that undermines her intended perfection. In that sense, a failure to hide her intentions would mean she was not perfect.
+
+This does not mean that the audience is supposed to receive no information about Francesca. They can observe her actions, dialogue, public image, relationships, and consequences. The distinction is that observing those things is not supposed to give them reliable access to her private thoughts or reveal the full person behind her presentation.
+
+Scenes in which Francesca appears to struggle or face difficulty are for dramatic effect. They do not establish that she is genuinely inferior, outclassed, or incapable of succeeding. The story can create tension around her without overturning the premise that she is perfect.
+
+The psychology documentation has a different purpose. It is written after the story experience to tell the reader directly what Francesca was thinking and what she was actually like—precisely because the reader was not supposed to figure it out from the story. Its explicit explanations are intentional: they provide the authorial account of a character whose perfection includes keeping that account hidden during the narrative.
