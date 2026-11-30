@@ -6,4 +6,4 @@ He promises to succeed within the Vanguard and return to her. A later Vanguard a
 
 Moyn dies among the bodies of the Vanguard members he regards as siblings, before the bunker infiltration. He has a dedicated internal farewell to the woman he promised to return to. The exact monologue and the eye close-up, sunset silhouette, unseen strike, and delayed fall are preserved in [the Crimson Vanguard account](../arcs/crimson-vanguard.md#moyns-death--before-the-disguise). These words are never spoken to his loved one.
 
-His death ends the anticipated reunion. He is an established protagonist from earlier arcs, not a character introduced only to die in Francesca's fight. The woman's name and what happens to her afterward have not been supplied.
+His death ends the anticipated reunion. He is an established protagonist from earlier arcs, not a character introduced only to die in Francesca's fight. 
