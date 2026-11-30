@@ -20,7 +20,7 @@ She simultaneously infers the likely meanings of philosophical terms she has pre
 
 She constructs, compares, challenges, and refines these arguments within the same brief interval.
 
-She arrives at a fallibilist, metaethically agnostic position, provisionally finding mind-dependent explanations more plausible without treating that preference as a demonstrated truth.
+She arrives at a fallibilist, metaethically agnostic position, provisionally finding mind-dependent explanations more plausible without treating that preference as a demonstrated truth. Mind-dependent morality is a personal emotional preference, that is not what she reasons to logically, it is just preference / her feelings, not her logic. 
 
 After completing this analysis, she disagrees with Leon's claim that purging demi-humans constitutes a moral obligation.
 
