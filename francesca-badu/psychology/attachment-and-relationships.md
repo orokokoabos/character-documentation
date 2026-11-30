@@ -150,6 +150,8 @@ After dismissal, Pheme treats her former Navy identity as emotionally separate f
 
 After being sealed, Francesca recognizes from Leon's questions, tone, and behavior that his emotional stability depends heavily on her. He confirms that he feels like nothing without her. She then repeatedly combines comforting embraces and declarations of love with claims that he is worthless if he stops fighting, has no other purpose, and will lose her attention and contact if he gives up. Their meetings can take place in a shared space experienced as real, without her body leaving the seal.
 
+This pattern recurs every few days during her imprisonment: Leon repeatedly says he does not want to continue, and Francesca repeatedly pressures him to keep going. His doubts persist despite her previous interventions; she has to reinforce his continuation numerous times.
+
 In this specific interaction, her apparent concern serves to keep him fighting. She is content with her own situation but is curious about his continued resistance and wants an impressive last stand that makes people remember her. She can tell him he will probably lose while still insisting that he continue for her. These declarations of love do not establish genuine romantic attachment to Leon; they are distinct from the capacity for genuine attachment discussed elsewhere in this file.
 
 Before his death, she reminds him of her prediction that his regime will lose and asks why he keeps fighting. His final declaration of love for her and humanity follows that question. See [Leon's dependence and the last stand](../../other-characters/leon/leon-introduction.md#leons-dependence-and-francescas-conditional-comfort) for the complete supplied sequence.
