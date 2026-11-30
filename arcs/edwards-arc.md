@@ -50,9 +50,9 @@ A large gate surrounds the base's departure route. They cannot simply sail strai
 
 Once they have started sailing, Francesca calls out from the base that the journey will take about **one hour and ten minutes**. They shout back, asking why she did not tell them earlier.
 
-She explains that she needed to see how fast they walked and how fast the boat traveled. The identical boat model alone did not supply those observations. Her estimate follows what she watches them actually do; the scene does not portray her as knowing their chosen pace before she sees it.
+She explains that she needed to see how fast they walked and how fast the boat traveled, and calculate the waves, the wind, too. The identical boat model alone did not supply those observations. Her estimate follows what she watches them actually do; the scene does not portray her as knowing their chosen pace before she sees it.
 
-The exchange is brief and takes place during Edward's preparations and departure. It shows her observational reasoning in an ordinary interaction without turning her into a member of his crew or involving her in the relief mission. The dialogue above records the supplied meaning rather than establishing a polished verbatim script. Its exact position relative to the arc's other missions has not been fixed in these notes.
+Her calculation was correct and they arrived on time like she said.
 
 ## Francesca's Trafficking Mission and the Imprisoned Children
 
@@ -78,7 +78,7 @@ She returns and kills them to eliminate that possibility.
 
 She could recognize alternatives such as returning to rescue them and explaining her earlier departure, but those alternatives would leave witnesses who could still describe what they saw. Under this incident's established circumstances, she chooses to eliminate that uncertainty.
 
-The full explanation of her selective attention, concern for reputation, emotional indifference, and the investigative circumstances is in [The Ant Analogy — The Imprisoned Children](../francesca-badu/psychology/the-ant-analogy.md#example-the-imprisoned-children). This is an actual story event, distinct from the hypothetical scenarios in that document.
+The full explanation of her selective attention, concern for reputation, emotional indifference, and the investigative circumstances is in [The Ant Analogy — The Imprisoned Children](../francesca-badu/psychology/the-ant-analogy.md). This is an actual story event, distinct from the hypothetical scenarios in that document.
 
 ### Presentation of the Cell Scene
 
