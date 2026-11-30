@@ -333,6 +333,8 @@ Their contact is not limited to a voice directly in Leon's head. They can also m
 
 On numerous occasions when Leon breaks down or says he no longer wants to continue, Francesca meets him in that space and hugs him. She tells him, “I love you,” and urges him to continue for her as well. In these exchanges, she performs concern to keep him going; her statements are not evidence that she shares his cause or genuinely needs his victory.
 
+This is a recurring pattern throughout this period, not a single crisis. Every few days, Leon again says that he does not want to keep doing this and wants to stop. Francesca repeatedly responds by insisting that he keep going, renewing the pressure and conditional comfort described above.
+
 The comfort is paired with pressure. She tells him that continuing is his life's purpose, that he has nothing else, and that stopping would make him worthless. Arrest and possible execution become part of the picture of a future without the campaign. This is the constricted future she reinforces for him, not an objective claim that he has no other possible purpose.
 
 She also threatens to stop looking at him, stop talking to him, and no longer be there for him if he gives up. Even when he explicitly says he does not want to do this anymore, she insists that he must continue. The affection and reassurance therefore come with a condition: he must keep fighting to retain the contact on which he now depends.
