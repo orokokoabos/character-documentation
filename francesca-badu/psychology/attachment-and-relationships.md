@@ -145,3 +145,11 @@ Her parents remain alive during the final period of the main story. They know ab
 ### Why the TTC Grudge Does Not Prevent the Later Relationship
 
 After dismissal, Pheme treats her former Navy identity as emotionally separate from the identity she now claims. Salore's embarrassment of Francesca no longer feels like a personal injury she must avenge. She has not forgotten his identity, nor forgiven him as a moral act. Their chance reunion occurs about one year after dismissal; she and Salore each read and respond to what the other appreciates, then begin traveling together. Salore remains unaware that Pheme is Sylvia's killer. See [the end of the Admiral arc](../../arcs/francesca-vs-assassin-syndicate.md#pheme-and-the-discarded-identity).
+
+## Leon After the Seal — Performed Love and Conditional Contact
+
+After being sealed, Francesca recognizes from Leon's questions, tone, and behavior that his emotional stability depends heavily on her. He confirms that he feels like nothing without her. She then repeatedly combines comforting embraces and declarations of love with claims that he is worthless if he stops fighting, has no other purpose, and will lose her attention and contact if he gives up. Their meetings can take place in a shared space experienced as real, without her body leaving the seal.
+
+In this specific interaction, her apparent concern serves to keep him fighting. She is content with her own situation but is curious about his continued resistance and wants an impressive last stand that makes people remember her. She can tell him he will probably lose while still insisting that he continue for her. These declarations of love do not establish genuine romantic attachment to Leon; they are distinct from the capacity for genuine attachment discussed elsewhere in this file.
+
+Before his death, she reminds him of her prediction that his regime will lose and asks why he keeps fighting. His final declaration of love for her and humanity follows that question. See [Leon's dependence and the last stand](../../other-characters/leon/leon-introduction.md#leons-dependence-and-francescas-conditional-comfort) for the complete supplied sequence.
