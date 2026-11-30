@@ -10,7 +10,7 @@ It introduces [Salore](../other-characters/salore/salore-introduction.md), the w
 
 The relationship developments are included in detail because the later catastrophe and Salore's connection to Pheme cannot be understood from the final fight alone.
 
-Descriptions of shots, cuts, music, and screen duration are **intended animation staging**, not a claim that the arc is already animated. Screen time and the fighters' subjective presentation must be distinguished from ordinary elapsed time in the setting.
+Descriptions of shots, cuts, music, and screen duration are **animation staging**, it's been animated already but this documentation TRIES to reconstruct what happens in the animation but in text instead.
 
 ## The Party Inherited From the Previous Arc
 
@@ -64,7 +64,7 @@ Salore finds Sylvia exceptionally attractive and wants her for himself.
 
 He considers himself much more attractive than Axios and regards that perceived advantage as a reason he deserves Sylvia instead. His unfavorable judgments of John and Axios reflect his vanity, not an objective ranking of their worth.
 
-Salore is canonically extraordinarily attractive, but that does not make his claimed entitlement valid.
+Salore is canonically extraordinarily attractive, but that does not make his claimed entitlement valid. (Salore is one of the most attractive people in the world canonically, just like Francesca).
 
 He joins the group. John is again present with the others during this period.
 
@@ -84,7 +84,7 @@ Nevertheless, Salore continues talking to Sylvia with precisely tailored charm, 
 
 ## Establishing Axios as the Protector
 
-Salore could complete the party's assignments himself. As a G-rank individual, he is overwhelmingly more powerful than the people around him and effectively the strongest person in the guild hall when he enters.
+Salore could complete the party's assignments himself. As a G-rank individual, he is overwhelmingly more powerful than the people around him and effectively the strongest person in the guild hall when he enters. In fact, he might be the strongest person on the entire continent of Southwest (if there's no other G rank currently on the continent). 
 
 He generally refrains from doing their work. His stated explanation is that they need to learn, develop, and overcome challenges themselves rather than having him solve everything.
 
@@ -124,8 +124,6 @@ Salore redirects the accusation. He claims that he allowed the party to work bec
 
 The women know Salore was capable of helping. **Sylvia nevertheless does not actively focus on that fact at this moment.** Repeated expectations, shock, and Salore's immediate emotional redirection keep her attention on Axios's failure and her own guilt.
 
-This is a manipulation of attention and responsibility, not evidence that Salore was unable to save John.
-
 ### Using John's Confidence Against Sylvia
 
 Salore speaks to Sylvia about the person she has lost.
@@ -144,8 +142,6 @@ Salore connects that guilt to leaving John for a supposedly better protector. Ax
 
 He urges her to leave Axios as the first step toward moving forward and offers himself as the person who will comfort her.
 
-These exchanges convey the supplied meaning; they are not all finalized verbatim dialogue.
-
 ### Taking Sylvia Away
 
 Salore helps Sylvia stand, gathers her into his arms, and leads her away while comforting her.
@@ -154,7 +150,7 @@ As he leaves, he looks back at Axios with an enormous, ugly grin. The intended m
 
 The expression is not an affectionate moment shared with Sylvia. It exposes what he has accomplished behind the comforting performance.
 
-After this, Sylvia no longer sees Axios or Ash in the documented account. Their later whereabouts and outcomes are not supplied.
+After this, Sylvia no longer sees Axios or Ash. Their later whereabouts and outcomes are not supplied.
 
 ## Salore and Sylvia's Relationship
 
@@ -182,7 +178,7 @@ This conflict continues throughout their later adventures. His sincere desire fo
 
 By roughly thirty percent into the arc, Salore has taken Sylvia away from Axios. From that turning point through roughly ninety-nine percent of the arc, the story follows Sylvia and the new guild. These are approximate structural markers, not exact chapter boundaries.
 
-It is a small guild of roughly ten people, led by **Alexander**, who becomes one of the principal protagonists.
+It is a small guild of roughly ten people, led by **Alexander**, who becomes one of the principal main protagonists in this arc.
 
 The principal viewpoints change across the arc:
 
@@ -193,9 +189,9 @@ The principal viewpoints change across the arc:
 
 The new guild undertakes a major mission involving monsters and a person kidnapped by monsters.
 
-**The full mission, its conflicts, and its resolution are deliberately omitted.** This documentation does not reconstruct their unspecified events. However, their duration and emotional weight are essential to understanding the ending.
+**The full mission, its conflicts, and its resolution are deliberately omitted they really don't matter for adding context for Francesca.** This documentation does not reconstruct their unspecified events. However, their duration and emotional weight are essential to understanding the ending.
 
-The audience follows this guild through dozens and dozens of chapters and multiple sub-arcs—fewer than ten, rather than dozens of separate sub-arcs. The characters nearly die many times. They accumulate emotional baggage, endure repeated setbacks, and almost give up on several occasions. Each time, they find a way to continue. Their eventual success comes after a sustained emotional roller coaster that the audience has experienced alongside them.
+The audience follows this guild through dozens and dozens of chapters and multiple sub-arcs, rather than dozens of separate sub-arcs. The characters nearly die many times. They accumulate emotional baggage, endure repeated setbacks, and almost give up on several occasions. Each time, they find a way to continue. Their eventual success comes after a sustained emotional roller coaster that the audience has experienced alongside them.
 
 Alexander's mother is an established motivation throughout this story. He keeps fighting in part because of her. The audience has been waiting for the mission to end so that they can finally meet her. The anticipated reunion is a continuing promise across the arc, not a destination introduced only during the walk home.
 
@@ -223,7 +219,7 @@ The town destroyed in this accident should not be confused with TTC itself, whic
 
 At roughly ninety-nine percent of the arc, the guild has finally completed its difficult mission. The task that has occupied so much of the story is finished. After everything the audience has watched them survive, the ending should be happy.
 
-This is the closing portion of the final chapter and, in the intended animation, the final episode of the TTC arc. Their journey home should be the conclusion. The audience has reached the point where the long struggle is over and the remaining emotional payoff is the reunion.
+This is the closing portion of the final chapter and, in the animation, the final episode of the TTC arc. Their journey home should be the conclusion. The audience has reached the point where the long struggle is over and the remaining emotional payoff is the reunion.
 
 The group walks through TTC in the evening, returning from the hardest work they have had to overcome together.
 
@@ -231,7 +227,7 @@ Alexander is finally going home to his mother, who works in one of TTC's centers
 
 The atmosphere is one of relief, affection, and shared accomplishment.
 
-### Intended Animation: Sunset, Conversation, and Music
+### Animation: Sunset, Conversation, and Music
 
 The sunset gives the scene a beautiful, warm atmosphere.
 
@@ -277,8 +273,6 @@ The shot presents the deaths in slow motion, but its composition centers Frances
 
 The guild members and principal protagonists the audience followed throughout the mission are suddenly dead.
 
-The supplied timings are approximate presentation notes: Alexander's shot is around five seconds, and the group sequence around ten seconds. The broader intent is that the catastrophe happens within seconds, not that every spoken timing estimate forms a fixed, additive storyboard.
-
 The music cuts off abruptly with the interruption.
 
 The loss is devastating to the audience, but the staging denies the familiar individual death scenes. Their lives mean so little to Francesca that she passes through them as obstacles.
@@ -291,7 +285,7 @@ They are in her way.
 
 She kills through them because she does not consider their lives worth preserving. They are not individually established as her assigned targets.
 
-This is not an accidental failure to notice that her movements might hurt someone. She deliberately kills people she regards as obstacles without caring enough to choose a less lethal approach.
+This is not an accidental failure to notice that her movements might hurt someone. She deliberately kills people she regards as obstacles without caring enough to choose a less lethal approach. (Nobody would be there to watch anyways so she didn't care)
 
 Her lack of personal hatred does not make those deaths unintended.
 
@@ -375,7 +369,7 @@ That distinction does not make them unaware of or morally absolved from the cons
 
 One building is obliterated.
 
-A dark space remains where it stood because, in the intended depiction, the sunset light has not yet propagated into and illuminated the newly exposed space.
+A dark space remains where it stood because, in the depiction, the sunset light has not yet propagated into and illuminated the newly exposed space.
 
 Francesca and Salore stand inside that dark area.
 
@@ -395,10 +389,6 @@ They then disappear from the location.
 
 Only afterward does the sunset illuminate the space.
 
-**The sixty seconds are presentation time, not sixty ordinary external seconds during which sunlight inexplicably stops.** The intended feat is that the entire preparation and exchange occur at a scale vastly faster than the propagation of the surrounding light.
-
-This sequence is recorded as the specified fictional depiction. It is not an attempt to replace it with a complete real-world optical simulation.
-
 ### The Delayed Reflection
 
 In another scene, Francesca and Salore race past a building.
@@ -406,8 +396,6 @@ In another scene, Francesca and Salore race past a building.
 Approximately three seconds of animation later, their reflection races past it.
 
 The delayed image emphasizes that the fighters have already passed before the visual information catches up in the scene's presentation.
-
-The screen delay is not given as a separate, calibrated three-second travel measurement within the setting.
 
 ### The Motionless Rain
 
@@ -418,8 +406,6 @@ From the fighters' presented perspective, the drops remain suspended.
 For approximately five minutes of continuous animated combat, the rain does not perceptibly change position. The same stillness persists across the frames and successive shots while they continue exchanging attacks.
 
 The effect represents their extraordinary speed relative to the environment. It is not a time-stopping spell or magical control of the weather.
-
-The sixty-second dark-space exchange, delayed reflection, and suspended rain are distinct staging notes within this unusually fast confrontation; their listed durations should not automatically be added into a fixed external battle length.
 
 ### What the Fight Reveals About G Rank
 
@@ -445,7 +431,7 @@ Her calculations and predictions become less orderly. She uses less effective st
 
 This loss of performance helps prevent her from defeating him.
 
-In the author's stated comparison, a Francesca performing optimally could have beaten Salore under these encounter conditions. That is not a reconstruction of a hypothetical fully equipped Salore against every version of her.
+A Francesca performing optimally COULD have beaten Salore under these encounter conditions technically.
 
 ### Salore's Panic
 
@@ -471,7 +457,7 @@ The later advice Francesca gives Gektor about emotion clouding thought is inform
 
 ## The Navy Intervenes and Sylvia Dies
 
-Near the end of the fight, Francesca lands a blow on Sylvia.
+Near the end of the fight, Francesca barely lands a blow on Sylvia.
 
 It does not kill her immediately, but leaves her critically injured.
 
@@ -529,7 +515,7 @@ He later falls deeply in love with Pheme. His capacity for attachment becomes so
 
 That is a description of how he would respond to discovering the truth, not a claim that he canonically discovers it at this point.
 
-Why Francesca is willing to be with him after her dismissal, and the relevant changes during the Assassin Syndicate arc, still require their own explanation.
+Why Francesca is willing to be with him after her dismissal, is explained in the following arcs.
 
 ## Connection to Edward's Arc
 
