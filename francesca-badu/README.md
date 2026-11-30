@@ -27,7 +27,7 @@ She appears first somewhere around arc 13, which is a very long time, by arc 13,
 
 After the TTC arc, a new arc starts, following a Navy Captain called Edward, the arc revolves around his navy crew. Badu is not part of his crew, she is also a Navy Captain and is not in his crew, Badu does not play any significant role in this arc, she just appears in the background sometimes when Edward is at the minor Navy Base. So Badu appears here, but is not really a side character either, she is just background character noise. She basically has no purpose other than background noise here.
 
-A few arcs pass, so maybe we're around arc 20, a few hundred chapters have passed, we haven't heard about Badu at all, nothing mentions her it's like we just forgot about the character, but this arc happens and Badu comes back as basically the main character. This arc is Badu's navy arc.
+Roughly a dozen other arcs pass after Edward's arc, following other protagonists with Francesca almost entirely absent. Exact arc counts are approximate. Salore appears briefly in bed, still depressed, with Katarina caring for him. Francesca then returns as the principal viewpoint of [her Admiral arc](../arcs/francesca-vs-assassin-syndicate.md).
 
 After Badu's navy arc, her actions and actions of other people and nations and entities across the past few arcs all collide together resulting in the start of the second major war arc, this is a huge arc. Badu is not directly involved in this arc despite being part of the reason it started, she remains mostly not present for about half of the arc. This arc is extremely long, the longest arc, and it spans 2 years in universe, and this arc has dozens of minor arcs. This is the Navy vs Gryph arc. During this arc, Badu is part of one minor arc as one of the main characters, this minor arc is her travelling with Hideki's crew and Salore. A few minor arcs later, which she doesn't really appear in, is the minor arc that is the last arc, the finale of the entire war arc. This minor arc is called the G-Rank Free For All. Badu is a main character here along a bunch of other main characters, her actions in this arc directly result in the events that unfold in the next dozen arcs and has a big impact on the world's politics, people, and etc.
 
@@ -46,10 +46,20 @@ This folder in the repo is focused on documenting this Badu character, not becau
 
 Francesca is intentionally written as perfect: the best of the best, including in her ability to conceal her true intentions and inner psychology.
 
-The audience is not supposed to figure out what Francesca is really thinking while experiencing the story. Her actual motives and private character are meant to remain unreadable from the audience's perspective. If readers can reliably identify her true intentions from what the story shows, then either Francesca has failed to conceal them or the story has allowed her to fail in a way that undermines her intended perfection. In that sense, a failure to hide her intentions would mean she was not perfect.
+The audience is not supposed to figure out what Francesca is really thinking while experiencing the story. Her actual motives and private character are meant to remain unreadable from the audience's perspective. The intended polished presentation does not give the audience full access to her private motives. The authorial explanations here distinguish that presentation from her internal reasoning.
 
 This does not mean that the audience is supposed to receive no information about Francesca. They can observe her actions, dialogue, public image, relationships, and consequences. The distinction is that observing those things is not supposed to give them reliable access to her private thoughts or reveal the full person behind her presentation.
 
-Scenes in which Francesca appears to struggle or face difficulty are for dramatic effect. They do not establish that she is genuinely inferior, outclassed, or incapable of succeeding. The story can create tension around her without overturning the premise that she is perfect.
+Her exceptional ability and carefully managed presentation do not mean literal infallibility. TTC contains a real lapse in judgment, the Admiral arc contains a real command disaster, and the final arc ends in a real seal. The end-of-sequel reveal explains why her future self smooths out some smaller imperfections while deliberately preserving major lessons. Her physical and mental capabilities also differ by version.
 
 The psychology documentation has a different purpose. It is written after the story experience to tell the reader directly what Francesca was thinking and what she was actually like—precisely because the reader was not supposed to figure it out from the story. Its explicit explanations are intentional: they provide the authorial account of a character whose perfection includes keeping that account hidden during the narrative.
+
+The detailed [TTC account](../arcs/TTC.md) records the apparently happy conclusion of Alexander's guild mission, Francesca's sudden killing of the guild members while pursuing Sylvia, and the destruction of the city during her fight with Salore. It also preserves the intended animation staging and explains why the Navy's intervention ends the fight without a decisive winner. The guild's central mission is deliberately omitted, rather than treated as unimportant to the actual story.
+
+
+## Reading the Added Material
+
+- [Capabilities and development by version](./capabilities-and-development.md): separates observed feats from mechanisms not yet explained.
+- [The Admiral arc](../arcs/francesca-vs-assassin-syndicate.md) and [Crimson Vanguard](../arcs/crimson-vanguard.md): promotion, misconduct, dismissal, and reconstruction as Pheme.
+- [Final-battle context](./final-battles-context.md): the familiar fighting cast's losses, established survivors, and the still-unwritten sealing arc.
+- [End-of-sequel future-visits reveal](../sequel-story/sequel-story-events/francescas-future-visits.md): why the visible main-story sequence is preserved without giving younger Francesca all future knowledge.

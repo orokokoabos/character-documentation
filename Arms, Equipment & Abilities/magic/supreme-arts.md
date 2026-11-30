@@ -322,7 +322,7 @@ The world witnesses the fight and the appearance of arts with no jurisdiction.
 
 Over the following months, others work to reverse-engineer the principle. Their eventual implementation requires **tens of thousands of priests, monks, and mages** acting together.
 
-They execute a collective Liberated Supreme Art that traps Francesca.
+They execute a collective Liberated Supreme Art that traps Francesca **alive and bodily in the In-Between**, the passage between life and death. At the final stand, the monks at the temple maintain the Art; the attackers must kill all the monks there to stop it and free her. This does not replace the wider group of priests, monks, and mages established above. The full sealing arc has not been written, and the mechanism and reason for using the In-Between will be explained there. See [Leon's last stand](../../other-characters/leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple) for the fight at the entrance.
 
 This demonstrates that multiple people can jointly perform a Supreme Art when their requests, actions, and execution are synchronized. The collective imprisonment is the only established example here of such a group performance; it should not be treated as a common alternative to individual training.
 
@@ -341,5 +341,3 @@ That is not a count of four individual people, nor a limit of four distinct Libe
 In the main story, Francesca and Malu each have one art. In the sequel, both become capable of multiple Supreme Arts, including multiple Liberated Arts. Their sequel capabilities must not be attributed to their earlier main-story versions.
 
 The individual effects of those later arts belong in the [sequel's event documentation](../../sequel-story/sequel-story-events/), rather than being invented or exhaustively described in this general reference.
-
-

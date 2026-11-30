@@ -10,15 +10,17 @@ Malu only has a .md instead of a folder for his character because he isn't descr
 
 Malu appears in flashbacks and legends and myths in the main story where people talk about him, but not oftenly shown in the story. Had the party not defeated him, the story in this series would likely not take place because everybody dies. 
 
-Malu only truly appears in the series once, during the final arcs of the entire series where he appears to fight Francesca. More information is in the arcs folder of this repo. 
+Malu only truly appears in the series once, during the final arcs of the entire series where he appears to fight Francesca. The full final arc has not yet been written in the arcs folder; the established context is in [the final-battle notes](../francesca-badu/final-battles-context.md).
 
 During this fight Malu and Francesca showed feats that could be considered at the high end of G ranks, or possibly higher.
 
-During the sequel story where they have a rematch (so if you look in the sequel story folder at their events), they fight at a level that is so high we would give them their own tier about G rank. 
+During the sequel story where they have a rematch (so if you look in the sequel story folder at their events), Malu, Francesca, and Rhone demonstrate [GM rank (Grand Marshal)](../power-ranks.md#gm-rank--grand-marshal), the provisional tier above G.
 
 Malu is a [vengeful spirit](../Arms,%20Equipment%20&%20Abilities/vengeful-spirits.md). He is originally a demon, however after his defeat, his will for revenge was so powerful that he became a vengeful spirit.
 
 The way Malu appears during the final arcs in the series to fight Francesca, is that the [contemporary Demon King](./demon-king-orca.md) of the series, uses the [Black Ring](../Arms,%20Equipment%20&%20Abilities/black-ring.md) to call upon Malu for help, prompting Malu to possess the contemporary Demon King's body, allowing him to take full control for a certain time limit. Through the possessed body, Malu fights Francesca.
+
+Malu is dead as a vengeful spirit: his soul remains in the In-Between and the Black Ring is his grounding object. Orca can call on him through the Ring, which permits the possession described above. The comparison to Francesca's later mental contact does not make her a vengeful spirit. Mental contact and possession are distinct from a release of Francesca. The later sequel notes establish that resurrected Malu frees her so they can fight; the mechanism is not yet supplied.
 
 During their rematch, Malu actually resurrects, that is in the sequel though. The mechanics are explained better there.
 

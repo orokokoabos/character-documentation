@@ -46,7 +46,7 @@ She does not adopt the Navy's or Glyph's wartime objectives. Her activities occu
 
 ### Reuniting With Salore
 
-Francesca encounters **Salore**, the world's fourth-most-wanted criminal, again after their earlier confrontation at the end of TTC.
+About one year after her dismissal, Pheme encounters **Salore**, the world's fourth-most-wanted criminal, by chance. She recognizes him, while he does not recognize her as the Captain who killed Sylvia at TTC. The [Admiral arc](./francesca-vs-assassin-syndicate.md#pheme-and-the-discarded-identity) explains why she no longer treats the old grudge as personal. They read one another well in conversation, accept an invitation to go together, and begin traveling together before meeting Hideki.
 
 Salore does not initially recognize her. Her appearance has changed (she perfromed plastic surgery on herself), she uses a different identity, and a substantial interval has passed. The reunion is described approximately as occurring around a year after their first encounter; the complete chronology of the intervening arcs remains to be finalized.
 
@@ -381,3 +381,12 @@ Horus's death is therefore a major contributing event in the Navy's fall, rather
 The omitted protagonists, sub-arcs, military campaigns, and final resolution of the wider war should not be inferred from the limited selection recorded here.
 
 
+
+
+### Wanted Status After the Free-for-All
+
+After this battle, Francesca becomes the **#1 most-wanted criminal in the world**. This does not replace Salore's fourth-place status during his life or Hideki's earlier position as most wanted. The new status belongs to Francesca after the free-for-all.
+
+### The Hostages
+
+The dictator executes the national hero team's captive families. Their deaths are an established outcome, not a promise that Gektor's later effort secures their release.

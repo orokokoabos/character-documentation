@@ -22,7 +22,7 @@ The team loses. Gektor alone survives, suffering injuries that require reconstru
 
 The dictator gives him one final chance to kill her, with all the hostages' lives still at stake. Gektor tracks Francesca to Glyph's outer territory and becomes involved in the free-for-all. He also targets Sola Sola because he sincerely believes the empire's accusations against him. The accusations are false, but Gektor does not know that and believes he is pursuing a genuine criminal.
 
-Gektor ultimately dies fighting Francesca in the later G-Rank Free For All. The hostages' eventual fate remains undocumented. His first battle, including the gravity-field attempt and his final stand, is recorded below.
+Gektor ultimately dies fighting Francesca in the later G-Rank Free For All. The dictator later executes the hostages, including the team members' families. His first battle, including the gravity-field attempt and his final stand, is recorded below.
 
 For the events, see [Gektor and the National Hero Team](../arcs/glyph-vs-navy.md).
 
@@ -66,7 +66,7 @@ Nevertheless, their coordination creates real problems. Her low initial investme
 
 At this point she has not yet developed the focused ranged impact and sound techniques she acquires during this fight.
 
-She wears the [Eyes of Epiphany](../Arms%2C%20Equipment%20%26%20Abilities/eyes-of-epiphany.md), glasses that let her perceive magic. Their complete origin, capabilities, and limitations will be explained separately; that reference has not yet been supplied here.
+She wears the [Eyes of Epiphany](../Arms%2C%20Equipment%20%26%20Abilities/eyes-of-epiphany.md), glasses that let her perceive magic. Their origin, lethal information-overload risk, and the Navy's failed assassination attempt are explained in the equipment entry.
 
 The team does not know that her glasses allow this perception. Its members build their tactics around the assumption that she cannot see the magical structures they are using (people don't see magic / can't see magic, mages who are skilled can sense it, but not physically see it. The Eyes actually lets you see them).
 

@@ -17,3 +17,10 @@ The immediate response by the world is to fix and solve these crisis worldwide, 
 The environmental oddities emerging world wide is basically a sign telling you "The Original Demon King is waking up". 
 
 Also the demon king is mostly not even part of the story / has barely any screen time, it's mostly about how to world responds and it follows a few protagonists trying to defeat the cult as they continue their progress in resurrecting the demon king Malu. He appears shortly when he finally gets resurrected.
+
+
+## Two Linked Narrative Phases
+
+The initial protagonists ultimately fail to prevent the cult's resurrection of Malu. That defeat resolves the first conflict and leads to the second, centered on [Malu, Francesca, and Rhone](./sequel-story-events/francesca-vs-demon-king.md). Their appearance does not make the first protagonists' mission a success. Rhone is a largely background figure before intervening in the second phase. The main sequel conflict is no longer the main story's human–demi-human war.
+
+Combat strength in the general population has declined over the intervening centuries as technology improves and severe conflicts and monsters become less common. Rhone's exceptional survival and growth stand apart from that trend. The provisional [GM rank](../power-ranks.md#gm-rank--grand-marshal) distinguishes the eventual trio from historical G-rank combatants.

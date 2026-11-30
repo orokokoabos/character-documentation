@@ -188,65 +188,57 @@ Rather, unrecognized errors may distort her entire understanding of a situation 
 
 ## 5. The TTC Incident — Learning Through Experience
 
-During the final chapters/episodes (like the book or animation) of the TTC event, Francesca encounters an individual whom she initially assumes is an ordinary, relatively weak opponent (Salore)
+During teenage Francesca's first appearance at the end of the [TTC arc](../../arcs/TTC.md), she pursues Sylvia, who is wanted after accidentally destroying a town with area-of-effect magic.
 
-This happens around Teenage-Francesca, for more information about the arc (unrelated to psychology, but to the events that actually happened, read [TTC Arc](../../arcs/TTC.md), and also read [Arcs Guide](../../arcs/README.md) so you understand how to read and evaluate each arc markdown properly, the README in arcs is important.
+The detailed guild history, her entrance, deaths, animation staging, and destruction of the city are documented in the arc. This section concentrates on Francesca's judgment and performance.
 
-Unknown to her at the time, Salore is actually the fourth-most-wanted criminal in the world and possesses extraordinary combat capabilities and she didn't recognize it was him.
+### Unrecognized Identity and Assumed Superiority
 
-Because she assumes her opponent is relatively insignificant, she expects the confrontation to be extremely easy (basically assumed she'd be superior)
+Francesca does not recognize Salore as the world's fourth-most-wanted criminal. She assumes that the man accompanying her target is an ordinary, comparatively weak person.
 
-However, when the battle begins, her opponent demonstrates that he is capable of matching her strength.
+Salore likewise does not know her identity or anticipate her capabilities.
 
-The two fighters are relatively evenly matched.
+When he blocks her attacks and keeps up with her, her assumption is contradicted. Rather than treating that observation calmly as new evidence, she becomes preoccupied with how a supposed nobody could fight at her level.
 
-### Her Initial Reaction
+### Anger and Deteriorating Performance
 
-Francesca is shocked and frustrated by the unexpected resistance.
+Her frustration interferes with concentration.
 
-She had assumed that her opponent would be substantially weaker than herself.
+The calculations and predictions underlying her combat become less orderly, and her strategic decisions become worse. She has the capacity to reason more effectively, but fails to apply that capacity consistently while angry.
 
-Instead, he is keeping up with her.
+In the author's stated comparison, she could have defeated Salore in these particular encounter conditions had she performed optimally. That statement is not a universal comparison of fully equipped Salore against every version of Francesca.
 
-Her expectations are contradicted by reality.
+### Salore's Separate Disadvantages
 
-Rather than immediately adjusting her approach calmly, she becomes increasingly angry and struggles to understand why someone she regarded as a nobody is capable of challenging her.
+Salore is also fighting below his best.
 
-Her emotional reaction interferes with her concentration and combat performance.
+Sylvia holds his weapon bag, and the confrontation gives him no safe chance to retrieve it. He must defend her without that arsenal.
 
-As a result, she begins losing ground in the confrontation despite possessing the ability to fight her opponent on relatively equal terms.
+His fear for her life, his alarm at Francesca's strength, and his panic about failing to protect her also impair his judgment.
 
-Ultimately, neither fighter achieves a decisive victory.
+His poor performance does not explain away Francesca's own mistakes. Both have separate reasons for failing to fight optimally.
 
-The battle ends in a standstill, and both stop fighting.
+### An Interrupted, Undecided Fight
 
-(Salore was also like "what the fuck why can't I win?")
+Neither achieves a decisive victory before the Grand Navy's higher-ups intervene.
+
+They stop Francesca and take her away because of the catastrophe unfolding in TTC. The ending is therefore not merely a voluntary agreement by the two fighters to cease after a perfectly controlled comparison of strength.
+
+Before being removed, Francesca critically injures Sylvia, who subsequently dies in Salore's arms.
+
+The fight's outcome does not establish that both combatants' best performances or every equipment configuration are identical.
 
 ### What She Learns
 
-The incident reinforces an important principle that Francesca had already understood intellectually before the confrontation.
+The encounter reinforces a principle Francesca already understood: assuming superiority without sufficient evidence can conceal a serious threat.
 
-She already knew that assuming superiority without sufficient evidence was dangerous.
+It does not create her entire fear of unrecognized error from nothing. She already knew the danger intellectually but failed to apply that knowledge.
 
-However, **knowing a principle intellectually does not guarantee that someone will consistently remember to apply it**.
+Afterward, she becomes more deliberate about examining evidence before dismissing unfamiliar people or circumstances.
 
-Before the TTC fight, Francesca understood the dangers of unjustified confidence but did not consciously apply that understanding in every relevant situation.
+The incident also gives concrete experience of emotional interference. Her later warning to [Gektor](../../other-characters/gektor.md) about emotion clouding thought is informed by having performed worse for that reason herself.
 
-When she encountered the fourth-most-wanted criminal, she failed to adequately question her initial assumption that he was weak.
-
-The consequences demonstrated how dangerous such an oversight could become.
-
-The problem was not that Francesca lacked the intelligence necessary to understand the principle.
-
-The problem was that she failed to apply a principle she already understood.
-
-Following the confrontation, she becomes significantly more deliberate about applying this understanding in practice.
-
-She places greater emphasis on evaluating available evidence before assuming superiority, particularly when dealing with unfamiliar individuals or uncertain circumstances.
-
-The incident does not necessarily create an entirely new belief.
-
-Instead, it strengthens her commitment to consistently applying an existing one.
+Understanding the principle, possessing the ability to regulate her response, and consistently choosing to apply it are distinct.
 
 ## Selective Attention, Computational Capacity, and Interpretation
 
@@ -360,3 +352,7 @@ Her attractiveness can be informally illustrated by suggesting she may be among 
 Throughout her own experience, Francesca has never personally encountered someone she considers more attractive than herself. However, her experience does not encompass every person alive. In a setting without internet or social media, she cannot simply browse visual images of the global population to make such comparisons.
 
 She therefore acknowledges that people more attractive than her may exist. She is not inherently threatened by that possibility and can be curious to meet them, appreciate their beauty, and investigate characteristics she might want to develop in her own appearance.
+
+## End-of-Sequel Clarification: Preserved Failures
+
+[Future Francesca](../../sequel-story/sequel-story-events/francescas-future-visits.md) selectively warns her younger self about minor lapses in appearance or presentation. She deliberately leaves TTC and the disastrous Admiral campaign intact because she values the learning gained by living through them. This is revealed only at the end of the sequel. It does not give main-story Francesca total foreknowledge or make every mistake unreal.

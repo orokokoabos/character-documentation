@@ -9,3 +9,5 @@ Order of events that were documented in this documentation, not included events 
 [New Reality](./new-reality.md),
 
 [Extinction of Infinity](./extinction-of-infinity.md)
+
+The confrontation also includes [Rhone](../../other-characters/rhone.md) and introduces demonstrated [GM-rank](../../power-ranks.md#gm-rank--grand-marshal) combat. The end-of-sequel reveal of [Francesca's visits to her past self](./francescas-future-visits.md) is disclosed after those events even though the visits occur earlier in-world. Extinction of Infinity includes the recurring approved timeline and her ongoing monitoring afterward.

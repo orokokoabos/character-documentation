@@ -43,3 +43,9 @@ Remember this does not include all the arcs, only arcs relevant around Francesca
 [Calm Before The Storm](./calm-before-the-storm.md),
 
 [Biological Weapon Blueprint](./leon-blueprint-pursuit-and-shipwreck.md)
+
+## Additional Reading and Chronology Notes
+
+The [Crimson Vanguard hunt](./crimson-vanguard.md) is a sub-arc during Francesca's promotion campaign, before the fleet war in [the Admiral arc](./francesca-vs-assassin-syndicate.md). Edward immediately follows TTC, but many intervening arcs occur before Francesca returns as the lead. Pheme meets Salore about one year after her dismissal, near the beginning of the Glyph–Navy arc.
+
+Meursault's origin and Morgan are documented in [his character file](../other-characters/meursault.md), not a new Morgan arc here. Rhone's earlier arcs are in [his file](../other-characters/rhone.md). The full final sealing arc remains unwritten; [context notes](../francesca-badu/final-battles-context.md) and [Leon's last stand](../other-characters/leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple) preserve only what has been supplied.

@@ -50,6 +50,8 @@ However, the existence of different motivations within the coalition does not ch
 
 **Leon personally seeks the extermination of demi-humans, even though not every individual or organization associated with his coalition necessarily holds precisely the same position.**
 
+Kidlat, a high-ranking official operating in the northeast, provides a concrete example of hatred being justified through the regime's mission. His treatment of Cartuuz's demi-human population horrifies Leon, who executes him and attempts to care for approximately one hundred survivors. Leon ultimately abandons that effort, breaks down, and later returns with a policy requiring the regime to minimize suffering when killing demi-humans. The policy does not end its extermination objective. This early episode, and the distinction between Leon's motives and Kidlat's, are documented in [Kidlat and the Atrocities at Cartuuz](../other-characters/leon/kidlat-and-cartuuz.md).
+
 ### Political and Military Opposition
 
 The coalition exists within an already divided international political environment.
