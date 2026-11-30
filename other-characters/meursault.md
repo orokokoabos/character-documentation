@@ -4,17 +4,13 @@
 
 **Meursault** is the original leader of [the Succession](../world-powers/organizations-and-entities/the-succession.md). He is biologically human and uses fire magic. Although he publicly claims to be demi-human, that claim is false.
 
-His name is spelled **Meursault**, like the protagonist of Albert Camus's *L'Étranger*. Speech-to-text variants such as Merso, Merceau, Marceau, or Mursel refer to this same character.
+His name is spelled **Meursault**. Variants such as Merso, Merceau, Marceau, or Mursel refer to this same character.
 
 He becomes a major antagonist during an early portion of the main series, after the initial antagonist Azerina. The Succession is explored over multiple arcs before the confrontation in Morgan. This is not a claim that Meursault is the antagonist of half the entire series: the story contains more than fifty arcs. The supplied placement is roughly the first fifth of the story, with approximately a dozen arcs associated with the extended Succession conflict, rather than a finalized chapter-by-chapter count.
 
 The Succession storyline develops a few arcs after Aidos reaches the region around Glyph. That is an approximate narrative placement, not a statement that it immediately follows his arrival.
 
 **The personal history below is largely disclosed through flashbacks.** It is organized here in the order the events happened, not the order in which the audience first learns them. The organization and its actions are already familiar before the audience receives the extended account of its origins, around the approach to the Morgan confrontation.
-
-Meursault's early arcs do not directly involve Francesca. They are recorded in this character file because he later becomes relevant to her, rather than being added as separate entries under the repository's arcs directory. His direct involvement with Francesca belongs in the relevant later arc accounts when those events are explained.
-
-The concentration of tragedy here does not establish that the entire series has the same tone. Many happier stories and events exist but are not documented because this repository selects material that supplies context for Francesca.
 
 ## Character, Identification, and Worldview
 
@@ -210,11 +206,9 @@ He rushes to her and asks what happened, who hurt her, and whether it was the pe
 
 She refuses to identify them because she believes that, if she tells him, he will do something terrible.
 
-The refusal is not evidence that the attack was unrelated to the village. The audience's account establishes that the mob did it; her response concerns what she fears Meursault will do in return.
-
 He lifts her onto his back and tries to carry her out of the forest.
 
-### Intended Animation: The Forest Burning
+### Animation: The Forest Burning
 
 The presentation alternates between Melissa on his back and the forest through which he walks.
 
@@ -264,7 +258,7 @@ They do not know his personal connection to Melissa.
 
 Hearing them joke about hurting her after she has died pushes him toward the attack.
 
-### Intended Animation: The Close-Up and the Growing Fire
+### Animation: The Close-Up and the Growing Fire
 
 The shot holds close on Meursault's face.
 
@@ -306,11 +300,7 @@ In one shot, villagers run toward the camera. The fire catches them just as they
 
 Another sequence pans across villagers left standing motionless, their bodies blackened by the fire, with flames still around them. The presentation holds on the aftermath for several seconds.
 
-The attack does not distinguish everyone who participated in the mob from uninvolved people.
-
 Jakob's two younger sisters and other children are among those caught in it. They run, and the building described as a daycare burns down.
-
-The camera cuts away before depicting the children's deaths in detail. Their deaths are nevertheless intended, not an unresolved possibility.
 
 **Everyone present in the village dies.** Jakob survives because he is away searching for Melissa.
 
@@ -335,8 +325,6 @@ He continues to believe that demi-humans deserve freedom and should not be abuse
 However, his methods increasingly involve making people afraid, attacking opponents, and imposing consequences by force.
 
 The Succession develops beyond its original community of people trying to leave safely. Its broader campaign passes through peaceful protests, increasingly violent confrontations, and attacks on governments and nations with anti-demi-human policies.
-
-The massacre is already an atrocity; the later progression of organizational methods should not be read as a claim that he returns to complete nonviolence before any further escalation.
 
 The movement hires more demon mercenaries and expands its military strength. Demon mercenary work is common partly because many demons leave the nation that Orca struggles to govern and seek livelihoods elsewhere.
 
@@ -366,7 +354,7 @@ It lasts many dozens of chapters, with fighting, rescue missions, and events bey
 
 The Succession occupies a city in [Morgan](../world-powers/morgan.md), an anti-demi-human nation, and demands changes to its policies.
 
-This is not a claim that the organization has conquered the entire country.
+(the organization has not conquered the entire country, they just took the city)
 
 [Glasgow Biotechnology](../world-powers/organizations-and-entities/glasgow-biotechnology.md) has a branch operating in Morgan. Morgan employs its military strength to help its own forces protect people and recover the occupied city.
 
@@ -408,8 +396,6 @@ The supplied exchange immediately before the fight is:
 
 The Glasgow elite squad charges.
 
-The quotation is retained as supplied. It is not evidence that the earlier paraphrased conversations in this entry are all final dialogue.
-
 ### Defeat and the Loss of His Arm
 
 The confrontation becomes a major battle between the two squads.
@@ -440,7 +426,7 @@ Instead, he finally confronts what those deaths mean for the method he keeps def
 
 He looks between the wounded and dead from both sides.
 
-He does not break into tears. His expression remains cold and still, but he is taking in what he has refused to fully accept.
+His expression remains cold and still, but he is taking in what he has refused to fully accept.
 
 He recognizes that he cannot keep doing this and that Cecily is right about the consequences of his approach.
 
@@ -448,7 +434,7 @@ He recognizes that he cannot keep doing this and that Cecily is right about the 
 
 Morgan permits Glasgow to arrest Meursault.
 
-The company has greater military power than Morgan, a comparatively weak nation, and takes responsibility for holding him.
+The company has greater military power than Morgan, a comparatively weak nation mostly focused on mining and farming, and takes responsibility for holding him.
 
 He is transported across the ocean to the southwestern continent, then across that continent to Glasgow's remote headquarters at its outer edge.
 
@@ -462,7 +448,7 @@ His recognition at Morgan begins a process of change; it does not erase his earl
 
 During his time at headquarters, he increasingly shifts from fighting and punishing humans in order to save demi-humans toward protecting demi-humans directly.
 
-Eventually he is allowed to move around the headquarters more freely. The precise supervision, conditions, and legal status of that movement have not yet been supplied.
+Eventually he is allowed to move around the headquarters more freely.
 
 He meets **Gordopp**, an S-rank creature living at the headquarters, and they become friends.
 
