@@ -4,7 +4,7 @@
 
 **Katarina** is the leader of the [Assassin Syndicate](../world-powers/the-assassin-syndicate.md).
 
-Her name is spelled Katarina. Variants produced by speech-to-text, including Catarina or Katerina, refer to the same character.
+Her name is spelled Katarina. Variants, including Catarina or Katerina, refer to the same character.
 
 ## Relationship With Salore
 
