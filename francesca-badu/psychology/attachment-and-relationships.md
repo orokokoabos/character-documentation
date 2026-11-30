@@ -82,6 +82,18 @@ This distinction is consistent with the emotional indifference described in [The
 
 ## Her Relationship With the Fourth-Most-Wanted Criminal (Salore)
 
+### The TTC History and His Unrecognized Partner
+
+Before their later relationship, Salore genuinely loves Sylvia. Francesca critically wounds her at the end of TTC, and Sylvia dies in his arms. His subsequent months of grief and regret are documented in [TTC](../../arcs/TTC.md#salore-returns-to-katarina) and [Salore's entry](../../other-characters/salore/salore-introduction.md).
+
+After Francesca's dismissal, surgery, and adoption of the identity Pheme, Salore meets her again without recognizing Sylvia's killer. His attachment to Pheme therefore begins without knowledge of that connection.
+
+His fear that Sylvia loved only his curated persona is an established earlier conflict. His later deliberate presentation to Francesca can likewise coexist with sincere feelings.
+
+Under the stated conditional scenario, learning Pheme's true identity would produce hatred and resentment without necessarily overcoming his attachment enough for him to leave. This is not a claim that he actually learns it at their reunion.
+
+### Their Later Attachment
+
 Francesca's relationship with the fourth-most-wanted criminal demonstrates her capacity for conditional but genuine attachment.
 
 He genuinely loves her and deliberately presents himself in ways that he believes she will appreciate.
@@ -129,3 +141,7 @@ However, **enjoying their company did not imply a correspondingly deep concern f
 After leaving home, she did not feel a strong need to visit them or maintain close contact. This was not caused by resentment, hatred, or a desire to punish them. She simply did not care enough to make seeking them out a personal priority.
 
 Her parents remain alive during the final period of the main story. They know about Francesca's public role in the worldwide conflict, and the war could threaten their lives. Francesca does not experience meaningful concern over the possibility of their deaths.
+
+### Why the TTC Grudge Does Not Prevent the Later Relationship
+
+After dismissal, Pheme treats her former Navy identity as emotionally separate from the identity she now claims. Salore's embarrassment of Francesca no longer feels like a personal injury she must avenge. She has not forgotten his identity, nor forgiven him as a moral act. Their chance reunion occurs about one year after dismissal; she and Salore each read and respond to what the other appreciates, then begin traveling together. Salore remains unaware that Pheme is Sylvia's killer. See [the end of the Admiral arc](../../arcs/francesca-vs-assassin-syndicate.md#pheme-and-the-discarded-identity).

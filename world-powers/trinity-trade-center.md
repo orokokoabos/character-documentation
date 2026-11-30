@@ -20,4 +20,10 @@ His campaign, the ceremony, and the burial effort are documented in [Aidos's ent
 
 TTC is also the location of the [TTC arc](../arcs/TTC.md), at whose end Francesca and Salore first fight, but the TTC arc takes place many arcs after Aidos's arc.
 
+## Destruction During the TTC Arc
 
+At the end of the arc, Francesca pursues Sylvia into the city. Her confrontation with Salore destroys TTC through the effects of their attacks.
+
+The aftermath includes collapsed buildings and people crushed beneath them. Alexander's mother is not shown receiving an individual death scene, but her death is implied by that destruction.
+
+This is later than Aidos's dragon campaign and celebration. Its detailed lead-up, the sudden interruption of the guild's return, and the fight's animation staging are documented in [the TTC arc](../arcs/TTC.md).

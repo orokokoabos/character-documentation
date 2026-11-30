@@ -30,7 +30,29 @@ Francesca is exceptionally well known within this particular base because of her
 
 These appearances also present the favorable impression people have of her: beautiful, kind, humble, and apparently admirable.
 
-Apart from the separate mission described next, she is essentially background presence.
+Apart from her brief interaction during the flood-relief departure and the separate mission described below, she is essentially background presence.
+
+## The Flood-Relief Mission and Francesca's Travel Estimate
+
+During the arc, Edward and his crew prepare to help a nearby village recover from a flood. The village is in the area around TTC. The relief work itself is a warm, wholesome part of the crew's story; its individual activities have not yet been described here.
+
+They are in a hurry and want to estimate the journey so they can plan their time. The captains use the same model of boat. Francesca has returned from traveling through that area some time earlier, so the crew thinks she may be able to tell them how long it will take. Their interest in talking to her also includes the ordinary attraction already established at the base.
+
+### The Question Near the Cafeteria
+
+Edward and the crew approach her around the second-floor cafeteria area, where there is a balcony view. They ask about the journey. Francesca initially gives them little attention and says she does not know. They accept that answer and leave to prepare.
+
+### Walking to the Dock and Departing
+
+Later, with their equipment carried on their backs, Edward and the crew walk down to the dock and board their boat. They begin sailing at their chosen ordinary pace.
+
+A large gate surrounds the base's departure route. They cannot simply sail straight out: they must follow the designated lane and maneuver through the exit. This is a constraint of the route, not an additional system of speed bumps or an invented checkpoint procedure.
+
+Once they have started sailing, Francesca calls out from the base that the journey will take about **one hour and ten minutes**. They shout back, asking why she did not tell them earlier.
+
+She explains that she needed to see how fast they walked and how fast the boat traveled, and calculate the waves, the wind, too. The identical boat model alone did not supply those observations. Her estimate follows what she watches them actually do; the scene does not portray her as knowing their chosen pace before she sees it.
+
+Her calculation was correct and they arrived on time like she said.
 
 ## Francesca's Trafficking Mission and the Imprisoned Children
 
@@ -56,7 +78,7 @@ She returns and kills them to eliminate that possibility.
 
 She could recognize alternatives such as returning to rescue them and explaining her earlier departure, but those alternatives would leave witnesses who could still describe what they saw. Under this incident's established circumstances, she chooses to eliminate that uncertainty.
 
-The full explanation of her selective attention, concern for reputation, emotional indifference, and the investigative circumstances is in [The Ant Analogy — The Imprisoned Children](../francesca-badu/psychology/the-ant-analogy.md#example-the-imprisoned-children). This is an actual story event, distinct from the hypothetical scenarios in that document.
+The full explanation of her selective attention, concern for reputation, emotional indifference, and the investigative circumstances is in [The Ant Analogy — The Imprisoned Children](../francesca-badu/psychology/the-ant-analogy.md). This is an actual story event, distinct from the hypothetical scenarios in that document.
 
 ### Presentation of the Cell Scene
 
@@ -133,4 +155,3 @@ Edward and the other former Navy members subsequently establish **Foxden Co.**, 
 The founding group consists of Navy deserters, including several highly capable fighters and some captains.
 
 **Edward's arc ends with the formation of Foxden Co.**
-

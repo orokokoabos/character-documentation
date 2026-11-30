@@ -1,0 +1,28 @@
+# Context for the Final Main-Story Battles
+
+## Scope
+
+These are established context notes, not the complete final arc or a list of every battle. The final sealing arc has not yet been written in the arcs folder. Its mechanism and detailed event order remain to be supplied.
+
+## The Returning Protagonists
+
+The series follows dozens of protagonists across more than fifty arcs. Some are researchers, farmers, a priest, and other noncombatants. Their relevance and survival cannot be inferred from whether they fight Francesca. Some live through the ending.
+
+The final conflict brings back combatant protagonists from across that long history. Those sent against Francesca are on the side opposing the extermination regime and reasonably strong enough to participate—roughly S rank and above, rather than an A-rank protagonist being sent into an obviously impossible confrontation. Roughly a dozen established protagonists fit those conditions, alongside powerful new combatants. Qualification to be deployed does not mean they can match her.
+
+The result is presented as an execution of much of the franchise's familiar fighting cast. Nearly all die. Many do not receive individual final speeches or dedicated death scenes: Francesca kills them as opponents without personally valuing what the audience has spent so long following. “99%” is the author's expression for the overwhelming losses, not an exact casualty calculation from a supplied roster.
+
+Combatant protagonists who are not suitable for the direct confrontation may also die fighting elsewhere in the war against Leon's regime. Their deaths should not be reassigned to Francesca merely because they occur during the final arcs. A complete name-by-name roster has not been provided.
+
+## Established Exceptions and Particular Events
+
+- [Meursault](../other-characters/meursault.md) survives the main story. He witnesses Gordopp's death and later defeats Leon at the temple.
+- [Rhone](../other-characters/rhone.md) has an unusually individualized near-death scene after Francesca defeats him. He survives through a newly developed life-force technique, falls into a coma, and later appears in a brief medical flashback. He does not rejoin the main-story fighting.
+- [Gordopp](../other-characters/gordopp.md) dies in front of Meursault. Its attempted illusion Art and the details of its death need the later arc account.
+- Malu fights Francesca through Orca's body. The time limit on possession ends their main-story duel before either side wins. Witnesses do not know Malu is involved and attribute the performance to Orca.
+- Francesca is sealed alive in the In-Between by the collective Liberated Supreme Art. Her appearance remains intact, and she takes some satisfaction in being the opponent the world had to unite to defeat. This is not her death or a transformation into a vengeful spirit.
+- [Leon's last stand](../other-characters/leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple) takes place at the temple while attackers try to reach the monks and end the Art. He dies against Meursault, immediately turning to ash after his final words. His earlier reported assassination was an incorrect recollection and is superseded.
+
+## What Remains to Explain
+
+The complete fighter roster, individual abilities, the exact order of the encounters leading to the seal, why and how the In-Between is used, Francesca's external anchor, and the detailed request and operation of the collective Art are not supplied here. Their omission must not be filled with invented choreography or attributed to earlier versions of Francesca.

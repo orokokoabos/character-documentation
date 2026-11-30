@@ -149,6 +149,16 @@ Some share his belief that extermination is necessary for survival. Others may h
 
 Their cooperation does not mean they all share precisely the same beliefs.
 
+## Kidlat and Cartuuz — An Early Boundary
+
+Relatively early in the regime's expansion, the high-ranking northeastern official Kidlat captures Cartuuz, confines its demi-human inhabitants in horrific camps, and subjects prisoners to torture and experiments in an underground facility while Leon is elsewhere in the southwest.
+
+When Leon discovers what has happened, he personally visits the post and executes Kidlat. Seeing the victims makes him break down in tears, and he feels responsible for failing to control an officer within his own regime. He spends about a week trying to care for approximately one hundred survivors, providing luxurious food, housing, and care and checking on them individually. When he cannot repair their suffering, he abandons the effort and tells his officials to do what they want with them because he does not want to see it. Their eventual fate is not specified here.
+
+He then suffers his second major breakdown: he cannot get out of bed, is not eating, and questions what he is doing with his life. He does not attempt suicide this time. Thinking about what Francesca would do helps him motivate himself to return. After returning, he establishes a policy that killings of demi-humans must minimize suffering and be carried out as humanely as possible, while retaining the extermination objective.
+
+This occurs before the later escalation following the blueprint pursuit and shipwreck. The complete account is in [Kidlat and the Atrocities at Cartuuz](kidlat-and-cartuuz.md).
+
 ## Leon's Perception of Francesca
 
 Leon becomes deeply infatuated with Francesca.
@@ -201,13 +211,21 @@ Her public association with the movement helps reinforce the importance Leon and
 
 ## The Conversation About Moral Obligation
 
-At a later point, Leon directly asks Francesca whether she agrees that purging demi-humans is a moral obligation for the benefit of human society.
+When Leon meets Francesca personally for the first time, on top of a bridge, he directly asks whether she agrees that purging demi-humans is a moral obligation for the benefit of human society. The question expresses a central conviction that has driven his formation and leadership of the regime before this meeting.
 
 Leon expects an answer consistent with the beliefs he attributes to her.
 
 Francesca considers the question for approximately one second and responds negatively.
 
-Her answer is simply **"No."**
+Her answer to his question is **"No."** Before leaving, she also tells him:
+
+> What makes people frightening is not that they can be cruel, but that they can convince themselves their cruelty was justified.
+
+Before leaving the bridge, she briefly recalls the earlier incident:
+
+> What was that guy's name again?
+
+> Oh yeah, don't think about that too much.
 
 She does not provide Leon with an extended explanation of her philosophical reasoning.
 
@@ -216,6 +234,16 @@ From Francesca's perspective, the question is not particularly important. Her ex
 Her complete internal reasoning is documented separately in [Francesca's Opinion on Morality](../../francesca-badu/psychology/opinions-on-morals.md).
 
 The audience does not witness that internal analysis. In the story, the exchange is brief.
+
+During that same approximately one-second interval, Francesca assesses Leon's character and thinking as well as the moral question. She has not previously investigated the regime's actual activities; her interest has been in the worship its followers give her. Her assessment comes from his words, presentation, the context of this first meeting, and her reinterpretation of the Cartuuz news she has already heard. She was not there and does not know his private thoughts firsthand.
+
+She judges that trying to explain her reasoning will not change his mind: he will find another justification, making argument a waste of time. She also sees no personal benefit in persuading him. If he did change his mind and stop the regime, she could lose its worship and admiration.
+
+During the same second, she reconstructs a plausible account of his response to Cartuuz from the reports and his question: his doubts, thoughts of quitting, sense of weakness, and efforts to justify continuing. She has inferred this perspective rather than witnessed it or read his mind. News of his inactivity had led people in the setting, including Francesca, to expect that the movement might be ending. The authors also present the incident as an apparent resolution for the audience, who may expect him to surrender and the war or story to end.
+
+Her final advice to avoid thinking about it too much is meant to discourage him from dwelling on the incident until he talks himself out of his decision to continue. She wants the worship to continue. This is a self-interested intervention, not merely passive silence. His likely resistance to direct argument and his possible vulnerability to his own doubts are separate parts of her assessment.
+
+She therefore leaves the quotation general rather than explicitly applying it to him or entering a debate. The audience is not shown the complete assessment behind that choice. From the authors' perspective, the quotation helps the audience recognize Leon's self-justification; Francesca herself is not addressing the audience and has no awareness of being in a story at this point.
 
 For Leon, however, the answer is emotionally devastating.
 
@@ -279,13 +307,47 @@ Francesca herself remains primarily concerned with her own reputation and the ad
 
 The difference between these perspectives is essential to understanding her eventual role in the conflict.
 
-## Leon's Later Fate
+## Leon's Later Fate — The Last Stand at the Temple
 
-During the later stages of the worldwide conflict, Leon is assassinated.
+Leon survives until the final battles. He dies fighting [Meursault](../meursault.md) at the entrance to the temple after Francesca has been sealed.
 
-His death does not immediately end the war.
+### Francesca's Seal and Leon's Contact With Her
 
-The conflict continues.
+The climax takes place at the fortified temple where monks are performing the [collective Liberated Supreme Art](../../Arms%2C%20Equipment%20%26%20Abilities/magic/supreme-arts.md#collective-reconstruction-and-francescas-imprisonment) that seals Francesca. Leon's side must reach and kill all the monks in the temple to stop the Art and free her. The mechanism of the seal, including why the group uses the In-Between instead of creating a separate place, belongs in the final arc file, which has not yet been written.
+
+Francesca is physically alive. Her actual body is held in the [In-Between](../../Arms%2C%20Equipment%20%26%20Abilities/vengeful-spirits.md), the place souls pass through between life and death. Malu and Salore are dead and their souls remain in the In-Between; Francesca shares their location without sharing their condition. She is not a vengeful spirit.
+
+She is frustrated to be sealed, but is broadly content. She thinks it was impressive that she became the final boss in the eyes of the world and that its strongest people had to join forces to defeat her. Her appearance is unchanged, and she is neither consumed by rage nor frantic to escape. She cannot free herself from within the seal.
+
+A person calling on her can communicate with her directly in their head. Leon, who is constantly thinking about her, first makes contact accidentally and is the only person shown speaking with her during this imprisonment. They have spoken intermittently by the time of the last stand. Sometimes Francesca ignores him; Leon mistakes her silence for a problem with the contact. This communication is analogous to hearing Malu speak through the Black Ring, but Francesca is alive and no ring, possession, or summoning out of the seal is established for her. Any comparison to a “spiritual connection” describes the experience, not a separate power system.
+
+### Meursault at the Entrance
+
+Leon is among the first to rush forward. His side is losing, and the other fighters are trying to break into the temple around him. Meursault stands at the entrance and fights him one-on-one. Meursault founded the Succession and was its former leader; by this point he fights on the side opposing Leon. He lost his entire right arm at Morgan and fights here with his left arm.
+
+Meursault unleashes a small meteor shower of fiery, inferno-like projectiles at Leon. Leon barely survives it and is already badly injured when Meursault directs a sustained beam of fire straight at him. The attack is described as an inferno beam; the exact composition of the projectiles and the beam is not fixed here.
+
+Leon raises his sword to block the beam. Meursault stays at the entrance and concentrates all his energy into the attack. Leon keeps marching toward him, trying to get past him and reach the monks. His skin burns away, leaving parts of his face exposed, and his entire body begins to catch fire. His hands burn as the sword glows red and nears melting. If he lets go or tries to move out of the beam, it can overwhelm him; he is already caught in it and keeps advancing behind the blade.
+
+### The Parallel and Leon's Final Words
+
+The advance is a deliberate echo of [Aidos walking into Azerina's beam](../aidos.md#the-final-beam) in one of the very first arcs. In that early arc, the world's most famous hero forces himself forward through a dragon's attack; in one of the last arcs, Leon makes a visually similar advance against Meursault's fire. Leon's scream also recalls the [dock sequence](../../arcs/leon-blueprint-pursuit-and-shipwreck.md#the-dock-leon-crashing-out), when he tears himself free of the black crystalline spike.
+
+Both fighters are giving everything because each believes he is saving people by defeating the other. Meursault is trying to stop Leon and the extermination campaign. Leon believes that freeing Francesca and defeating the opposing side is how he can save humanity. Their parallel determination does not mean they agree on whose lives they are saving or what saving everyone means.
+
+While Leon is still advancing through the fire, Francesca asks him why he is doing this. He screams:
+
+> Because I love you and because I love humanity.
+
+The instant Leon finishes screaming the line, Meursault's beam reduces him to ash. He dies immediately, with no pause or further dialogue. He is among the first deaths shown on screen in this phase because he rushed forward early; this is a statement about the presentation, not a count of the first casualties across the battlefield.
+
+### Outcome and Framing
+
+The defenders win the final engagement, and Francesca remains sealed. The remaining attackers are killed, arrested, subdued, or otherwise stopped. Leon's death is part of the climactic defeat of his side, not an earlier assassination that leaves him absent from the last stand.
+
+The opposing fighters are presented as the protagonists of this confrontation. Calling them the “good guys” describes that narrative alignment rather than an objective verdict about every side of the war. The story also shows the disease killing humans, including catastrophic consequences for villages in some cases where demi-humans are allowed to go free. The final stand is not intended to erase those consequences or to make the two sides' moral claims identical.
+
+This account documents Leon's fate and the established presentation of his fight. It is not a substitute for the unwritten final arc, the full sealing sequence, or the eventual account of Meursault's role in the ending.
 
 ## Narrative Relevance to Francesca
 
@@ -548,5 +610,3 @@ This is the famous speech by Leon thenight before the start of his full campaign
 This is for documents where Leon is very relevant, but we haven't included a link to every document Leon is in: [Biological Weapon Arc](../../arcs/leon-blueprint-pursuit-and-shipwreck.md)
 
 How he looks: [Leon's Apperance](./leon-appearance.md)
-
-

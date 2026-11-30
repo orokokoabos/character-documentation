@@ -270,3 +270,14 @@ Her Navy service improved her basic living conditions through comfortable dormit
 
 For further established background and clearly marked developmental interpretations, see [Early Life and Entry into the Grand Navy](../early-life-and-navy-entry.md)
 
+## The Dismissal and Pheme's Discarded Identity
+
+After the disastrous [Admiral campaign](../../arcs/francesca-vs-assassin-syndicate.md), Francesca changes her face, voice, clothing, name, and manner of speaking. She retains her memories and personality but treats Francesca as a discarded identity whose reputation no longer feels personally hers. Insults to the former admiral therefore do not register as insults to Pheme; she can even mock that identity herself.
+
+The analogy is to emotional investment in different online accounts. The person is the same, but ridicule of an identity they no longer claim need not hurt their investment in the identity they now consider theirs. This is not amnesia, a new biological person, or a separate personality taking over.
+
+Salore humiliated the Francesca she no longer identifies with. Her grudge loses its personal relevance without forgiveness or forgetting. About a year after dismissal, Pheme meets him by chance. She recognizes him, he does not recognize her, and they begin traveling together. This supplies the connection between their TTC confrontation and later relationship.
+
+## A Record of Feats and Selective Institutional Service
+
+Before seeking promotion, she wants a record of victories over famous criminals and has little interest in patrols, civilian support, or arresting obscure offenders. She turns to ordinary service when Admiral rank becomes useful for obtaining a fleet to find Salore. The resulting temporary performance of duty does not establish a change in her priorities. Her abandonment of command responsibilities and the Navy's tolerance of earlier killings are documented in the Admiral arc.

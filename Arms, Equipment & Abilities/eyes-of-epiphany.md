@@ -52,7 +52,7 @@ The assassination attempt therefore fails. It gives her a tool she can actually 
 
 Before receiving them, she cannot visually perceive mana particles. Her inability to cast magic also provides no alternative magical means of seeing them.
 
-Afterward, she can see its constituent particles and examine their arrangements visually.
+Afterward, she remains unable to cast conventional magic, but she can see its constituent particles and examine their arrangements visually.
 
 ## Relationship to Her Predictive Calculations
 

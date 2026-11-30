@@ -28,7 +28,7 @@ She may simply value satisfying her personal desire more than following that con
 
 Likewise, she can experience powerful emotions without allowing them to interfere with her ability to reason.
 
-Her earlier failure to regulate her frustration during the TTC confrontation was not caused by a lack of the necessary ability. She already understood emotional regulation but failed to apply it consistently in that situation.
+Her earlier failure to regulate her frustration during the TTC confrontation was not caused by a lack of the necessary ability. She already understood emotional regulation but failed to apply it consistently in that situation. Her anger at an unidentified opponent keeping up with her worsens her predictions and strategy; Salore's separate panic and lack of access to his weapon bag also limit his performance. The Navy interrupts the undecided fight. See [the TTC event account](../../arcs/TTC.md#both-fighters-perform-below-their-best) and [Self-Assessment](./psychologself-assessment-and-unrecognized-error.md#5-the-ttc-incident--learning-through-experience).
 
 ## Emotional Desires Can Persist Despite Intellectual Certainty
 

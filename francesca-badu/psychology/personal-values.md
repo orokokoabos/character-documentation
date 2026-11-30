@@ -121,3 +121,9 @@ Her personal preferences, her understanding of the legal framework, her capacity
 ## CTA
 
 After reading this, I recommend reading God Complex to better understand her: [God Complex](./god-complex.md)
+
+## Confidence and the Desire for More Admiration
+
+Her desire to be universally attractive should not be reduced to insecurity. She knows she is already exceptionally beautiful. Like a wealthy person who continues wanting more wealth, she wants more admiration without first believing that what she has is inadequate or false. She may dislike a contrary opinion because she prefers a different result, without that opinion causing self-doubt. Her later reality rewrites amplify this existing preference; they are not an attempt to discover whether she is attractive.
+
+The [sequel ending](../../sequel-story/sequel-story-events/extinction-of-infinity.md) records the extreme scope she gives that preference once able to act across realities.

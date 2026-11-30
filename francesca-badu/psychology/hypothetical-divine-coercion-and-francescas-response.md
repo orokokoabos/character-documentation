@@ -299,3 +299,49 @@ They are not speculative psychological predictions about a real human being with
 ---
 
 **Basically, this is just pure hatred. She understands and knows she will not win, yet she will do anything possivle to make god feel anything, because of pure hatred and the need for god to suffer because of what he does to her**
+
+## Sequel Spoilers — End-of-Franchise Francesca
+
+**Read the [sequel documentation](../../sequel-story/) before this section.** This branch concerns Francesca at the end of the franchise, after her reality-warping abilities and later reach across realities have been established. It must not be attributed to teenage, Navy, Pheme-era, or other main-story versions.
+
+### A Separate Counterfactual
+
+This remains an author-established hypothetical, not an event in the story. It uses the Christian God as the stipulated omnipotent being; that deity is not being added to the setting.
+
+The scenario temporarily substitutes its divine premise for the canonical cosmological arrangement. It should not be read as introducing a second absolute authority alongside the Researcher, resolving a conflict between them, or making Francesca capable of interfering with the Researcher. The Researcher's canonical place remains unchanged.
+
+The deity imposes the same inescapable loss of beauty and conditions established earlier. Even end-of-franchise Francesca cannot defeat this God, undo the imposed condition, or use reality alteration and time travel as a loophole. Her immense abilities do not invalidate the hypothetical's premise.
+
+### The Additional Conditions
+
+This branch applies if Francesca has genuinely established that suffering inflicted on conscious beings causes God distress. She does not merely assume that it works. Her intelligence alone does not reveal God's private experience.
+
+The scope of that confirmation must match the scope of the retaliation: the branch stipulates that the suffering of the conscious beings she targets across realities genuinely contributes to the distress she seeks to cause.
+
+It also assumes that she can bring those beings under her control and sustain the campaign indefinitely, and that God does not prevent it. An omnipotent God could stop her. His nonintervention is a condition needed for the continuation, not something she can force on him or a theological prediction about Christianity.
+
+### Scope Beyond Earth
+
+Under those conditions, Francesca would extend the campaign beyond Earth or humanity. She would target conscious life capable of suffering throughout the universes, alternate realities, parallel dimensions, and other domains within her established reach. Species and location would not protect a being merely because it is nonhuman or exists in a different reality.
+
+She would enslave those populations and use her reality-warping power to maintain extreme physical and psychological suffering. The object is sustained suffering rather than a quick extinction. Indefinite continuation is the relevant difference from the main-story branch, whose practical possibilities can be limited by her capabilities and remaining natural lifespan.
+
+### Prolonged Retaliation
+
+Her objective would be to make the suffering as severe and enduring as she can, insofar as that causes God distress. She would manipulate minds and experiences as well as bodies, exploiting individual fears and using cycles of apparent hope and its loss. Her intelligence would continually develop further ways of sustaining the campaign. These establish its psychological scope without specifying methods or a graphic sequence.
+
+She would intend this to continue eternally, rather than for a fixed punishment, until an apology, or until a concession she expects to obtain. That intention does not establish that she can compel God to allow an eternity of it: indefinite duration remains contingent on the stipulated conditions continuing.
+
+### Hatred Rather Than a Theory of Victory
+
+Her motivating emotion is overwhelming hatred toward the being who took away what she values most. The description that every atom of her body is filled with hatred conveys its intensity; it does not introduce a literal atomic mechanism or new power.
+
+She does not need to believe she will win, make God restore her beauty, or eventually force him to change his decision. Her immediate purpose is retaliation itself. As long as she knows the suffering hurts him and she remains able to cause it, she wants to continue. What God ultimately chooses to do is outside her control.
+
+The suffering beings are the means of retaliation, not the source of the grievance. She need not hate them, think they deserve it, or enjoy their suffering for its own sake. This explains her motive without reducing her responsibility for choosing to inflict it.
+
+### What This Adds to the Existing Hypothetical
+
+The main-story account establishes her conditional willingness to harm humanity and, if the circumstances permit, prolong human suffering. This sequel branch extends the same underlying response through her later capabilities: an existence-wide campaign against conscious life within her reach, intended to continue without end.
+
+It does not make this her ordinary goal in canon. It does not change beauty's position as her highest personal priority or suggest that she normally seeks suffering for its own sake. The extreme retaliatory objective arises under the hypothetical's imposed deprivation, confirmed means of causing God distress, and stipulated opportunity to act.

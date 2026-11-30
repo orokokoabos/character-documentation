@@ -6,9 +6,13 @@ Salore, the **world's fourth-most-wanted criminal**, bought the bag for an enorm
 
 ## Origin and ownership
 
-Centuries before the main story, a **vampire monarch** governed a province under [Demon King Malu](../other-characters/demon-king-malu). He created the bag as a potential military logistics tool: soldiers could transport practically unlimited supplies, equipment, and weapons, with possible applications in espionage and covert transportation. The project was never widely implemented because putting it into practice demanded too much work. The bag survived, passed through successive owners, and was eventually offered for sale at an extremely high price. Salore purchased it; the precise price, rediscovery circumstances, and intermediate ownership history are unknown.
+Centuries before the main story, a **vampire monarch** governed a province under [Demon King Malu](../other-characters/demon-king-malu.md). He created the bag as a potential military logistics tool: soldiers could transport practically unlimited supplies, equipment, and weapons, with possible applications in espionage and covert transportation. The project was never widely implemented because putting it into practice demanded too much work. The bag survived, passed through successive owners, and was eventually offered for sale at an extremely high price. Salore purchased it; the precise price, rediscovery circumstances, and intermediate ownership history are unknown.
 
 Salore used the bag both as an **arsenal** and an everyday storage container. Its goose and black mamba were already living inside before he bought it. After Salore's death in the G-Rank Free For All, Francesca **takes** the bag rather than receiving it through a formal inheritance. She fights with its contents during that same battle, retains it afterward, and occasionally adds belongings of her own. Ownership does not imply that she habitually uses every item or even brings the bag to later fights.
+
+### Lack of Access During the TTC Fight
+
+During Salore's first confrontation with Francesca at [TTC](../arcs/TTC.md), Sylvia is carrying the bag. He has no safe opportunity to retrieve it while defending her, so he fights without access to its arsenal. Possessing the bag does not mean he uses its weapons in that encounter.
 
 ## Interior, kingdom, and ordinary contents
 
@@ -279,5 +283,3 @@ The event sequence is documented in [Glyph vs the Grand Navy — The G-Rank Free
 The bag matters directly to Francesca because she **takes it from Salore's body before the G-Rank Free For All has ended** and uses its weapons against surviving G-rank opponents. Most notably, she combines the **sniper rifle**, **delayed-voice megaphone**, and her own **high-speed local calculations** to time the final opponent's death with the playback of **“Checkmate.”** The megaphone does not predict the future; her brain supplies the calculation. She retains the bag afterward without routinely carrying it into later fights.
 
 The bag also places Francesca in contact with the goose, **the only known individual to understand her genuine psychology**. It reaches that understanding in about **two days**, partly by exchanging food or favors for answers to targeted questions. Francesca knows she has been understood but tolerates the goose because it has **no motivation to expose her** and would rather protect the work of centuries.
-
-
