@@ -1,6 +1,6 @@
 # Rhone
 
-The name has a circumflex whose placement has not been confirmed. This file uses **Rhone** provisionally rather than inventing an accented spelling.
+Actually "Rhône".
 
 Rhone is one of the main story's recurring protagonists. His story starts with a coal mine, a mistake, and a struggle to survive without relying on his magic. In the sequel he is an established figure on the sidelines before becoming one of the three combatants in the final confrontation with Francesca and Malu.
 
@@ -41,7 +41,7 @@ He joins an arc about a vengeful spirit unrelated to Malu and meets protagonists
 
 Rhone travels farther into the southwest, beyond the indigenous territories, and joins Glasgow Biotechnology. His kindness, empathy, and willingness to listen make him someone the company trusts to speak to Meursault, the former leader of the Succession, in custody. They become close friends, and Meursault mentors him, helping him improve both as a fighter and as a magic user. As Meursault's restrictions ease, he is trusted to move around and can eat in the cafeteria with others.
 
-Rhone has largely avoided thinking about the conflict over demi-humans because he sees it as a sensitive subject. At Glasgow he begins to confront it. He comes to oppose harming people who did not choose to carry or spread the disease. That is Rhone's position; the wider story also depicts the genuine danger of the disease, including a village dying after a demi-human is allowed to go free.
+Rhone has largely avoided thinking about the conflict over demi-humans because he sees it as a sensitive subject. At Glasgow he begins to confront it. He comes to oppose harming people who did not choose to carry or spread the disease. That is Rhone's position.
 
 Gordopp is an S-rank creature who becomes deeply attached to Meursault during his time in custody. It cannot speak human languages, but can communicate by placing an idea directly in someone's mind: instead of saying a word like “hello,” it conveys the concept without needing a shared language. It can also create illusions. Gordopp and Meursault's full relationship and the mechanics of its abilities belong in their own documentation when those notes are ready.
 
@@ -51,7 +51,7 @@ In the final arcs, the World Government brings together powerful fighters agains
 
 Rhone is miles away with several of the series' other fighters, some of whom he has only just met. When Gordopp's messages stop, he knows Meursault was with it and assumes that Meursault is dead too. He leaves the group to find Francesca. His assumption is wrong.
 
-Rhone ambushes her in a rage and pours everything into his bird magic. He may be around SS rank by this point. The notes describe his output as “200%” to convey the intensity of his all-out attack. Hundreds of attacking birds cause enough destruction to devastate the city, and thousands of birds swarm the wider area. Francesca is interested in a kind of ability she has never seen before and lets the fight continue long enough to observe it. Rhone keeps attacking. Once she has seen enough, she moves before he can react, separates his torso from his legs, and individually kills every bird across the city with her bare hands. She does not use magic or an area attack to clear the swarm.
+Rhone ambushes her in a rage and pours everything into his bird magic. He may be around SS rank by this point. The notes describe his output as “200%” to convey the intensity of his all-out attack. Hundreds of attacking birds cause enough destruction to devastate the city, and thousands of birds swarm the wider area. Francesca is interested in a kind of ability she has never seen before and lets the fight continue long enough to observe it. Rhone keeps attacking. Once she has seen enough, she moves before he can react, separates his torso from his legs, and individually kills every bird across the city with her bare hands at a speed faster than light, it appears like all the birds suddenly died mid air at the same time, that's how fast she was, and there was thousands of birds spanning across the entire city all at the same time. She does not use magic or an area attack to clear the swarm.
 
 **Scene presentation:** Francesca is absent from the aftermath shot. Rhone's legs are still upright; his torso lies on the ground out of frame. Blood spurts as thousands of birds fall from the sky. The shot shows the result of what happened before he could react.
 
@@ -69,7 +69,7 @@ People know Rhone and feel safer because he can defeat threats others cannot. He
 
 The sequel's initial protagonists fight a cult trying to resurrect the legendary Malu. The World Government and other authorities know about the conflict, while most of the public only sees worsening environmental crises and does not know why they are happening. The protagonists fail, many die, and Malu returns in his own body. This is distinct from the main-story fight, when Malu was limited by Orca's body and lost access to it before either he or Francesca won. The old match does not demonstrate that main-story Francesca could have matched Malu in his original body.
 
-Rhone initially thinks he may be strong enough to defeat the resurrected Malu and that the rest of the world cannot handle him. Malu announces that he intends to free Francesca from the prison she has been held in since the end of the main story so they can fight again. The method of release and the detailed fight mechanics are left for the sequel account.
+Rhone initially thinks he may be strong enough to defeat the resurrected Malu and that the rest of the world cannot handle him. Malu announces that he intends to free Francesca from the prison she has been held in since the end of the main story so they can fight again. 
 
 Hearing Francesca's name brings back Rhone's defeat. Even though he thinks he might now be able to stand alongside both fighters in power, the thought of facing her still terrifies him centuries later. He initially refuses to intervene and hopes Francesca will defeat Malu before he destroys the world.
 
