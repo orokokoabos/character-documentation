@@ -40,12 +40,6 @@ He will not commit rape or engage in sexual acts involving children.
 
 His refusal of rape is not established as a general commitment to others' autonomy or a compassionate conscience. He considers a man who resorts to rape weak, undesirable, and a failure according to his own standards of masculinity. His pride makes him reject being such a person.
 
-That is **Salore's self-centered explanation**, not the author's claim about why real-world perpetrators commit rape or a defense of the belief.
-
-His refusal of sexual acts involving children is separately established. A specific psychological explanation for that boundary has not yet been supplied.
-
-These boundaries do not make his murders, manipulation, or other wrongdoing morally benign.
-
 ## Vanity and Entitlement
 
 Salore places substantial importance on appearance.
