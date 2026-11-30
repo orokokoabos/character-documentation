@@ -321,6 +321,28 @@ She is frustrated to be sealed, but is broadly content. She thinks it was impres
 
 A person calling on her can communicate with her directly in their head. Leon, who is constantly thinking about her, first makes contact accidentally and is the only person shown speaking with her during this imprisonment. They have spoken intermittently by the time of the last stand. Sometimes Francesca ignores him; Leon mistakes her silence for a problem with the contact. This communication is analogous to hearing Malu speak through the Black Ring, but Francesca is alive and no ring, possession, or summoning out of the seal is established for her. Any comparison to a “spiritual connection” describes the experience, not a separate power system.
 
+### Leon's Dependence and Francesca's Conditional Comfort
+
+After Francesca is sealed, Leon loses much of the foundation of his courage. He repeatedly doubts whether he can continue, especially without her physically present. When he makes contact, he asks her what he should do. From his tone, the way he phrases the question, and his behavior since the sealing, Francesca immediately recognizes how heavily his emotional stability depends on her.
+
+She asks how he feels without her there. Leon tells her that he feels like nothing. This confirms her assessment, and her approach to him changes.
+
+Francesca remains broadly content with her own situation in the In-Between. She is not desperately recruiting Leon to rescue her. However, she is curious about what will happen if he continues, finds the prospect entertaining, and wants him to keep making people remember her. She prefers a final stand to a war that simply ends with surrender: she thinks that ending will make her place in the history books more impressive and keep her relevance firmly established.
+
+Their contact is not limited to a voice directly in Leon's head. They can also meet in a separate space where they perceive one another as present and contact feels real. The author describes this as their souls meeting rather than their physical bodies entering that space. Orca and Malu have comparable meetings. This does not mean that Francesca's living body leaves the seal, and the precise mechanics of the shared space have not yet been explained.
+
+On numerous occasions when Leon breaks down or says he no longer wants to continue, Francesca meets him in that space and hugs him. She tells him, “I love you,” and urges him to continue for her as well. In these exchanges, she performs concern to keep him going; her statements are not evidence that she shares his cause or genuinely needs his victory.
+
+This is a recurring pattern throughout this period, not a single crisis. Every few days, Leon again says that he does not want to keep doing this and wants to stop. Francesca repeatedly responds by insisting that he keep going, renewing the pressure and conditional comfort described above.
+
+The comfort is paired with pressure. She tells him that continuing is his life's purpose, that he has nothing else, and that stopping would make him worthless. Arrest and possible execution become part of the picture of a future without the campaign. This is the constricted future she reinforces for him, not an objective claim that he has no other possible purpose.
+
+She also threatens to stop looking at him, stop talking to him, and no longer be there for him if he gives up. Even when he explicitly says he does not want to do this anymore, she insists that he must continue. The affection and reassurance therefore come with a condition: he must keep fighting to retain the contact on which he now depends.
+
+She does not need to promise victory to motivate him. She tells him that he will probably lose but that he must keep going for her anyway. Throughout their contact, she urges him to make people remember her. Her interest in his continued resistance and its historical impression remains distinct from concern for his welfare.
+
+The explanatory wording above records the supplied meaning of their repeated conversations; apart from the explicitly supplied “I love you,” it does not establish a finalized verbatim dialogue script.
+
 ### Meursault at the Entrance
 
 Leon is among the first to rush forward. His side is losing, and the other fighters are trying to break into the temple around him. Meursault stands at the entrance and fights him one-on-one. Meursault founded the Succession and was its former leader; by this point he fights on the side opposing Leon. He lost his entire right arm at Morgan and fights here with his left arm.
@@ -335,7 +357,7 @@ The advance is a deliberate echo of [Aidos walking into Azerina's beam](../aidos
 
 Both fighters are giving everything because each believes he is saving people by defeating the other. Meursault is trying to stop Leon and the extermination campaign. Leon believes that freeing Francesca and defeating the opposing side is how he can save humanity. Their parallel determination does not mean they agree on whose lives they are saving or what saving everyone means.
 
-While Leon is still advancing through the fire, Francesca asks him why he is doing this. He screams:
+While Leon is still advancing through the fire, Francesca reminds him that she has already told him he is going to lose. She has calculated that his regime will lose this fight and sees no point in continuing in terms of achieving victory. She then asks why he keeps fighting. Her earlier insistence that he continue despite likely defeat is part of the context: she has encouraged the last stand for its interest and its contribution to her legacy, not because she expects him to win. The reminder and question are documented by meaning here, without inventing their exact wording. He screams:
 
 > Because I love you and because I love humanity.
 
