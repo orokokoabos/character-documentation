@@ -56,7 +56,17 @@ The Syndicate also emerges damaged; this is one cause of the hostility and milit
 
 After being fired, Francesca constructs a new identity. Over approximately a week, she acquires books about medicine, biology, and surgery. She has never learned these subjects before. She reads an enormous collection—described as a library's worth—in about a day and rapidly learns the relevant knowledge.
 
-She then kidnaps roughly six innocent people and practices cosmetic surgery on them over the following days. There is no anesthesia, and every captive dies. Her expression is one of concentrated attention rather than delight in their pain: she wants to perfect the techniques before using them on herself. The absence of sadistic enjoyment does not make the victims' suffering accidental or remove her choice to use them.
+The victims are one randomly encountered family of approximately six people living in a rural area. Francesca enters their home at night. When the family's dog barks and charges at her, she kills it with a single kick without looking at it, intending to prevent it from waking people. She goes upstairs, restrains the family, and confines everyone in their basement.
+
+She leaves them there without food and returns with surgical supplies after approximately one or two days. The basement has no separate rooms. She uses an ordinary dinner table rather than a surgical table, and the other family members are forced to witness the procedures from the corner (because there are no other rooms and Francesca doesnt care enough to move them). There is no anesthesia.
+
+She begins with the adults, starting with an elderly family member. The person struggles and screams while the children cry nearby. Francesca remains absorbed in the procedure. When the patient loses consciousness, she continues working. Her adult victims die from the procedures and blood loss.
+
+She then deliberately inflicts severe facial injuries on the children to practice increasingly difficult reconstruction, for example burning their face. Her intention is to challenge herself beyond the earlier procedures and perfect her precision. She regards working on a child's smaller facial structures as a more demanding test. She nearly restores one child's face, then leaves the child without care or food, and the child dies over the following days. She repeats the pattern with the other child. Ultimately, every member of the family dies.
+
+Her expression throughout the practice is one of intense concentration. She is focused on perfecting the techniques.
+
+The entire learning and practice period takes approximately one week. By its end, her plastic-surgery technique is impeccable.
 
 Once satisfied, she performs surgery on herself. She changes her face, clothing, name, voice, and manner of speaking. The arc ends with this reconstruction. The precise methods of self-surgery and every intermediate step have not been supplied.
 
