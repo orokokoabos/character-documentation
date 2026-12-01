@@ -341,6 +341,16 @@ She also threatens to stop looking at him, stop talking to him, and no longer be
 
 She does not need to promise victory to motivate him. She tells him that he will probably lose but that he must keep going for her anyway. Throughout their contact, she urges him to make people remember her. Her interest in his continued resistance and its historical impression remains distinct from concern for his welfare.
 
+#### Example: Comfort Made Conditional on Continuing
+
+In one of their meetings in the separate manifested space, Leon hugs Francesca and cries while she strokes his hair to comfort him. The following exchange records the author's approximate recollection, not a finalized verbatim script.
+
+Francesca asks who he has to love him. Leon answers that he has nobody. She tells him that she loves him. While he is still crying, she asks the same question again: who does he have to love him? This time, Leon answers that he has her.
+
+She then tells him that if he steps down or surrenders, he will have nobody, because she will no longer love him. She also tells him that he would be a waste of time and resources, a drain on the earth, and a stain on the universe.
+
+She delivers this pressure during the same encounter in which she holds and comforts him. The example is part of the recurring pattern described above: her reassurance is coupled with the threat that abandoning the campaign will cost him her love and attention.
+
 The explanatory wording above records the supplied meaning of their repeated conversations; apart from the explicitly supplied “I love you,” it does not establish a finalized verbatim dialogue script.
 
 ### Meursault at the Entrance
