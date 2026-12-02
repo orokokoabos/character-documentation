@@ -15,6 +15,14 @@ The Worst Admiral in History (after the Syndicate campaign)
 
 ## Appearance
 
+### Facial Scar During Her Navy Career
+
+Francesca has a large scar extending across the middle of her face. The supplied image is a reference for its placement: a long, roughly horizontal line across the upper cheeks and bridge of the nose, beneath the eyes.
+
+She receives the injury during approximately her first week of Navy training, when she is still relatively weak. Although the scar mars her facial features, people generally think it looks cool and do not regard it as a problem. She retains it during her Navy career.
+
+After her dismissal, she removes the scar as part of the plastic surgery through which she adopts the identity Pheme. It is therefore part of her Navy-era appearance, not her subsequent Pheme appearance.
+
 ### Clothing Across Her Navy Career
 
 Francesca generally keeps the same outfit throughout her Navy appearances before becoming an Admiral, rather than receiving a different costume for each arc. Her earlier preference for the Captain's uniform over the entry-level uniform remains part of her reason for initially seeking promotion.
