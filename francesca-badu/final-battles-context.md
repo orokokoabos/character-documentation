@@ -14,6 +14,10 @@ The result is presented as an execution of much of the franchise's familiar figh
 
 Combatant protagonists who are not suitable for the direct confrontation may also die fighting elsewhere in the war against Leon's regime. Their deaths should not be reassigned to Francesca merely because they occur during the final arcs. A complete name-by-name roster has not been provided.
 
+## Multiple Fronts and Meursault's Command
+
+The war against Leon's regime is worldwide and has multiple fronts. Meursault is one of the leading protagonists of the final arcs and commands one of the most important fronts, with the World Government's agreement. His experience commanding the Succession is the basis for entrusting him with this role. His contribution therefore extends beyond his individual fight against Leon at the temple; the detailed campaign on his front remains to be supplied.
+
 ## Established Exceptions and Particular Events
 
 - [Meursault](../other-characters/meursault.md) survives the main story. He witnesses Gordopp's death and later defeats Leon at the temple.

@@ -476,6 +476,12 @@ The established parts of his final contribution are recorded below. The complete
 
 
 
+### Command of a Major Front Against Leon
+
+During the final few arcs, Meursault is one of the leading protagonists, not merely a returning supporting fighter. The war against Leon's regime takes place worldwide across multiple fronts, and he commands one of the most important of those fronts.
+
+His experience leading the Succession gives him relevant command experience. The World Government agrees to place him in charge of this specific front on that basis. This is a particular wartime command appointment, not a statement that he commands every front or that the World Government endorses his earlier terrorist methods.
+
 ## The Final Main-Story Battles
 
 Francesca kills Gordopp in front of him during the final confrontation and leaves him alive in shock. Rhone wrongly assumes Meursault died too when Gordopp's messages stop. Later, Meursault holds the temple entrance against Leon, fighting with his left arm after losing his entire right arm at Morgan. His fiery projectile shower and sustained inferno beam stop Leon's effort to reach the monks and free Francesca. Leon turns to ash immediately after his final line. The detailed established sequence is in [Leon's last stand](./leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple).

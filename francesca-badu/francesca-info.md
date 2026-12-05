@@ -15,6 +15,16 @@ The Worst Admiral in History (after the Syndicate campaign)
 
 ## Appearance
 
+### Physical Features and the Change to Pheme
+
+During her Navy career, Francesca has dark brown hair, gray eyes, and fair skin, with a large scar across the middle of her face. The scar runs roughly horizontally across her upper cheeks and the bridge of her nose, beneath her eyes, as shown in the supplied scar reference.
+
+She receives the injury during approximately her first week of Navy training, when she is still relatively weak. Although it mars her facial features, people generally think the scar looks cool and do not regard it as a problem.
+
+After her dismissal, she removes the scar during the plastic surgery through which she adopts the identity Pheme. She also changes her hair to mahogany brown, leaning toward the reddish side of that color while remaining mahogany brown.
+
+Her actual eye color remains gray after the surgery. As Pheme, she sometimes wears colored contact lenses that change the apparent color of her eyes. This technology exists in the setting; the lenses do not establish a permanent change in her eye color.
+
 ### Clothing Across Her Navy Career
 
 Francesca generally keeps the same outfit throughout her Navy appearances before becoming an Admiral, rather than receiving a different costume for each arc. Her earlier preference for the Captain's uniform over the entry-level uniform remains part of her reason for initially seeking promotion.
