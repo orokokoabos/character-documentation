@@ -87,3 +87,9 @@ After Meursault's arrest, **Oro** takes over the Succession.
 The organization continues into later storylines under that leadership. Its precise structure, Oro's character, and the full course of those events have not yet been supplied.
 
 Meursault's later development at Glasgow and eventual return as a protagonist should not automatically be attributed to the organization remaining under his control.
+
+## Foxden: Defeat and Rejected Reinforcements
+
+During the war against Leon, approximately three Succession squads are present in Foxden, Columbia's capital. World Government forces, Columbia's pro-demi-human militia, and other defenders object to the Succession's malicious fighting methods, while the Succession argues that defeating the anti-demi-human attackers is what matters. Columbia's government argues over whether to accept help from terrorists. Leon's infiltrating forces exploit the failure to cooperate, crush the defending forces, and take the capital.
+
+Oro wants to send reinforcement squads when he hears of the defeat, but Columbia's government refuses his help. The [Columbia account](../columbia.md#infiltration-and-the-fall-of-foxden) records the supplied episode. This particular rejection should not be replaced by an assumption that every pro-demi-human force accepts the Succession wherever it intervenes.
