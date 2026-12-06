@@ -92,4 +92,6 @@ Meursault's later development at Glasgow and eventual return as a protagonist sh
 
 During the war against Leon, approximately three Succession squads are present in Foxden, Columbia's capital. World Government forces, Columbia's pro-demi-human militia, and other defenders object to the Succession's malicious fighting methods, while the Succession argues that defeating the anti-demi-human attackers is what matters. Columbia's government argues over whether to accept help from terrorists. Leon's infiltrating forces exploit the failure to cooperate, crush the defending forces, and take the capital.
 
+During the Foxden conflict, the Succession also blows up a building where Leon's forces are holding hostages, intending to kill the regime members inside. [Simon](../../other-characters/simon.md), the head researcher working against Leon's regime, dies in the attack. This is a concrete example of the methods the other defenders oppose.
+
 Oro wants to send reinforcement squads when he hears of the defeat, but Columbia's government refuses his help. The [Columbia account](../columbia.md#infiltration-and-the-fall-of-foxden) records the supplied episode. This particular rejection should not be replaced by an assumption that every pro-demi-human force accepts the Succession wherever it intervenes.
