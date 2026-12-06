@@ -71,3 +71,7 @@ It involves numerous nations, factions, organizations, and individuals with diff
 As tensions escalate, the opposing alliances become involved in a worldwide ideological and military conflict.
 
 This organization appears around the final arcs / the end game of the series and is defeated at the very end, at the end of the series, ending the war and the main series' story.
+
+### The Assassin Syndicate's Personal Motive for Joining
+
+The [Assassin Syndicate](./the-assassin-syndicate.md) fights on Leon's side. Its leader, [Katarina](../other-characters/katarina.md), chooses this allegiance because she believes supporting Pheme is what her non-biological brother Salore would want. His many letters home during his travels have made her aware of Pheme and their relationship, but she does not know Pheme is actually the former Navy officer Francesca. This establishes a personal reason for joining the regime's side without establishing that Katarina shares Leon's ideological convictions.
