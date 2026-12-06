@@ -34,7 +34,7 @@ The company has branches or offices in selected places that permit its operation
 
 Established locations include an office at the **Trinity Trade Center** and a branch operating in **Morgan**.
 
-Colombia is given as a possible example of another office or regional headquarters; its precise branch arrangement has not been fixed in this account.
+Columbia is given as a possible example of another office or regional headquarters; its precise branch arrangement has not been fixed in this account.
 
 The company does not have offices in the Kingdom of Liskara or the Glyph Empire in the period described.
 
