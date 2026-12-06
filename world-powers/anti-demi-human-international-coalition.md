@@ -71,3 +71,13 @@ It involves numerous nations, factions, organizations, and individuals with diff
 As tensions escalate, the opposing alliances become involved in a worldwide ideological and military conflict.
 
 This organization appears around the final arcs / the end game of the series and is defeated at the very end, at the end of the series, ending the war and the main series' story.
+
+### The Syndicate's Entry and Withdrawal
+
+Katarina brings the Assassin Syndicate into Leon's camp because she believes supporting Pheme is what her brother Salore would want. His letters have made her aware of Pheme, but she does not know that Pheme is the former Navy officer Francesca.
+
+After months of worsening indecision and moral conflict over the killings, Katarina is forcibly removed by the Overseers Council. Overseer Hadie succeeds her and immediately withdraws the Syndicate to remain neutral: the war consumes resources without generating profit. Leon thereby loses one of his most important allies. See [the Syndicate's war and coup](./the-assassin-syndicate.md#leons-war-the-coup-and-neutrality).
+
+### The Succession's Intervention Against Leon
+
+The Succession, now led by Oro, fights against Leon's forces because his extermination campaign threatens demi-humans. The World Government and other pro-demi-human forces hesitate to commit fully to a terrorist organization but do not object when it independently intervenes against Leon. This does not establish formal integration into their command.
