@@ -87,3 +87,9 @@ After Meursault's arrest, **Oro** takes over the Succession.
 The organization continues into later storylines under that leadership. Its precise structure, Oro's character, and the full course of those events have not yet been supplied.
 
 Meursault's later development at Glasgow and eventual return as a protagonist should not automatically be attributed to the organization remaining under his control.
+
+## Oro's Succession in the War Against Leon
+
+Under Oro, the Succession fights against Leon's forces during the worldwide war. Its pro-demi-human position puts it in direct opposition to Leon's extermination campaign.
+
+The World Government and other pro-demi-human forces are reluctant to fully commit to cooperation with a terrorist organization. Nevertheless, when the Succession intervenes and independently attacks Leon's forces, they do not object to those interventions. Tolerating its participation against a common enemy does not establish a formal alliance, shared command, or endorsement of its terrorist methods.
