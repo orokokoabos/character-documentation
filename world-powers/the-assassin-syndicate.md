@@ -29,3 +29,11 @@ The organization operates worldwide and conceals its headquarters. Its scale is 
 ## Scope
 
 No complete account of the Syndicate's independent history is supplied here. Additional details should be added when the organization itself is explained rather than inferred from its name.
+
+## Allegiance During the War Against Leon
+
+During the final worldwide war, the Assassin Syndicate fights on Leon's side under Katarina's leadership. She considers what Salore, whom she regards as her brother, would want and concludes that supporting Leon's side means supporting Pheme.
+
+Salore has written many letters home during his travels with Pheme, so Katarina already knows about Pheme and their relationship. She does not know that Pheme is the same Francesca whom the Syndicate previously fought during the Admiral arc. Her later support therefore does not establish that she knowingly reconciles with that former admiral.
+
+See [Katarina](../other-characters/katarina.md#letters-about-pheme-and-allegiance-in-the-final-war) for the personal motive behind this allegiance. The Syndicate's individual deployments and battles in the final war remain to be explained.
