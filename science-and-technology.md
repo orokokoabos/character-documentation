@@ -30,7 +30,7 @@ Their specific mechanisms have not been supplied here.
 
 ### Surveillance
 
-In places such as **Colombia**, security cameras or comparable surveillance devices exist.
+In places such as **Columbia**, security cameras or comparable surveillance devices exist.
 
 Their operation uses magic rather than simply reproducing real-world camera electronics. Such equipment is not present everywhere.
 
@@ -68,7 +68,7 @@ The exact processes used for particular products should be explained when suppli
 
 ## Limits of Comparison
 
-Colombia's broad comparison with a technologically developed country such as the United States is an aid to understanding its role, not an incorporation of that country's literal history or technology.
+Columbia's broad comparison with a technologically developed country such as the United States is an aid to understanding its role, not an incorporation of that country's literal history or technology.
 
 Likewise, a vehicle, camera, or treatment that resembles something familiar is not evidence that every real-world dependency of that invention exists here.
 
