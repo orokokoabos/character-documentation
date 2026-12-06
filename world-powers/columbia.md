@@ -20,8 +20,12 @@ Columbia's government is divided. Some insist that terrorists cannot be allowed 
 
 Approximately three Succession squads are in Foxden, alongside World Government squads and other pro-demi-human forces. Leon's forces crush all of these defending forces and take the capital. This establishes the destruction of the defending units, without specifying the individual fate of every member.
 
+## The Building Attack and Simon's Death
+
+Leon's forces hold hostages in a building during the conflict. The Succession blows up the building to kill the regime members inside. Simon dies in that attack. His death is therefore caused by the Succession, despite his work opposing Leon's regime, and gives a concrete example of why the other defending factions object to its methods. The exact timing of the attack within the battle remains unspecified.
+
 ## Oro's Proposed Reinforcements
 
 When Oro hears what happened, he wants to send reinforcement squads. Columbia's government refuses the Succession's help even after the defeat.
 
-This episode shows a concrete limit to the broader tolerance of the Succession's interventions elsewhere. Sharing an enemy does not ensure cooperation. Simon's fate, the research program's fate after the takeover, and the subsequent course of the capital's occupation have not yet been supplied.
+This episode shows a concrete limit to the broader tolerance of the Succession's interventions elsewhere. Sharing an enemy does not ensure cooperation. The research program's fate after the takeover and the subsequent course of the capital's occupation have not yet been supplied.
