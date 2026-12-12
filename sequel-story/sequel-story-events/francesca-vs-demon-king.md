@@ -24,6 +24,21 @@ Their battle causes catastrophic damage and deaths worldwide. Rhone eventually d
 
 All three fight and can stand toe to toe in the exchange. All three qualify as [GM rank, Grand Marshal](../../power-ranks.md#gm-rank--grand-marshal), the provisional category introduced before Malu's resurrection. The scale is unprecedented even compared with the G-rank free-for-all and Francesca's endgame fight against possessed Orca. One established feat is movement so fast that they actually travel backward in time. That is literal within the fiction; the exact sequence and mechanism will be documented with the fight.
 
+## Rhone's Rank and Francesca's Timeless Victory
+
+When Rhone intervenes partway through the fight, he asks whether Francesca still remembers him. Their first encounter affected him profoundly, and he wants her to recognize how much stronger he has become. He declares that he will win because he is number one. His reliance on that title is defensive as well as assertive: he uses his standing as the strongest to reassure himself against the fear associated with her.
+
+Francesca responds that being number one is an illusion because she has already beaten everyone; they simply do not know it yet. This records the supplied exchange and its meaning rather than establishing a finalized verbatim dialogue script.
+
+Her statement concerns everyone who stands or will stand against her and the claim that someone else is the best. Its literal meaning depends on the coexistence of two perspectives in the setting:
+
+- **Francesca participating in the fight within time** has not yet won or acquired the later reality-warping powers. She accurately predicts her victory and, step by step, how she will reach those powers. The prediction is correct; the acquisition still occurs later in the chronological account.
+- **End-of-sequel Francesca**, after acquiring those powers, is exempt from time rather than confined to a later moment within it. From that timeless perspective, her victory already exists even at the point when the fight is taking place.
+
+She has therefore not yet won within the ongoing fight, while the version of her outside time has already won. Rhone does not know about that timeless victory when he invokes his number-one status. The line is not merely a boast about a likely future, nor does it require that her fighting self already possess the later powers.
+
+The statement does not place Francesca above the Researcher or establish that she can interfere with the Researcher.
+
 ## Outcome
 
 Francesca kills Rhone and Malu. By killing Malu she stops his threat to end the world, although she remains a villain herself. This does not erase the casualties of the confrontation or mean that her later aims are benevolent.
