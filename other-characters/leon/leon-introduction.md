@@ -123,6 +123,42 @@ His efforts eventually result in the formation of a large international coalitio
 
 Francesca's actions serve as an unintended catalyst for Leon's rise. She does not deliberately create his ideology, organize his movement, or plan the geopolitical consequences of her victories.
 
+## Early Campaign Friendships and Mello
+
+### His First Close Friendships
+
+During the early stages of his campaign, before he has ever met or spoken to Francesca, Leon meets many people. Some coworkers and people serving under his leadership become close friends whom he genuinely cherishes.
+
+These are his first real friendships in a very long time. He experiences that closeness as something new and exceptionally important. His attachment to these people is personal, not merely appreciation for useful subordinates.
+
+### Mello's Feelings and Their First Date
+
+One of those friends is **Mello**, a woman with whom Leon develops a particularly important friendship. After a few months, she develops romantic feelings for him. Leon initially regards her mostly as a friend.
+
+She begins making romantic advances, but his lack of experience means he does not initially recognize them. Mello is attractive, and people expect the two to begin dating. Once Leon understands her intentions, he is excited at the prospect of his first intimate relationship and agrees to date her.
+
+They go on one date. After he returns home and lies in bed reflecting on the day, he is happy about the beginning of his first relationship. At the same time, he feels overwhelming guilt. He cannot stop thinking that Francesca is the only woman he wants and that being with anyone else is wrong for him.
+
+He tells Mello that they should not continue dating. He does not abruptly cut her off, but they begin drifting apart. This hurts him because he deeply values their relationship and the new friendships he has made. Nevertheless, his guilt prevents him from continuing the romance.
+
+### Imagined Loyalty Before Any Meeting
+
+At this point, Leon and Francesca have never met or spoken. His sense of exclusivity is entirely his own: he feels that he cannot look at another woman or imagine being with anyone other than Francesca.
+
+Even looking at another woman can make him feel that he has seriously failed. He withdraws from the situation, thinks about what he believes he has done wrong, and focuses on Francesca to mentally cleanse or put aside the other thoughts. He apologizes to her in his mind for looking at someone else.
+
+The language of cleansing describes his own attempt to deal with his guilt. Francesca has neither imposed these rules nor entered a relationship with him. Even if they had already met, she would not care about the supposed disloyalty that troubles him.
+
+### Self-Imposed Restrictions on Fantasies
+
+Leon also deliberately suppresses intimate fantasies about Francesca. He idealizes and respects her so intensely that he regards imagining her in that way as disrespectful. The thought itself makes him recoil, and he tries to prevent himself from entertaining it.
+
+His imagined interactions include conversations and a life devoted to serving her. He imagines washing her clothes, cooking for her, cleaning everything, providing a house, and doing whatever she tells him to do. He imagines treating her like a god and taking care of every practical need. These domestic fantasies are part of his idealization and desire to devote himself to her; they are not plans they have discussed together.
+
+However, he excludes anything very intimate. Imagining Francesca in that way feels deeply wrong to him, and he tells himself that he cannot do it. His restriction is part of his own idealization of her, not a requirement she has communicated or an objective measure of how much someone respects another person.
+
+His guilt over Mello and other women therefore coexists with a prohibition against imagining intimacy with the very person he insists must be his only romantic focus.
+
 ## Leadership and Ruthlessness
 
 Leon becomes the principal organizer and leader of his movement.
