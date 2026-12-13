@@ -153,7 +153,9 @@ The language of cleansing describes his own attempt to deal with his guilt. Fran
 
 Leon also deliberately suppresses intimate fantasies about Francesca. He idealizes and respects her so intensely that he regards imagining her in that way as disrespectful. The thought itself makes him recoil, and he tries to prevent himself from entertaining it.
 
-When he imagines interactions with her, they are serious or conversational rather than intimate. His restriction is part of his own idealization of her, not a requirement she has communicated or an objective measure of how much someone respects another person.
+His imagined interactions include conversations and a life devoted to serving her. He imagines washing her clothes, cooking for her, cleaning everything, providing a house, and doing whatever she tells him to do. He imagines treating her like a god and taking care of every practical need. These domestic fantasies are part of his idealization and desire to devote himself to her; they are not plans they have discussed together.
+
+However, he excludes anything very intimate. Imagining Francesca in that way feels deeply wrong to him, and he tells himself that he cannot do it. His restriction is part of his own idealization of her, not a requirement she has communicated or an objective measure of how much someone respects another person.
 
 His guilt over Mello and other women therefore coexists with a prohibition against imagining intimacy with the very person he insists must be his only romantic focus.
 
