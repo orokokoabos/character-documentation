@@ -68,6 +68,12 @@ Supporting the victims of persecution does not oblige those nations to endorse t
 
 Meursault's exact awareness of that reputational harm is not established at every stage.
 
+## Oro's Succession in the War Against Leon
+
+Under Oro, the Succession fights against Leon's forces during the worldwide war. Its pro-demi-human position puts it in direct opposition to Leon's extermination campaign.
+
+The World Government and other pro-demi-human forces are reluctant to fully commit to cooperation with a terrorist organization. Nevertheless, when the Succession intervenes and independently attacks Leon's forces, they do not object to those interventions. Tolerating its participation against a common enemy does not establish a formal alliance, shared command, or endorsement of its terrorist methods.
+
 ## Occupation in Morgan
 
 The Succession takes control of a city in the anti-demi-human nation of [Morgan](../morgan.md) and demands policy changes.
