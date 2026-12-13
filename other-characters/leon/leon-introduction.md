@@ -409,6 +409,12 @@ While Leon is still advancing through the fire, Francesca reminds him that she h
 
 The instant Leon finishes screaming the line, Meursault's beam reduces him to ash. He dies immediately, with no pause or further dialogue. He is among the first deaths shown on screen in this phase because he rushed forward early; this is a statement about the presentation, not a count of the first casualties across the battlefield.
 
+### Existence After Death
+
+After dying in the battle, Leon becomes a [vengeful spirit](../../Arms%2C%20Equipment%20%26%20Abilities/vengeful-spirits.md). He therefore technically continues to exist after his body is reduced to ash.
+
+He does not appear again in the story. His death in the battle remains the end of his character's narrative role; his continued existence as a vengeful spirit does not establish a later return or additional scenes. No further details about his posthumous activity are supplied.
+
 ### Outcome and Framing
 
 The defenders win the final engagement, and Francesca remains sealed. The remaining attackers are killed, arrested, subdued, or otherwise stopped. Leon's death is part of the climactic defeat of his side, not an earlier assassination that leaves him absent from the last stand.
