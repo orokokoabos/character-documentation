@@ -250,7 +250,7 @@ Her intelligence allows her to construct extraordinarily detailed physical model
 
 Her predictive calculations can achieve exceptional accuracy, although they are not universally infallible.
 
-These capabilities are produced by her own brain. They are not magical abilities, and Francesca cannot use magic.
+These capabilities are produced by her own brain. They are not magical abilities, and Francesca cannot request mana through her own body. Her later use of Salore as an external casting medium is a separate development; see [the endgame account](../../arcs/endgame-francesca-vs-malu.md).
 
 However, possessing extraordinary computational capacity does not mean she continuously calculates everything around her.
 

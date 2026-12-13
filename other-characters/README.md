@@ -12,3 +12,8 @@ Characters who need more information / we want to add more have folders, charact
 - [Salore](./salore/salore-introduction.md) and [Katarina](./katarina.md): TTC, grief, the Syndicate confrontation, and Pheme.
 - [Rhone](./rhone.md), [Gordopp](./gordopp.md), and [Moyn](./moyn.md): histories relevant to Francesca's main-story and sequel encounters.
 - [Kidlat and Cartuuz](./leon/kidlat-and-cartuuz.md): an episode documented in Leon's folder rather than as an invented complete arc.
+
+## Additional Characters From the Uploaded Notes
+
+- [Divine General Alexander](./divine-general-alexander.md): Liskara's manipulated divine warrior, reversed Decay, and the origin of The Devil alias. Distinct from Alexander at TTC.
+- [Denver](./denver.md) and [George](./george.md): Katarina's companions after her removal from the Syndicate; her full Anubari sub-arc remains in [her character file](./katarina.md#after-the-syndicate--denver-george-and-anubari).

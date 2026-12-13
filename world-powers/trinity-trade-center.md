@@ -27,3 +27,7 @@ At the end of the arc, Francesca pursues Sylvia into the city. Her confrontation
 The aftermath includes collapsed buildings and people crushed beneath them. Alexander's mother is not shown receiving an individual death scene, but her death is implied by that destruction.
 
 This is later than Aidos's dragon campaign and celebration. Its detailed lead-up, the sudden interruption of the guild's return, and the fight's animation staging are documented in [the TTC arc](../arcs/TTC.md).
+
+## Liskara's Fishing Trade and Later Shift
+
+Liskara dominates the fishing trade and is a particularly important source for fish sold at TTC. Following its civil war, Tarmi's support for the Church of Rising and reconstruction gives it the described majority or dominant stake in TTC and the southwestern economy. See [Liskara](./liskara.md#liberation-and-political-outcome) for the supplied political account; a precise ownership instrument has not been specified.

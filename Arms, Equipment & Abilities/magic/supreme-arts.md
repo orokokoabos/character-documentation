@@ -95,7 +95,7 @@ The gesture and spoken name do not substitute for the required mastery of the re
 
 Francesca cannot ordinarily request mana and cannot use conventional magic (there are a lot of people who are unable to use magic). Giving her a magic-receiving weapon does not, by itself, solve that inability.
 
-Her eventual endgame Supreme Art uses an exceptional arrangement that will be explained in the relevant arc. Its anchor mechanism is deliberately not explained here.
+Her endgame Supreme Art uses Salore's magical vengeful-spirit manifestation as its casting medium. That does not give her own body the ability to request mana. The first manifestation and her later recognition of this use are documented in [the endgame confrontation](../../arcs/endgame-francesca-vs-malu.md#francescas-first-liberated-supreme-art).
 
 The existence of that later arrangement does not give teenage Francesca, the Francesca of the G-Rank Free For All, or every other version of her the ability to use a Supreme Art.
 
@@ -314,13 +314,13 @@ He nevertheless understands what she has done and immediately creates his own Li
 
 The first two Liberated Arts are thus invented within one confrontation: Francesca produces an unprecedented advancement beyond the already exceptional ordinary Supreme Art, and Malu grasps and reproduces the principle on the spot.
 
-The individual laws of those two arts are deliberately not explained here. Their effects belong in the documentation of that fight.
+Francesca's Art locks a completely accurate calculated outcome into a predetermined sequence while leaving her free to act; Malu's divides what he wills to divide. The precision requirement, divergent external events, and actual exchanges are documented in [the main-story fight](../../arcs/endgame-francesca-vs-malu.md), rather than treating the laws as ordinary jurisdictional effects.
 
 ### Collective Reconstruction and Francesca's Imprisonment
 
 The world witnesses the fight and the appearance of arts with no jurisdiction.
 
-Over the following months, others work to reverse-engineer the principle. Their eventual implementation requires **tens of thousands of priests, monks, and mages** acting together.
+Over roughly two to three months, leading researchers and magic experts work to reverse-engineer the principle. Their eventual implementation requires **tens of thousands of priests, monks, and mages** acting together.
 
 They execute a collective Liberated Supreme Art that traps Francesca **alive and bodily in the In-Between**, the passage between life and death. At the final stand, the monks at the temple maintain the Art; the attackers must kill all the monks there to stop it and free her. This does not replace the wider group of priests, monks, and mages established above. The full sealing arc has not been written, and the mechanism and reason for using the In-Between will be explained there. See [Leon's last stand](../../other-characters/leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple) for the fight at the entrance.
 
@@ -341,3 +341,9 @@ That is not a count of four individual people, nor a limit of four distinct Libe
 In the main story, Francesca and Malu each have one art. In the sequel, both become capable of multiple Supreme Arts, including multiple Liberated Arts. Their sequel capabilities must not be attributed to their earlier main-story versions.
 
 The individual effects of those later arts belong in the [sequel's event documentation](../../sequel-story/sequel-story-events/), rather than being invented or exhaustively described in this general reference.
+
+## Exceptional First-Time Execution and Brain Reset
+
+Francesca invents and uses her first Liberated Supreme Art without a practice period. Malu sees it, grasps a technique absent from his own era without Eyes of Epiphany, and invents and executes his own immediately. Their processing and execution are massively faster than light. These are exceptional feats, not a removal of the normal training requirements described above.
+
+Francesca's execution exhausts her processing capacity. With the amulet restoring her, she deliberately destroys and regenerates her head to reset her brain; Malu learns that trick as well. This circumstance is not available to ordinary practitioners experiencing the mental strain of an Art. Both have only one Art in this main-story fight; their multiple-Art capability belongs to the sequel.

@@ -11,7 +11,8 @@ Admiral Badu (Grand Navy Title),
 Pheme, 
 The Enemy of All Humankind (By the World Government), 
 The Savior of Humanity (By Leon's Regime),
-The Worst Admiral in History (after the Syndicate campaign)
+The Worst Admiral in History (after the Syndicate campaign),
+The Devil (from Divine General Alexander's interpretation during the Liskara confrontation)
 
 ## Appearance
 

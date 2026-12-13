@@ -44,3 +44,9 @@ The statement does not place Francesca above the Researcher or establish that sh
 Francesca kills Rhone and Malu. By killing Malu she stops his threat to end the world, although she remains a villain herself. This does not erase the casualties of the confrontation or mean that her later aims are benevolent.
 
 She subsequently exploits the magic system to develop the reality-warping Art described in [New Reality](./new-reality.md). [Extinction of Infinity](./extinction-of-infinity.md) occurs much later. The end-of-sequel revelation concerning [her visits to her past self](./francescas-future-visits.md) explains another aspect of how the franchise's main story was preserved. Those later capabilities must not be retroactively treated as abilities of teenage Francesca.
+
+## Main-Story Prerequisites and Later Abilities
+
+The [main-story duel](../../arcs/endgame-francesca-vs-malu.md) now documents her amulet, Salore's first manifestation and casting-medium discovery, the first Liberated Arts, and the possession-limited draw. It is not this sequel confrontation.
+
+In the sequel she can deliberately pilot her own body and Salore's manifestation together and takes fuller advantage of spellcasting through him. Her thinking capability also becomes substantially stronger. The [amulet's supplementary scope](../../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md) exceeds simple physical restoration, but the further rematch feats intended to demonstrate it have not yet been supplied. These notes do not invent that choreography.

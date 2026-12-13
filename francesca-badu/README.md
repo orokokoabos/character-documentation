@@ -63,3 +63,7 @@ The detailed [TTC account](../arcs/TTC.md) records the apparently happy conclusi
 - [The Admiral arc](../arcs/francesca-vs-assassin-syndicate.md) and [Crimson Vanguard](../arcs/crimson-vanguard.md): promotion, misconduct, dismissal, and reconstruction as Pheme.
 - [Final-battle context](./final-battles-context.md): the familiar fighting cast's losses, established survivors, and the still-unwritten sealing arc.
 - [End-of-sequel future-visits reveal](../sequel-story/sequel-story-events/francescas-future-visits.md): why the visible main-story sequence is preserved without giving younger Francesca all future knowledge.
+
+## Newly Documented Ability Chain
+
+[Divine General Alexander](../other-characters/divine-general-alexander.md) supplies the reversed-Decay discovery before the free-for-all. [The amulet](../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md) supplies continuous restoration afterward. [The main-story endgame encounter](../arcs/endgame-francesca-vs-malu.md) documents Gordopp, Salore’s manifestation and casting medium, and Malu’s possession-limited duel. These main-story uses remain distinct from the sequel’s broader exploitation.

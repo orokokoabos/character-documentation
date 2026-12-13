@@ -22,11 +22,17 @@ The war against Leon's regime is worldwide and has multiple fronts. Meursault is
 
 - [Meursault](../other-characters/meursault.md) survives the main story. He witnesses Gordopp's death and later defeats Leon at the temple.
 - [Rhone](../other-characters/rhone.md) has an unusually individualized near-death scene after Francesca defeats him. He survives through a newly developed life-force technique, falls into a coma, and later appears in a brief medical flashback. He does not rejoin the main-story fighting.
-- [Gordopp](../other-characters/gordopp.md) dies in front of Meursault. Its attempted illusion Art and the details of its death need the later arc account.
+- [Gordopp](../other-characters/gordopp.md) dies in front of Meursault. Its completed illusion Art, Francesca's voluntary stay in the beach scene, and its death are now in [the endgame account](../arcs/endgame-francesca-vs-malu.md).
 - Malu fights Francesca through Orca's body. The time limit on possession ends their main-story duel before either side wins. Witnesses do not know Malu is involved and attribute the performance to Orca.
 - Francesca is sealed alive in the In-Between by the collective Liberated Supreme Art. Her appearance remains intact, and she takes some satisfaction in being the opponent the world had to unite to defeat. This is not her death or a transformation into a vengeful spirit.
 - [Leon's last stand](../other-characters/leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple) takes place at the temple while attackers try to reach the monks and end the Art. He dies against Meursault, immediately turning to ash after his final words. His earlier reported assassination was an incorrect recollection and is superseded.
 
 ## What Remains to Explain
 
-The complete fighter roster, individual abilities, the exact order of the encounters leading to the seal, why and how the In-Between is used, Francesca's external anchor, and the detailed request and operation of the collective Art are not supplied here. Their omission must not be filled with invented choreography or attributed to earlier versions of Francesca.
+The complete fighter roster, the full order of all final-war encounters, why and how the In-Between is selected, and the detailed request and operation of the collective seal remain unspecified. The newly supplied Gordopp-to-Malu sequence, Salore casting medium, amulet, and roughly two-to-three-month research period are documented in [Endgame Francesca](../arcs/endgame-francesca-vs-malu.md). Their omission must not be filled with invented choreography or attributed to earlier versions of Francesca.
+
+## Katarina's Separate Front and the Liskara Prehistory
+
+[Katarina's Anubari journey](../other-characters/katarina.md#after-the-syndicate--denver-george-and-anubari) follows her removal from the Syndicate and eventual individual decision to fight against the regime's threatened genocide. That does not undo the Syndicate's institutional withdrawal under Hadie.
+
+[Divine General Alexander's Liskara storyline](../other-characters/divine-general-alexander.md) precedes the free-for-all and provides the reversed-Decay principle Francesca later develops into her amulet. He is distinct from the TTC guild leader Alexander.

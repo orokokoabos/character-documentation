@@ -1,0 +1,67 @@
+# Reversal of Decay Amulet
+
+## Scope and Acquisition
+
+Francesca takes an ancient amulet from Aidos after winning the G-rank free-for-all. Aidos dies of Tarlylox during that confrontation; acquiring his amulet does not change the established cause of his death.
+
+Francesca is critically injured and nearly dies after the fight. She still cannot personally request mana. She has Salore's weapon bag, has observed Divine General Alexander's reversed Decay, and knows that spells can be inscribed on scrolls and supplied with external magical energy. Combining these resources gives her continuous healing.
+
+## The Ancient Demonic Project
+
+The amulet was made by demons long ago and is advanced enough that contemporary people probably cannot reproduce it fully. Its construction imitates the relevant properties of a living creature closely enough to continuously intend and request magic, without requiring its wearer to make the requests.
+
+Its creators understood the repeated request as prayer to their demon god. They designed the object to keep praying and used its receipt of energy as supposed proof that the god existed. The actual source is the mana system, not confirmation of that religious claim.
+
+The object need not possess a genuine conscious personality to imitate the request. Its creators also did not understand the timeless property their design accidentally achieved.
+
+## Francesca's Scroll and Continuous Healing
+
+Francesca devises her own version of Decay, inscribes it on a scroll, reverses the spell, and fits the scroll to the continuously supplied amulet. Wearing it keeps the reversal running. She develops one of the strongest healing effects in the setting's history without becoming a conventional spellcaster.
+
+The ordinary Decay she learned from Alexander keeps deteriorating a target until it is gone. His reversal rebuilds it. Her revised definition broadens what can count as decay, allowing restoration far beyond the original physical healing.
+
+## A Finite Supply Without a Temporal Refill Gap
+
+This explanation is supplementary lore. Main-story characters, including Francesca, do not know the external sphere's operation or the full nature of mana.
+
+Living users ordinarily experience a sequence: they lack the requested mana, intend a spell, and then receive it. Mana itself need not be bound by that experience of time. The amulet's request is **timelessly fulfilled**, rather than waiting through a chronological refill interval.
+
+The author's description deliberately allows the apparently contradictory states: when its usable mana has been exhausted, it has no further mana from that expenditure, while its finite supplied state is already fulfilled. There is no intervening period during which the supply must catch up. This is not ordinary instantaneous refilling measured along a timeline.
+
+Its capacity is **finite and small**. It has only enough supply for the reversal; it is not an infinitely large reservoir or a source on which unlimited extra spells can be stacked. Timeless fulfillment and the quantity available are different properties.
+
+If the amulet is destroyed, its restoration is already supplied as well. The apparent destruction does not leave a usable interval in which the spell has lost access to mana: it heals itself and is already functioning again. Simply breaking it therefore does not remove Francesca's healing.
+
+The design is ahead of both the main-story era and the sequel's ordinary technology. That does not mean the original makers understood what they had built.
+
+## Reversing a Broader Concept of Decay
+
+Francesca's revised spell treats decay philosophically, extending beyond tissue deterioration. What prevents her from being in her ideal prior state can be interpreted as something requiring correction. Her definition is precise enough that reversing it produces far-reaching results she does not yet recognize.
+
+When her body is cut apart, the particles restore it. The restoration is not confined in principle to replacing missing flesh. The following are authorial hypotheticals about its underlying scope, not attacks performed by main-story characters:
+
+- If Francesca's concept is erased, that absence counts as something to repair, so her concept is restored.
+- If reality is erased, the particles must find a way to restore her. They might create a new reality or allow her to exist without requiring the erased reality.
+- If an imagined opponent continually removes her, the cause preventing her continued being must also be resolved. Possible outcomes include immunity to the mechanism or removal of its source. These are examples of how correction might occur, not a fixed list of mandatory counters.
+
+The particles interpret threats and restoration contextually rather than through one simplistic binary test. Their interpretive intelligence is not the same as human thought or a personal consciousness.
+
+The notes attribute the ability to realize the necessary means—even where an ordinary means does not exist—to the Researcher's **Absolute Means Realization** as implemented through these particles. This is a specified property of the healing operation, not a claim that Francesca independently possesses the Researcher's complete identity, sovereignty, or unrestricted abilities. The [Researcher's own status](../other-characters/the-researcher/researcher-abilities.md) remains distinct.
+
+## What Francesca Knows
+
+At this stage she thinks she has made extraordinary bodily regeneration. Main-story opponents have no established conceptual-erasure attacks that expose the wider consequences, and only Malu manages to inflict the described brief lethal destruction after she acquires the amulet.
+
+She does not consciously design the spell with every conceptual or reality-erasure example in mind. The broader consequences follow from her definition of Decay and the particles' interpretation. She understands the full implications only when she learns the underlying magic system at the end of the sequel. The sequel fight is intended to demonstrate more of the amulet's scope, but those additional events remain to be supplied.
+
+## Combat, Growth, and Pain
+
+Before the amulet, forcing her body beyond its limits could destroy an arm or otherwise seriously injure her. Continuous restoration lets her repeatedly train beyond those limits and recover. Her regenerated body becomes stronger through that repeated process, enabling exceptional growth over a short period.
+
+Descriptions such as “200%” mean exceeding her body's safe limits, not a formal numerical multiplier. This process does not explain away her earlier natural physical gifts.
+
+She also overcomes the psychological barrier of pain: threatened pain no longer frightens her into stopping. In the main-story fight with Malu, she deliberately destroys and regenerates her head to reset her exhausted brain after using her Supreme Art. It is her first use of that reset, not an action she has routinely performed throughout earlier arcs.
+
+Malu immediately learns a comparable physical healing and reset technique by observing her. His newly learned regeneration exceeds other historical healing, including Alexander's, but does **not** reproduce the full conceptual scope of her amulet.
+
+See [the endgame confrontation](../arcs/endgame-francesca-vs-malu.md) for the observed attacks, regeneration, and timing.

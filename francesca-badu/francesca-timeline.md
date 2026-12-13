@@ -44,17 +44,29 @@ The Eyes' exact position relative to the Crimson Vanguard hunt has not been esta
 
 Near the start of the Glyph–Navy arc, she meets Salore by chance. She knows him but he does not recognize her. Her discarded Navy identity no longer makes the TTC grudge feel personal. They begin traveling together and later join Hideki's crew.
 
+## Pheme in Liskara — Before the Free-for-All
+
+After reuniting with Salore and while seeking notoriety, she targets Liskara's internationally famous Divine General and dual leaders. Her encounter with [Alexander](../other-characters/divine-general-alexander.md) during the civil war teaches her the structure of reversed Decay and gives her the alias The Devil. This is a separate Alexander from the guild leader at TTC.
+
 ## ~21 - 23
 
 [Francesca's G Rank FFA happens inside a larger arc (Glyph vs Grand Navy Arc)](../arcs/glyph-vs-navy.md)
 
 After the G-rank free-for-all, Francesca becomes the **#1 most-wanted criminal in the world**. This status applies after the free-for-all, not to her earlier appearances.
 
+## After the Free-for-All — The Amulet
+
+Critically injured after her victory, she takes Aidos's ancient amulet and combines its self-supplied mana with her revised, reversed Decay scroll. [Continuous restoration](../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md) lets her survive and train beyond former bodily limits. It does not remove her own exclusion from receiving mana.
+
 ## 24
 Francesca in the main series, this is around the end game / final arcs, she essentially becomes the final boss / antagonist of the entire series despite being a side character most of the story. To understand how Francesca became this, it is important to read the G Rank Free For All Arc (Glyph vs The Grand Navy). The G Rank Free for All is actually a sub arc in the Glyph vs Grand Navy arc though. And then read Leon and his movement [here](../arcs/post-g-rank-free-for-all.md), and for Leon [here too](../other-characters/leon). This happens directly after the Glyph vs Grand Navy arc and serves as a foundation to how Francesca eventually gains the status of the Final Antagonist of the story.
 The full final arc is not yet documented; see [final-battle context](./final-battles-context.md).
 
 High-end G-rank ability in the main story. Her duel is against Malu constrained by Orca's body, not resurrected Malu in his own body. GM rank applies to the sequel versions.
+
+## Final Battles — Gordopp, Salore, and Malu
+
+Gordopp's illusion evokes her longing for Salore. After she kills Gordopp and later spends hours distracted by grief, she accidentally manifests Salore's spirit. She initially fights beside it without casting through it. Against Malu possessing Orca, she discovers that medium and invents her first Liberated Supreme Art; Malu immediately creates his own. His attack destroys Salore's manifestation, her amulet restores her, and both fighters demonstrate rapid learning before the possession time ends in a draw. [The full supplied sequence](../arcs/endgame-francesca-vs-malu.md) includes its animation and version limits.
 
 ## Final Battles — The Seal
 
