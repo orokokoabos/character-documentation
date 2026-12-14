@@ -240,17 +240,11 @@ Their differences arise from how they access, visualize, and control the shared 
 
 ## 9. Individuals Unable to Use Magic
 
-Some individuals cannot successfully obtain or use mana through conventional spellcasting.
+Some individuals are excluded from receiving mana by the sphere's balancing law. The system must regulate particle distribution so that it does not release too much and leave too little inside the sphere. This restriction coexists with the need to prevent excessive fullness; it regulates distribution rather than requiring that every request be granted.
 
-One possible explanation is that they cannot make an effective request.
+Francesca and the living Salore are examples of people whose own requests cannot obtain mana. This is the supplied explanation of their inability, superseding the earlier unconfirmed hypothesis. Giving them ordinary knowledge of spells does not remove the exclusion.
 
-Another is that the sphere's system rejects their requests.
-
-The precise reasons for this limitation remain undetermined.
-
-An older hypothesis suggests that restrictions might help the system maintain the necessary balance between particle release and return.
-
-However, this balancing explanation is not confirmed.
+People on Earth do not know this reason. They propose scientific, practical, or religious explanations: someone may be described as born without magic, imperfect, or denied power by a god. Those interpretations should not be confused with knowledge of the sphere's actual rule.
 
 Individuals unable to use magic may still be able to operate equipment powered by other mechanisms, including conventional firearms and certain externally supplied magical devices.
 
@@ -358,7 +352,7 @@ This property provides the underlying mechanism for certain supernatural-nullifi
 
 ## 14. The Supernatural-Phenomena Nullifier
 
-One known application of mana's interpretive properties is a weapon contained within [Salore's Weapon Bag](salores-weapon-bag.md).
+One known application of mana's interpretive properties is a weapon contained within [Salore's Weapon Bag](../salores-weapon-bag.md).
 
 The weapon uses mana to identify and nullify supernatural phenomena.
 
@@ -368,4 +362,14 @@ The important principle is that the mana particles themselves evaluate the encou
 
 The ability is therefore not simply a physical cutting or destructive effect.
 
+## Practical Understanding, Reality Alteration, and Timeless Supply
 
+All magic ultimately works through particles altering reality. Even an ordinary fireball is a reality alteration creating that phenomenon, not evidence of a separate mundane source of fire. The limits of ordinary practice are partly epistemic: users do not understand what their apparent spell effects imply about the particles' wider capabilities.
+
+Francesca's visual access lets her become practically more knowledgeable about magical construction than the vast majority of users, including masters trained for years, while still unable to request mana herself. Practical mastery of structures is distinct from discovering the external sphere or the Researcher. She can learn reversed Decay and invent a Liberated Supreme Art without possessing that sequel-only system knowledge.
+
+Reversal is difficult to invent. Speed-to-slowness is an example of a coherent reversal; fire has no automatically established unique opposite. Most practitioners who use reversals follow known methods rather than discovering them independently. [Divine General Alexander](../../other-characters/divine-general-alexander.md) independently discovers Decay's healing reversal, which Francesca learns by observation and develops further.
+
+Scrolls can cast inscribed magic when supplied with power, but their inefficiency makes them uncommon as a general substitute for ordinary casting. Aidos's ancient demonic amulet imitates a living request and supplies Francesca's reversed scroll. Its finite, timelessly fulfilled supply and the broader restoration effect are documented in [Reversal of Decay Amulet](../reversal-of-decay-amulet.md). These are properties of that exceptional device, not a new claim that every scroll or mage has unlimited power.
+
+Salore's living inability to request mana does not govern his later magical spirit manifestation in the same way. Francesca uses that manifestation as a casting medium during [the endgame confrontation](../../arcs/endgame-francesca-vs-malu.md#francescas-first-liberated-supreme-art), while her own body remains excluded.

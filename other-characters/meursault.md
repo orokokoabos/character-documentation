@@ -487,3 +487,7 @@ His experience leading the Succession gives him relevant command experience. The
 Francesca kills Gordopp in front of him during the final confrontation and leaves him alive in shock. Rhone wrongly assumes Meursault died too when Gordopp's messages stop. Later, Meursault holds the temple entrance against Leon, fighting with his left arm after losing his entire right arm at Morgan. His fiery projectile shower and sustained inferno beam stop Leon's effort to reach the monks and free Francesca. Leon turns to ash immediately after his final line. The detailed established sequence is in [Leon's last stand](./leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple).
 
 Meursault survives the main story. He is one of the exceptions to the overwhelming losses among the returning combatant protagonists. His original commitment to demi-human freedom remains, while his methods and role have changed since the Succession's terrorist campaign.
+
+### The Supplied Gordopp Encounter
+
+Meursault and Gordopp confront Francesca alone. She recognizes Gordopp's illusion but willingly stays in its pleasant beach scene with Salore. Once it turns into a nightmare, she breaks free. Meursault looks toward Gordopp and finds Francesca already beside them and Gordopp already dead. Her glance leaves him frozen in fear; she then leaves him alive. See [the full scene](../arcs/endgame-francesca-vs-malu.md#gordopps-beach-illusion). His survival remains consistent with his later command role and fight against Leon.

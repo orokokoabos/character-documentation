@@ -155,3 +155,11 @@ This pattern recurs every few days during her imprisonment: Leon repeatedly says
 In this specific interaction, her apparent concern serves to keep him fighting. She is content with her own situation but is curious about his continued resistance and wants an impressive last stand that makes people remember her. She can tell him he will probably lose while still insisting that he continue for her. These declarations of love do not establish genuine romantic attachment to Leon; they are distinct from the capacity for genuine attachment discussed elsewhere in this file.
 
 Before his death, she reminds him of her prediction that his regime will lose and asks why he keeps fighting. His final declaration of love for her and humanity follows that question. See [Leon's dependence and the last stand](../../other-characters/leon/leon-introduction.md#leons-dependence-and-francescas-conditional-comfort) for the complete supplied sequence.
+
+## Choosing a Known Illusion of Salore
+
+Gordopp's final-battle illusion shows Francesca that Salore is painting her on a beach. She knows it is an illusion immediately but stays, enjoys the painting, talks and laughs with him, and lies beside him at sunset. The animation alternates this with her body lying in battlefield dirt, debris, and blood.
+
+When Gordopp turns the experience into an unstable nightmare, she instantly ends it and kills the creature. Its apparent psychological hold was her choice to enjoy the encounter, not an inability to identify reality.
+
+Nevertheless, she spends hours afterward in ruins thinking about Salore, and is distracted when other fighters find her. Her longing accidentally brings forth his vengeful-spirit manifestation. She is delighted to see him while understanding that the spirit does not have the living man's intelligence. The [full account](../../arcs/endgame-francesca-vs-malu.md) preserves the beach staging and manifestation. This episode demonstrates genuine attachment without making her otherwise compassionate.

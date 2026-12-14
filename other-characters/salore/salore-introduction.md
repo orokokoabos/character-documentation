@@ -141,3 +141,9 @@ See [Attachment and Relationships](../../francesca-badu/psychology/attachment-an
 Salore is killed in the G-Rank Free For All before Francesca's intervention. Francesca takes the weapon bag and uses it during the continuing battle.
 
 His subsequent connection to the bag as a vengeful spirit is described in [Vengeful Spirits](../../Arms,%20Equipment%20&%20Abilities/vengeful-spirits.md). The full details of that transition are separate from his inability to cast magic while alive.
+
+## Manifestation During the Final Battles
+
+After Gordopp's illusion makes Francesca dwell on Salore, her thoughts accidentally call forth his spirit manifestation. It is an immense, chained humanoid skeleton that acquires flesh and becomes an approximately ten-foot muscular figure, unlike his living appearance. She recognizes him and is delighted despite knowing the manifestation lacks his living intelligence.
+
+It protects her automatically, and they defeat the immediate opponents together. Only later, against Malu, does she recognize it as a casting medium for her Supreme Art. Malu destroys the manifestation for the remainder of the fight without permanently resolving the spirit's existence. The [complete staging and subsequent fight](../../arcs/endgame-francesca-vs-malu.md) preserve these distinct stages. Deliberate piloting and broader use as a magical medium belong to the sequel.

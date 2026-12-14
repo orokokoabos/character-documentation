@@ -25,3 +25,13 @@ Again, spirits are extremely rare and only a dozen in the history of the series 
 ## Francesca's Living Imprisonment
 
 The collective Liberated Supreme Art holds Francesca's living physical body in the In-Between. She is alive and is not a vengeful spirit. While sealed, she can hear and answer someone who calls on her, speaking directly in that person's head. Leon first establishes contact accidentally through his persistent thoughts of her and is the only established interlocutor during the seal. Her choice not to respond can account for silence. This does not give her Malu's possession ability or free her body from the seal. The full explanation of the imprisonment and how contact works is reserved for the unwritten final arc.
+
+## Salore's First Manifestation and Automatic Protection
+
+Francesca first discovers Salore has become a spirit when her persistent thoughts of him accidentally call forth his manifestation during the final battles, after Gordopp's illusion. Its complete appearance and animation are documented in [the endgame account](../arcs/endgame-francesca-vs-malu.md#salore-appears-as-a-vengeful-spirit).
+
+His manifestation protects her automatically rather than forming conscious plans. The best protective action happens without a deliberative thought or conventional reaction process. This does not restore the living Salore's conversational mind.
+
+She can pilot his body and her own together, but does that in the sequel rather than in this first main-story manifestation. The hypothetical capacity to manage a hundred or more bodies illustrates her processing; multiple simultaneous copies of the spirit are not possible.
+
+During the main-story fight with Malu, she realizes the manifestation can cast her Supreme Art as a magical medium. Malu destroys it during his own Art, leaving her without it for the rest of that fight. This is not permanent passage into death: his protective objective remains unresolved. She does not otherwise use him for ordinary casting in the main story; the sequel expands that application.

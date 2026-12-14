@@ -73,3 +73,7 @@ Columbia's broad comparison with a technologically developed country such as the
 Likewise, a vehicle, camera, or treatment that resembles something familiar is not evidence that every real-world dependency of that invention exists here.
 
 The setting's apparent contrasts follow from its different resources and history, not travel between different time periods.
+
+## Liskara's Public Energy Claim
+
+Liskara presents its national power supply as an extraordinary technological breakthrough in extracting energy from ocean water. Its actual hidden source is an imprisoned water-magic child drawing the ocean into electricity-generating machinery. The [Liskara account](./world-powers/liskara.md#the-alleged-energy-breakthrough) distinguishes that concealed exploitation from genuinely reproducible public technology.

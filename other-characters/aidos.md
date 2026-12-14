@@ -208,3 +208,7 @@ They transform his body into stone, preserving him in that final standing positi
 Flowers are planted throughout the memorial grounds, and the cave becomes an internationally known place of mourning. People travel from around the world to pray, honor Aidos, and pay their respects. Guards protect the site around the clock against vandalism.
 
 His death is among the event's most emotionally devastating consequences in public perception. Although the military collapse, political upheaval, and other losses have enormous material consequences, Aidos's passing carries a particular emotional weight because of the hope he represented and the lives he spent his career protecting.
+
+## The Amulet Taken After the Free-for-All
+
+Aidos carries an ancient demonic amulet capable of supplying its own mana requests. The supplied notes do not establish that he uses Francesca's later reversed-Decay scroll or possesses her regeneration; she constructs that application after taking the amulet following her victory. His earlier injuries and death from Tarlylox remain unchanged. See [Reversal of Decay Amulet](../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md).

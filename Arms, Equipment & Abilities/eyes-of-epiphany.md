@@ -95,3 +95,13 @@ Her full understanding of the underlying [Magic System](./magic/magic-system.md)
 The glasses are central to [Francesca's first fight against Gektor's team](../other-characters/gektor.md).
 
 This was a good example of wear the glasses were used. However basically in all the other future fights Francesca uses the glasses, so she uses it all the time and there are much better examples of her application of the glasses, but we just named this example because it was nice.
+
+## Admiral-Era Handover and Later Practical Mastery
+
+The assassination attempt occurs during Francesca's Admiral-era storyline; its exact position relative to the Crimson Vanguard hunt remains unspecified. After she survives, the Navy allows her to retain the apparent gift rather than taking it back and making its intent suspicious.
+
+The author's comparison is to duplicating an enormous collection of assets in a game editor until an ordinary computer freezes or crashes: the glasses expose more information than the ordinary wearer can process. Francesca's exceptional physical brain handles it. This analogy does not make her brain literally a computer or the glasses a source of intelligence.
+
+After studying through the glasses, her practical understanding of magic surpasses the vast majority of users, including experienced masters. “Better than 99%” is the author's broad comparison, not a measured census or automatic comprehension upon putting the glasses on. She still cannot cast through her own body and does not yet know the external mana system.
+
+During [Alexander's fight](../other-characters/divine-general-alexander.md#francesca-arrives-during-the-civil-war), she observes the magical structure of reversed Decay. That discovery leads to the [amulet's healing scroll](./reversal-of-decay-amulet.md). Later, she uses her accumulated understanding when inventing her first Liberated Supreme Art through Salore.

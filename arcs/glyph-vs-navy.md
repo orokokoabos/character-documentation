@@ -310,7 +310,7 @@ The bag is a major reason she wins. Her intelligence lets her grasp unfamiliar w
 
 Her victory is not attributed to physical ability alone. Without the bag, the fight would probably remain close, but she would likely lose. The arsenal and her ability to exploit it provide the additional advantage necessary to overcome the remaining opponents.
 
-Even with the bag, Francesca barely wins. She suffers severe injuries and emerges from an extremely close confrontation. Her eventual victory and exceptional individual feats should not be interpreted as evidence that she comfortably overpowers the group. The specific injuries, her appearance afterward, and the details of her post-battle condition remain to be documented.
+Even with the bag, Francesca barely wins. She suffers severe injuries and emerges from an extremely close confrontation, critically injured and close to death. Her eventual victory and exceptional individual feats should not be interpreted as evidence that she comfortably overpowers the group. Her acquisition and use of Aidos's amulet afterward are documented below; the exact injuries and complete appearance immediately after the battle remain unspecified.
 
 The detailed weapon inventory and established mechanics remain in the bag's own document rather than being repeated here.
 
@@ -390,3 +390,9 @@ After this battle, Francesca becomes the **#1 most-wanted criminal in the world*
 ### The Hostages
 
 The dictator executes the national hero team's captive families. Their deaths are an established outcome, not a promise that Gektor's later effort secures their release.
+
+### Liskara and the Post-Battle Amulet
+
+Early in Pheme's criminal notoriety-seeking period, after her reunion with Salore and before the free-for-all, [Liskara's civil war and Divine General Alexander](../other-characters/divine-general-alexander.md) supply her observation of reversed Decay. The specific fit among every unrecorded sub-arc is not fixed here.
+
+After winning the free-for-all, she is critically injured and nearly dies. She takes Aidos's ancient mana-requesting amulet, combines it with her own reversed Decay scroll, and obtains continuous restoration. This occurs after the battle, not as a power she had throughout it. [The amulet entry](../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md) explains its origin and operation.
