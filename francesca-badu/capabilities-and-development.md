@@ -30,7 +30,7 @@ Her ordinary main-story combat scale remains at the high end of G rank. She deve
 
 ## Sequel and Franchise Ending
 
-Sequel Francesca, resurrected Malu, and Rhone qualify for [GM rank](../power-ranks.md#gm-rank--grand-marshal). Their three-way fight includes literal backward time travel through movement; its detailed mechanism is not supplied.
+Sequel Francesca, resurrected Malu, and Rhone qualify for [GM rank](../power-ranks.md#gm-rank--grand-marshal). The opening Malu–Francesca rematch includes literal backward time travel through movement, temporal overlap, and coordination through Salore. Rhone joins later; that opening sequence should not be attributed to his participation.
 
 After the fight, Francesca discovers how to exploit the magic system and obtains the [reality-warping Art](../sequel-story/sequel-story-events/new-reality.md). Her later erasure of alternate realities, ongoing oversight, audience awareness, and visits to her main-story self belong to the [sequel ending](../sequel-story/sequel-story-events/extinction-of-infinity.md) and [future-visits reveal](../sequel-story/sequel-story-events/francescas-future-visits.md). Awareness of being in a story does not give her authority over the Researcher or actual real-world people.
 
@@ -54,4 +54,16 @@ It enables repeated beyond-limit training and recovery, accelerating her growth.
 
 ### Spirit Assistance and Version Limits
 
-Salore's first manifestation initially fights automatically beside her; she does not immediately use him to cast. Her only main-story casting through him is the Supreme Art during Malu's fight, before his manifestation is destroyed. Deliberately piloting both bodies, broader spellcasting through him, and her substantially increased thinking capability belong to the sequel. The demonstration of those later abilities remains to be supplied.
+Salore's first manifestation initially fights automatically beside her; she does not immediately use him to cast. Her only main-story casting through him is the Supreme Art during Malu's fight, before his manifestation is destroyed. Deliberately piloting both bodies, broader spellcasting through him, and her substantially increased thinking capability belong to the sequel. The sequel rematch now demonstrates that coordination and external casting; its complete later choreography remains to be supplied.
+
+## Two Sequel Stages and the Newly Supplied Rematch Feats
+
+**Before the later reality-warping abilities**, Francesca develops an explanation and mathematics for time travel after observing Malu's past and future selves meet, then reproduces it through movement. Her two temporal versions coordinate through their corresponding Salore manifestations, transferring individual molecular and mana-particle information repeatedly at combat processing speeds and applying her predetermined-outcome Liberated Supreme Art to both Malus.
+
+She casts through Salore, reconstructs remembered gravity magic, invents body enhancements, and reproduces the bag's soul-attacking and unstoppable-motion effects in bodily strikes. Losing Salore would remove that casting route. The two temporal Salores are not independently summoned copies.
+
+Her amulet resolves repeated death in space, oxygen dependence, lack of a supporting surface for movement, and lethal Sun energy. These are observed corrections, not ordinary biological adaptation or evidence that she already commands her later unrestricted reality alterations.
+
+Back on Earth, her precise hand chop produces a shock wave that literally halves atoms and individual mana particles, ending Malu's magical attack. This first demonstrated particle-splitting suppression is distinct from merely severing a spell's connections.
+
+**After the rematch**, she obtains the later reality-warping abilities already documented in the sequel ending. Keeping these stages separate preserves the actual development. See [the detailed sequel fight](../sequel-story/sequel-story-events/francesca-vs-demon-king.md).

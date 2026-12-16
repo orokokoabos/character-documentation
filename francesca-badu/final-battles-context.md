@@ -29,10 +29,16 @@ The war against Leon's regime is worldwide and has multiple fronts. Meursault is
 
 ## What Remains to Explain
 
-The complete fighter roster, the full order of all final-war encounters, why and how the In-Between is selected, and the detailed request and operation of the collective seal remain unspecified. The newly supplied Gordopp-to-Malu sequence, Salore casting medium, amulet, and roughly two-to-three-month research period are documented in [Endgame Francesca](../arcs/endgame-francesca-vs-malu.md). Their omission must not be filled with invented choreography or attributed to earlier versions of Francesca.
+The complete fighter roster and full order of all final-war encounters remain unspecified. The confinement intent, the particles' selection of the existing In-Between without the casters knowing it exists, and overlapping maintenance are now documented in [Supreme Arts](../Arms%2C%20Equipment%20%26%20Abilities/magic/supreme-arts.md#why-the-art-uses-the-in-between). The newly supplied Gordopp-to-Malu sequence, Salore casting medium, amulet, and roughly two-to-three-month research period are documented in [Endgame Francesca](../arcs/endgame-francesca-vs-malu.md). Their omission must not be filled with invented choreography or attributed to earlier versions of Francesca.
 
 ## Katarina's Separate Front and the Liskara Prehistory
 
 [Katarina's Anubari journey](../other-characters/katarina.md#after-the-syndicate--denver-george-and-anubari) follows her removal from the Syndicate and eventual individual decision to fight against the regime's threatened genocide. That does not undo the Syndicate's institutional withdrawal under Hadie.
 
 [Divine General Alexander's Liskara storyline](../other-characters/divine-general-alexander.md) precedes the free-for-all and provides the reversed-Decay principle Francesca later develops into her amulet. He is distinct from the TTC guild leader Alexander.
+
+## Continued Maintenance and Sequel Release
+
+Thousands maintain the Art at the temple in overlapping rotations every few minutes so that one person's interruption does not end it. This explains the attackers' objective in Leon's final stand. By the sequel, roughly twelve thousand maintainers work at a heavily fortified temple in one of the world's most important and highest-paying roles.
+
+After being resurrected in his own body, Malu kills every maintainer to obtain his rematch. The last death ends the seal, releasing Francesca alive at the temple. This release is not her resurrection.
