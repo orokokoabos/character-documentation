@@ -149,6 +149,28 @@ She has therefore not yet won within the ongoing fight, while the version of her
 
 The statement does not place Francesca above the Researcher or establish that she can interfere with the Researcher.
 
+## After Rhone Arrives: Leaving Earth
+
+After Rhone joins the fight, he and Francesca take it into space because continuing on Earth would destroy the planet. They leave first. Malu does not want to relocate, but follows because otherwise he cannot continue fighting them. His pursuit is not an agreement that Earth should be protected.
+
+They travel so fast that the fighting reaches the other side of the galaxy and unfamiliar planets. The particular planets are not named.
+
+### Birds Covering an Entire Planet
+
+During an exchange on one of those planets, Rhone deploys birds whose individual explosions could destroy a nation. This describes one bird's destructive scale, not an exact energy measurement.
+
+All of his birds can use magic. He has them use cloning magic: the birds clone themselves, the clones clone themselves again, and the process repeats until an unimaginable number surrounds the planet. This is magical recursive cloning, not simply gathering that many ordinary birds from the environment.
+
+Francesca stands on the planet's surface and looks up. The birds fill the sky so completely that she cannot see it beyond them. The animated shot then zooms outward, revealing birds surrounding the entire planet rather than only the patch of sky over her.
+
+Rhone gives the signal. The birds fly inward and explode.
+
+### The Previous Sun Adaptation Already Protects Her
+
+Francesca withstands the entire attack without harm. This does not require her to die and gain a new adaptation during the bird explosions. The amulet's earlier correction after her death in the Sun already protects her against the destructive effect in this exchange.
+
+The attack therefore demonstrates the consequence of a protection acquired earlier in the same fight. The battle continues afterward. The subsequent exchanges and a precise total number of birds have not yet been supplied.
+
 ## Outcome
 
 Francesca kills Rhone and Malu. By killing Malu she stops his threat to end the world, although she remains a villain herself. This does not erase the casualties of the confrontation or mean that her later aims are benevolent.
