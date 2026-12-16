@@ -86,3 +86,11 @@ The sequel is conceived as two linked stories. In the first, the new protagonist
 ## Related Documentation
 
 See [Meursault](./meursault.md), [Glasgow](../world-powers/organizations-and-entities/glasgow-biotechnology.md), [Gordopp](./gordopp.md), and [the sequel confrontation](../sequel-story/sequel-story-events/francesca-vs-demon-king.md) for related established events.
+
+## Sequel: The Planet-Surrounding Bird Attack
+
+After joining Francesca and Malu's fight, Rhone leaves Earth with Francesca to prevent the battle from destroying it. Malu follows to keep fighting them, despite not wanting to relocate. Their speed takes them to unfamiliar planets on the other side of the galaxy.
+
+Rhone's birds can use magic, including cloning. He has them clone themselves repeatedly, with the clones also producing clones, until they surround an entire planet. One bird's explosion is described as capable of destroying a nation. From the surface Francesca cannot see the sky through the birds; the animation zooms out to show their planetary coverage.
+
+At his signal, the birds fly inward and explode. Francesca is unharmed because her amulet already adapted to the destructive energy during the earlier Sun encounter. This is the result of that existing protection, not a new adaptation caused by this attack. The fight continues; see [the sequel sequence](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#after-rhone-arrives-leaving-earth).
