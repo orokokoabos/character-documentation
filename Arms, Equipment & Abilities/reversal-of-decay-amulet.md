@@ -52,7 +52,7 @@ The notes attribute the ability to realize the necessary means—even where an o
 
 At this stage she thinks she has made extraordinary bodily regeneration. Main-story opponents have no established conceptual-erasure attacks that expose the wider consequences, and only Malu manages to inflict the described brief lethal destruction after she acquires the amulet.
 
-She does not consciously design the spell with every conceptual or reality-erasure example in mind. The broader consequences follow from her definition of Decay and the particles' interpretation. She understands the full implications only when she learns the underlying magic system at the end of the sequel. The sequel fight is intended to demonstrate more of the amulet's scope, but those additional events remain to be supplied.
+She does not consciously design the spell with every conceptual or reality-erasure example in mind. The broader consequences follow from her definition of Decay and the particles' interpretation. She understands the full implications only when she learns the underlying magic system at the end of the sequel. The sequel fight demonstrates further correction through space survival, oxygen independence, omnidirectional movement, and the Sun encounter, as recorded below. This does not mean her fighting self has already attained her later full understanding or unrestricted reality-warping powers.
 
 ## Combat, Growth, and Pain
 
@@ -65,3 +65,15 @@ She also overcomes the psychological barrier of pain: threatened pain no longer 
 Malu immediately learns a comparable physical healing and reset technique by observing her. His newly learned regeneration exceeds other historical healing, including Alexander's, but does **not** reproduce the full conceptual scope of her amulet.
 
 See [the endgame confrontation](../arcs/endgame-francesca-vs-malu.md) for the observed attacks, regeneration, and timing.
+
+## Demonstrated Sequel Corrections Before Reality-Warping Abilities
+
+During the rematch with resurrected Malu, Francesca repeatedly dies pursuing him into space and immediately revives. Continued failure under the same conditions prompts correction of their causes. She gains immunity to the space hazards described in that encounter, including radiation, freezing, and the relevant destructive energy, and ceases to require oxygen.
+
+She initially depends on jumping between fragments of the shattered Moon while Malu can move through space with magic. Her inability to maneuver exposes her to repeated lethal attacks. The amulet resolves that obstacle by giving her omnidirectional movement: she can walk or run through empty space without any surface, changing direction freely, including upward or upside down.
+
+She later dies passing through the Sun. The amulet restores her and grants immunity to the type of energy that killed her.
+
+These developments demonstrate the distinction between continually repairing the same injury and resolving what continually prevents her functioning. They belong to **sequel Francesca before her later reality-warping abilities**, and should not be moved into the main story or attributed to the later powers.
+
+Malu also dies when driven through the Moon and immediately revives through his own learned healing. His revival is not evidence that he possesses all of her amulet's broader corrections. See [the rematch](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#the-moon-malu-dies-and-immediately-revives).

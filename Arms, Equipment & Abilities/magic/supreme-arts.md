@@ -322,11 +322,29 @@ The world witnesses the fight and the appearance of arts with no jurisdiction.
 
 Over roughly two to three months, leading researchers and magic experts work to reverse-engineer the principle. Their eventual implementation requires **tens of thousands of priests, monks, and mages** acting together.
 
-They execute a collective Liberated Supreme Art that traps Francesca **alive and bodily in the In-Between**, the passage between life and death. At the final stand, the monks at the temple maintain the Art; the attackers must kill all the monks there to stop it and free her. This does not replace the wider group of priests, monks, and mages established above. The full sealing arc has not been written, and the mechanism and reason for using the In-Between will be explained there. See [Leon's last stand](../../other-characters/leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple) for the fight at the entrance.
+They execute a collective Liberated Supreme Art that traps Francesca **alive and bodily in the In-Between**, the passage between life and death. At the final stand, the monks at the temple maintain the Art; the attackers must kill all the monks there to stop it and free her. This does not replace the wider group of priests, monks, and mages established above. The full sealing arc is not documented, but the supplied confinement intent, selection of the In-Between, and maintenance system are explained below. See [Leon's last stand](../../other-characters/leon/leon-introduction.md#leons-later-fate--the-last-stand-at-the-temple) for the fight at the entrance.
 
 This demonstrates that multiple people can jointly perform a Supreme Art when their requests, actions, and execution are synchronized. The collective imprisonment is the only established example here of such a group performance; it should not be treated as a common alternative to individual training.
 
 Francesca's invention therefore helps enable her own defeat. By demonstrating that a Liberated Art is possible, she gives others the principle they later reconstruct and use against her. Without her demonstration, it is considered highly unlikely that anyone would independently develop one under those circumstances.
+
+### Why the Art Uses the In-Between
+
+The intended law is to seal Francesca in a place that people cannot reach and from which she cannot escape. The casters do **not** know that the In-Between exists, and do not deliberately name it as their destination.
+
+Mana particles interpret the confinement intent and make a contextual judgment. The In-Between already satisfies the requested conditions, so they use that existing space rather than creating a separate one. Francesca is placed there alive with her body.
+
+This is the particles' implementation of the request, not a discovery of the realm by the researchers or evidence that they understand the underlying mana system. Her later communication from confinement does not itself amount to physical escape.
+
+### Overlapping Maintenance and Rotations
+
+Thousands of monks and priests at the temple continuously maintain the Art. They are not merely praying in a general religious sense; they are actively executing the sealing technique. They rotate every few minutes, with many others continuing to maintain it during each rotation.
+
+This overlap is deliberate redundancy. One person stopping accidentally does not end the seal while thousands of others continue. The aim is to prevent any interruption in the Art's maintenance.
+
+By the sequel, roughly **twelve thousand** maintainers are stationed at the heavily fortified temple. Maintaining the seal is one of the world's most important and highest-paying jobs. The established larger research and collective implementation effort is not a requirement that the same people remain on duty without breaks for centuries.
+
+Leon's temple assault is an attempt to stop this maintenance and release Francesca. In the sequel, resurrected Malu succeeds by killing every maintainer. She is freed at the temple's location the moment the last one dies. See [the sequel release](../../sequel-story/sequel-story-events/francesca-vs-demon-king.md#malu-destroys-the-temple-and-frees-francesca).
 
 ### The Sequel Antagonist
 

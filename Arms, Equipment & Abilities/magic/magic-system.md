@@ -373,3 +373,11 @@ Reversal is difficult to invent. Speed-to-slowness is an example of a coherent r
 Scrolls can cast inscribed magic when supplied with power, but their inefficiency makes them uncommon as a general substitute for ordinary casting. Aidos's ancient demonic amulet imitates a living request and supplies Francesca's reversed scroll. Its finite, timelessly fulfilled supply and the broader restoration effect are documented in [Reversal of Decay Amulet](../reversal-of-decay-amulet.md). These are properties of that exceptional device, not a new claim that every scroll or mage has unlimited power.
 
 Salore's living inability to request mana does not govern his later magical spirit manifestation in the same way. Francesca uses that manifestation as a casting medium during [the endgame confrontation](../../arcs/endgame-francesca-vs-malu.md#francescas-first-liberated-supreme-art), while her own body remains excluded.
+
+## Exceptional Physical Division of Mana in the Sequel
+
+After returning to Earth during her rematch with Malu, Francesca physically splits individual mana particles in half with the shock wave from a precise hand chop, also splitting atoms in its path. This destroys the structure of his incoming magical attack and ends it. It is the first demonstrated discovery of that suppression method.
+
+This is literal division of the constituent particles, not merely changing their arrangement or breaking control connections. The statement that mana particles are not created or destroyed through **ordinary use** must not be interpreted as a prohibition against this exceptional sequel feat. The behavior of the divided particles afterward, including return to the sphere or recombination, has not been supplied.
+
+This attack occurs before Francesca gains her later reality-warping abilities. It is distinct from the supernatural-nullification weapon's interpretive operation. The [fight account](../../sequel-story/sequel-story-events/francesca-vs-demon-king.md#literally-splitting-atoms-and-mana-particles) records the scene.

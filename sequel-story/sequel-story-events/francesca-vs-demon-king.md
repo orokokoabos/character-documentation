@@ -4,13 +4,13 @@
 
 The sequel has two linked narrative phases. Its initial protagonists fight the cult trying to resurrect Malu. They fail, many die, and the cult succeeds. That defeat resolves their conflict; the following battle is a new conflict produced by the failure, not a sudden arrival that retrospectively makes their mission succeed.
 
-The second phase centers on Malu, Francesca, and Rhone. The supplied account establishes their circumstances, Rhone's entrance, the scale, and the outcome. The complete fight choreography and Francesca's ability mechanisms have not yet been explained and are not invented here.
+The second phase centers on Malu, Francesca, and Rhone. The supplied account establishes their circumstances, Rhone's entrance, the scale, and the outcome. The opening rematch, release, temporal overlap, space combat, and return to Earth are documented below. The complete later choreography, including every exchange after Rhone joins, remains to be supplied.
 
 ## Malu's Body and the Old Stalemate
 
 In the main story, [Malu](../../other-characters/demon-king-malu.md) possessed Orca and was limited by Orca's body. The possession's allowed duration expired, returning the body to Orca before Malu or Francesca won. Witnesses thought they were seeing Orca himself fight at that level. Main-story Francesca could match that possession-limited version; it does not establish that she could have matched Malu in his original body.
 
-In the sequel, Malu is fully resurrected in his own body. He announces that he will free Francesca from the prison holding her since the main-story ending so he can fight her again. This is the supplied cause of her release. Its mechanism remains unspecified; it should not be replaced with someone summoning Francesca as a vengeful spirit.
+In the sequel, the cult resurrects Malu in his own body after the first part's protagonists fail to stop it. His first objective is to free Francesca and finish their interrupted fight. He remembers the main-story confrontation ending only because the possession agreement expired and he had to return to the In-Between. Resurrection is distinct from borrowing Orca's body: he is now alive in his own body, without that body's limitations or that possession agreement's time limit. His release of Francesca is documented below; she is unsealed alive, not resurrected or summoned as a vengeful spirit.
 
 ## Rhone's First Decision
 
@@ -18,11 +18,121 @@ In the sequel, Malu is fully resurrected in his own body. He announces that he w
 
 Hearing that Malu intends to release Francesca changes his decision. His original defeat by her remains traumatic even after centuries and despite his vastly increased ability. He initially refuses to join and hopes Francesca will kill Malu. His belief that he might now be competitive does not remove the fear.
 
+## Two Sequel Versions of Francesca
+
+The rematch described here concerns **sequel Francesca before she acquires her later reality-warping abilities**. Her use of existing magic, her Liberated Supreme Art, the amulet's adaptive restoration, and movement through time belong to this stage. They must not be conflated with the later version who gains the broad reality-warping powers described in [New Reality](./new-reality.md).
+
+The later timeless version's relationship to this fight remains as explained under [Rhone's rank and Francesca's timeless victory](#rhones-rank-and-francescas-timeless-victory). That perspective does not give the fighting version every later ability.
+
+## Malu Destroys the Temple and Frees Francesca
+
+The temple has remained heavily fortified through the centuries, with roughly twelve thousand monks and priests maintaining the sealing Art in overlapping rotations. Its operation is one of the world's most important and highest-paying jobs. The maintainers do not need to know the In-Between exists to keep executing the confinement intent. The [seal reference](../../Arms%2C%20Equipment%20%26%20Abilities/magic/supreme-arts.md#collective-reconstruction-and-francescas-imprisonment) explains why the particles selected that existing place.
+
+Malu finds the temple and kills every maintainer. Individual deaths do not free her while others still sustain the Art. The moment he kills the last one, it ends, and Francesca is released at the temple's location.
+
+### The Immediate Cut to Worldwide Destruction
+
+The animation cuts from the last monk's death to several seemingly unrelated places around the country and world. Buildings and other locations are already destroyed, with fire and devastation visible. The audience has not yet been shown the actions connecting those images.
+
+The destruction is the result of a conversation and fight that have already taken place between Malu and the newly freed Francesca. Their exchange is so fast that ordinary people have not even registered her release. They have fought and pursued one another around the world in that interval.
+
+Malu chases Francesca, and Francesca later chases Malu. They crash through a shop, take food, sit down with food and drinks, have a conversation, get up, and resume fighting. Those pauses are part of their experienced sequence, not an ordinary-length break that lets the outside world catch up.
+
+The abrupt cuts therefore conceal an extensive sequence of fighting, conversation, and movement within what appears externally to be the instant of her release. The subsequent sky, time-travel, and space sequences continue at their relative speeds. No exact external elapsed time is assigned.
+
+## Movement Through Time and Two Versions of Each Fighter
+
+Later in the opening rematch, Malu and Francesca are in the sky, with Salore's vengeful-spirit manifestation accompanying her. Malu moves so fast that his past and future selves meet: he has traveled backward in time through his movement. Two Malus now appear together, and Francesca initially has to fight both.
+
+In the setting, time travel is not an existing concept available to these characters. From observing what Malu has done, Francesca independently develops the concept, its explanation, and the mathematics needed to reproduce the effect. She then moves fast enough to travel backward in time herself.
+
+There are now two Francescas, two Malus, and two corresponding temporal instances of Salore's manifestation. This is temporal overlap of the same participants, not an ability to summon separate simultaneous copies of a vengeful spirit at will.
+
+### Coordination Through Salore
+
+The past and future Francescas do not stop for a spoken tactical discussion. One places blueprints and instructions into her Salore manifestation. That manifestation transmits them to the other temporal Salore, who communicates them to his Francesca. Ideas and commands are thus placed directly into the relevant minds without spoken conversation.
+
+The information includes the state of individual molecules and individual mana particles throughout the relevant area. Multiple transfers, analysis, and updates happen at the fighters' extraordinary relative processing speed, not as a single static instruction sent before the fight.
+
+Their coordination lets them outperform Malu in this exchange. Francesca applies her Liberated Supreme Art of predetermined outcomes to her completely accurate predictions about both Malus. The precise calculations and shared information are the basis of that advantage; it is not an invented removal of the Art's accuracy requirement.
+
+The complete later separation or reconciliation of these temporal instances has not yet been specified.
+
+## Inventing and Reconstructing Magic Through Salore
+
+At this sequel stage, Francesca actively uses Salore's manifestation as her casting medium. Her own body still cannot request mana, and losing the manifestation would remove that route to casting.
+
+She recalls the gravity mage's technique from centuries earlier and reconstructs it on the spot. She also invents other spells during the fight, with particular emphasis on multiple body-enhancement techniques that greatly increase her physical capabilities. Malu uses body-enhancing magic as well.
+
+The original gravity encounter and this much later reconstruction must not be treated as the same feat or as evidence she personally cast magic in the earlier battle.
+
+### Reconstructing Weapon Effects
+
+She studies the magical construction of the weapons in Salore's bag and reproduces their effects through the spirit, applying them to her own body rather than relying only on the original items.
+
+She reconstructs the soul-attacking saber's effect in her hand and strikes Malu's soul directly. This damages his soul and makes him more cautious about her attacks.
+
+She also reproduces the unstoppable sniper projectile's movement principle in a punch. The blow pierces a hole through Malu's body, requiring immediate regeneration. The source calls it an infinitely traveling fist: the connection is the weapon's continuing, unstoppable motion, not a newly established infinitely large quantity of energy or an infinite fist.
+
+The author's broader estimate is that she can probably reproduce most or all of the bag's weapon effects this way. The demonstrated soul strike and unstoppable-motion strike are established here; that estimate does not by itself supply the exact bodily implementation or every limitation of every other item.
+
+All of these reproduced magical effects still depend on Salore as the medium.
+
+## The Moon: Malu Dies and Immediately Revives
+
+Francesca punches Malu away from Earth into space. He strikes the Moon, passes through it, and shatters it into rocks.
+
+The author's correction is explicit: **Malu dies from this impact and immediately revives through his healing**. He does not simply remain alive and uninjured through the event. This restoration is separate from the cult's earlier resurrection of him into his own body.
+
+Francesca jumps after him toward the Moon.
+
+## The Amulet Changes What Space Can Do to Her
+
+During her pursuit, the conditions of space, including cold and the energy associated with her extreme movement, repeatedly destroy her body and kill her. The amulet immediately restores her each time.
+
+Because the same conditions keep removing her, the restoration resolves the recurring causes instead of merely rebuilding a body that fails in exactly the same way again. She becomes immune to the ways space is killing her, including radiation, freezing, and the relevant destructive energy. The amulet also removes her need for oxygen.
+
+These are demonstrated developments during the sequel fight. They are not ordinary biological adaptation or proof she had all of those particular protections before encountering the conditions.
+
+### Movement Without Any Surface
+
+Malu can use magic to move and walk through space. Francesca initially lacks comparable freedom and must jump between fragments of the shattered Moon.
+
+Her inability to maneuver leaves her repeatedly vulnerable to Malu, and the amulet's correction gives her **omnidirectional movement**. She can walk or run without a supporting surface and change direction freely: forward, upward, upside down, or along another chosen direction. She does not need a platform or rock beneath her feet.
+
+The movement is an outcome of the amulet's restoration in this sequence, distinct from the ordinary spells she casts through Salore.
+
+## Through the Sun and Back to Earth
+
+Their pursuit continues toward the Sun. Malu is moving through space and Francesca runs after him without needing a surface. They are going so fast, and the pursuit leaves so little opportunity to turn, that they pass straight through the Sun and continue almost out of the solar system on the far side before returning toward Earth.
+
+Francesca dies from the Sun's energy during the passage. The amulet restores her and grants immunity to the kind of energy that killed her. This is another observed correction of a recurring cause, not a claim that she consciously develops her later unrestricted reality-warping powers at this point.
+
+### Containing the Impact
+
+Malu crashes back into Earth with force threatening an extinction-scale event, compared by the author to the asteroid associated with the dinosaurs' extinction.
+
+Francesca wants the world's people alive because she wants them to see and admire her beauty. She therefore circles the planet many times and throws enormous numbers of punches against the expanding force from Malu's impact.
+
+The pressure from those punches contains the impact's explosion and shock wave. The supplied account describes a global physical containment feat; it does not give an exact punch count, number of laps, or calibrated energy measurement.
+
+This return, like the preceding exchanges, happens before ordinary observers have caught up with the release and fight.
+
+## Literally Splitting Atoms and Mana Particles
+
+After their return to Earth, Malu launches a magical attack at Francesca. She swings her hand in a precise chopping motion, producing a shock wave that slices through atoms along its path and **splits individual mana particles themselves in half**.
+
+This is literal division of the particles, not merely breaking connections, disrupting their arrangement, or separating the spell from its caster. The division destroys the magical structure making up Malu's attack and ends it.
+
+It is the first demonstrated discovery of suppressing magic by physically splitting the constituent mana particles. Its intended application is a new method of subduing magical attacks through destruction of what makes them up. The account does not establish that one such chop automatically cancels every conceivable spell regardless of whether she reaches and splits its particles.
+
+The feat belongs to **pre-reality-warping sequel Francesca** and is distinct from the bag's supernatural-nullification weapon.
+
 ## The Intervention
 
 Their battle causes catastrophic damage and deaths worldwide. Rhone eventually decides he cannot keep watching and descends from the sky into the space between them. Malu and Francesca both stop and look at him. The entrance has a godlike visual impression, but his hands shake and he sweats because Francesca is there. He acts while still afraid.
 
-All three fight and can stand toe to toe in the exchange. All three qualify as [GM rank, Grand Marshal](../../power-ranks.md#gm-rank--grand-marshal), the provisional category introduced before Malu's resurrection. The scale is unprecedented even compared with the G-rank free-for-all and Francesca's endgame fight against possessed Orca. One established feat is movement so fast that they actually travel backward in time. That is literal within the fiction; the exact sequence and mechanism will be documented with the fight.
+All three fight and can stand toe to toe in the exchange. All three qualify as [GM rank, Grand Marshal](../../power-ranks.md#gm-rank--grand-marshal), the provisional category introduced before Malu's resurrection. The scale is unprecedented even compared with the G-rank free-for-all and Francesca's endgame fight against possessed Orca. The opening Malu–Francesca exchange already demonstrates literal backward time travel through movement, as documented above. Rhone's later participation does not retroactively place him in that opening two-person sequence.
 
 ## Rhone's Rank and Francesca's Timeless Victory
 
@@ -49,4 +159,4 @@ She subsequently exploits the magic system to develop the reality-warping Art de
 
 The [main-story duel](../../arcs/endgame-francesca-vs-malu.md) now documents her amulet, Salore's first manifestation and casting-medium discovery, the first Liberated Arts, and the possession-limited draw. It is not this sequel confrontation.
 
-In the sequel she can deliberately pilot her own body and Salore's manifestation together and takes fuller advantage of spellcasting through him. Her thinking capability also becomes substantially stronger. The [amulet's supplementary scope](../../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md) exceeds simple physical restoration, but the further rematch feats intended to demonstrate it have not yet been supplied. These notes do not invent that choreography.
+In the sequel she can deliberately pilot her own body and Salore's manifestation together and takes fuller advantage of spellcasting through him. Her thinking capability also becomes substantially stronger. The [amulet's supplementary scope](../../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md) exceeds simple physical restoration. The space survival, oxygen independence, omnidirectional movement, and Sun encounter above now demonstrate some of that scope. Further unsupplied exchanges are not invented.

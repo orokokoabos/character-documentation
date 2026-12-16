@@ -349,7 +349,7 @@ Leon survives until the final battles. He dies fighting [Meursault](../meursault
 
 ### Francesca's Seal and Leon's Contact With Her
 
-The climax takes place at the fortified temple where monks are performing the [collective Liberated Supreme Art](../../Arms%2C%20Equipment%20%26%20Abilities/magic/supreme-arts.md#collective-reconstruction-and-francescas-imprisonment) that seals Francesca. Leon's side must reach and kill all the monks in the temple to stop the Art and free her. The mechanism of the seal, including why the group uses the In-Between instead of creating a separate place, belongs in the final arc file, which has not yet been written.
+The climax takes place at the fortified temple where monks are performing the [collective Liberated Supreme Art](../../Arms%2C%20Equipment%20%26%20Abilities/magic/supreme-arts.md#collective-reconstruction-and-francescas-imprisonment) that seals Francesca. Leon's side must reach and kill all the monks in the temple to stop the Art and free her. The casters intend confinement somewhere unreachable and inescapable without knowing the In-Between exists; the mana particles select it as an existing place that fits. Thousands actively maintain the Art in overlapping rotations every few minutes, so a single maintainer stopping does not free her. This is why the assault aims to end all maintenance. The complete final arc remains only partly documented.
 
 Francesca is physically alive. Her actual body is held in the [In-Between](../../Arms%2C%20Equipment%20%26%20Abilities/vengeful-spirits.md), the place souls pass through between life and death. Malu and Salore are dead and their souls remain in the In-Between; Francesca shares their location without sharing their condition. She is not a vengeful spirit.
 

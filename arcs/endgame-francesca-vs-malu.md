@@ -138,4 +138,4 @@ Before this fight, a jurisdiction-based Art is extremely difficult to trap her i
 
 Over roughly **two to three months**, leading researchers and magic experts work to reconstruct the principle. Their eventual collective implementation, involving the already-established priests, monks, and mages, seals her alive in the In-Between. Her invention therefore helps supply the method used to defeat her.
 
-This gives the discovery and research period, not every detail of the final seal's mechanism or why the In-Between is selected. Those parts remain to be explained.
+The later clarification establishes that the casters request inaccessible, inescapable confinement without knowing the In-Between exists. The particles select that existing place to satisfy the intent. Thousands maintain the Art in overlapping rotations; the [seal reference](../Arms%2C%20Equipment%20%26%20Abilities/magic/supreme-arts.md#why-the-art-uses-the-in-between) records that explanation and its eventual failure when Malu kills the final maintainer. The complete final-war choreography remains to be supplied.
