@@ -20,6 +20,22 @@ Francesca devises her own version of Decay, inscribes it on a scroll, reverses t
 
 The ordinary Decay she learned from Alexander keeps deteriorating a target until it is gone. His reversal rebuilds it. Her revised definition broadens what can count as decay, allowing restoration far beyond the original physical healing.
 
+## Design Effort and Information Content
+
+Francesca spends about a month designing her revised Decay spell continuously, without sleeping. The author's rough estimate for the information encoded in the amulet's spell is **$8\times10^{91}$ bits**. This is an author clarification, not an on-screen figure or a measurement of the amount of mana the amulet holds.
+
+## What Could Override the Amulet
+
+Whether another spell can disable the amulet depends on whether its law is specific enough to override the amulet's restoration law. Merely supplying more destructive force is a different problem: the amulet is already designed to restore what is destroyed. This is a proposed route to defeating its law, not an established successful counter.
+
+Someone attempting it would need to:
+
+1. Observe and understand the structure of magic in enough detail. The most credible route described is to survive wearing the Eyes of Epiphany and use them to study the setting's magic. The glasses give access to the evidence, not automatic understanding.
+2. Deduce how those structures and rules work together, including how they produce the amulet's effect.
+3. Construct a spell whose law is sufficiently specific to take precedence over the restoration it is meant to disable.
+
+This builds on mana's ability to rewrite reality when shaped appropriately. Francesca is the only person established to figure out the underlying system by the end of the sequel. That does not establish that she, or anyone else, has used this approach to disable the amulet. See [Supreme Arts](./magic/supreme-arts.md#specificity-and-physical-force) for the distinction between an ordinary clash of force and a conflict between magical laws.
+
 ## A Finite Supply Without a Temporal Refill Gap
 
 This explanation is supplementary lore. Main-story characters, including Francesca, do not know the external sphere's operation or the full nature of mana.
