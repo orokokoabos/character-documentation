@@ -274,6 +274,12 @@ The [G-Rank Free For All](../../arcs/glyph-vs-navy.md#the-g-rank-free-for-all) r
 
 Francesca's physical disturbance of the cave interrupts the combatants' execution. The detailed account remains in the arc document; this moment does not establish a completed clash whose winner must be invented from the general priority rules.
 
+### Specificity and Physical Force
+
+The priority of competing laws is comparable to CSS specificity: a more specifically stated rule usually takes precedence where the rules actually conflict. The ordinary Supreme Art rule above already uses specificity to settle competing jurisdictional claims, followed by activation timing if specificity is approximately equal.
+
+This does not mean that every clash is decided by specificity. One fireball can overpower another by being stronger. Overriding an abstract effect such as the [Reversal of Decay Amulet](../reversal-of-decay-amulet.md#what-could-override-the-amulet) instead requires contesting the law that produces the effect. This broader principle does not reintroduce a jurisdiction stage for Liberated Supreme Arts or imply that coexisting Arts automatically cancel.
+
 ## Liberated Supreme Arts
 
 ### No Jurisdiction
