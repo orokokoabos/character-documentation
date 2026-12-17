@@ -52,7 +52,9 @@ There are now two Francescas, two Malus, and two corresponding temporal instance
 
 The past and future Francescas do not stop for a spoken tactical discussion. One places blueprints and instructions into her Salore manifestation. That manifestation transmits them to the other temporal Salore, who communicates them to his Francesca. Ideas and commands are thus placed directly into the relevant minds without spoken conversation.
 
-The information includes the state of individual molecules and individual mana particles throughout the relevant area. Multiple transfers, analysis, and updates happen at the fighters' extraordinary relative processing speed, not as a single static instruction sent before the fight.
+At their combat speed, Malu and Francesca can reach any part of Earth during the exchange. Francesca therefore predicts what is happening across the **entire planet**, down to each individual molecule. Her calculation also tracks each individual mana particle across Earth as a separate set of particles, in addition to ordinary matter.
+
+The Francescas repeatedly transfer this planet-wide information through their Salore manifestations, analyze it, and update their predictions. These cycles occur at intervals vastly faster than light could cross the distances involved, during the same exchange in which their movement carries them backward in time. The calculation covers Earth; this feat does not extend its scope to the entire universe.
 
 Their coordination lets them outperform Malu in this exchange. Francesca applies her Liberated Supreme Art of predetermined outcomes to her completely accurate predictions about both Malus. The precise calculations and shared information are the basis of that advantage; it is not an invented removal of the Art's accuracy requirement.
 
