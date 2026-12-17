@@ -20,9 +20,9 @@ Francesca devises her own version of Decay, inscribes it on a scroll, reverses t
 
 The ordinary Decay she learned from Alexander keeps deteriorating a target until it is gone. His reversal rebuilds it. Her revised definition broadens what can count as decay, allowing restoration far beyond the original physical healing.
 
-## Design Effort and Information Content
+## Design Effort and Specificity
 
-Francesca spends about a month designing her revised Decay spell continuously, without sleeping. The author's rough estimate for the information encoded in the amulet's spell is **$8\times10^{91}$ bits**. This is an author clarification, not an on-screen figure or a measurement of the amount of mana the amulet holds.
+Francesca spends about a month designing her revised Decay spell continuously, without sleeping. The author uses **$8\times10^{91}$ bits** as a rough estimate primarily to convey how specific the spell's law is. It is not an exact count of the spell's total information content, an on-screen figure, or a measure of the amulet's mana supply.
 
 ## What Could Override the Amulet
 
