@@ -320,7 +320,7 @@ He nevertheless understands what she has done and immediately creates his own Li
 
 The first two Liberated Arts are thus invented within one confrontation: Francesca produces an unprecedented advancement beyond the already exceptional ordinary Supreme Art, and Malu grasps and reproduces the principle on the spot.
 
-Francesca's Art locks a completely accurate calculated outcome into a predetermined sequence while leaving her free to act; Malu's divides what he wills to divide. The precision requirement, divergent external events, and actual exchanges are documented in [the main-story fight](../../arcs/endgame-francesca-vs-malu.md), rather than treating the laws as ordinary jurisdictional effects.
+Francesca's Art locks a completely accurate calculated outcome into a predetermined sequence while leaving her free to act; Malu's divides space itself wherever he wills a division. The law directly halves the chosen space, independent of physical force, attack energy, or the durability of anything occupying it. The precision requirement, divergent external events, and actual exchanges are documented in [the main-story fight](../../arcs/endgame-francesca-vs-malu.md), rather than treating the laws as ordinary jurisdictional effects.
 
 ### Collective Reconstruction and Francesca's Imprisonment
 
