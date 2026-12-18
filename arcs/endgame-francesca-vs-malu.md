@@ -104,7 +104,7 @@ Supreme Arts did not exist in Malu's original era. He has no prior experience of
 
 Both the observation and invention occur at thinking and combat speeds massively faster than light. This is not merely copying an ordinary, already practiced spell.
 
-His law is division: wherever he wills something to be divided, it is divided. He wills Francesca to be cut into millions of pieces, and it happens immediately. The attack also destroys Salore's manifestation, removing her casting medium for the remainder of the fight. It does not permanently end his vengeful-spirit existence; its unresolved purpose remains.
+His law divides space itself. Wherever Malu wills a division, that space divides in half. There is no blade, physical cutting force, or energy that must overcome the target's durability. Repeated divisions leave Francesca in millions of pieces immediately, killing her before the amulet restores her. The attack also destroys Salore's manifestation, removing her casting medium for the remainder of the fight. It does not permanently end his vengeful-spirit existence; its unresolved purpose remains.
 
 ## Regeneration and the Counterattack
 
