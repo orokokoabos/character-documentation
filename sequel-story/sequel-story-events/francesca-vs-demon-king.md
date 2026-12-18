@@ -92,7 +92,7 @@ Francesca jumps after him toward the Moon.
 
 During her pursuit, the conditions of space, including cold and the energy associated with her extreme movement, repeatedly destroy her body and kill her. The amulet immediately restores her each time.
 
-Because the same conditions keep removing her, the restoration resolves the recurring causes instead of merely rebuilding a body that fails in exactly the same way again. She becomes immune to the ways space is killing her, including radiation, freezing, and the relevant destructive energy. The amulet also removes her need for oxygen.
+Because the same conditions keep removing her, the restoration resolves the recurring causes instead of merely rebuilding a body that fails in exactly the same way again. She becomes immune to the ways space is killing her, including freezing, the relevant destructive energy, and radiation ranging from ultraviolet light to fast-moving particles striking her in space. She already has this radiation immunity before reaching the Sun. The amulet also removes her need for oxygen.
 
 These are demonstrated developments during the sequel fight. They are not ordinary biological adaptation or proof she had all of those particular protections before encountering the conditions.
 
@@ -108,7 +108,7 @@ The movement is an outcome of the amulet's restoration in this sequence, distinc
 
 Their pursuit continues toward the Sun. Malu is moving through space and Francesca runs after him without needing a surface. They are going so fast, and the pursuit leaves so little opportunity to turn, that they pass straight through the Sun and continue almost out of the solar system on the far side before returning toward Earth.
 
-Francesca dies from the Sun's energy during the passage. The amulet restores her and grants immunity to the kind of energy that killed her. This is another observed correction of a recurring cause, not a claim that she consciously develops her later unrestricted reality-warping powers at this point.
+Francesca dies from the Sun's energy during the passage. The amulet restores her with a personal force field that stops or deflects incoming solar energy and particles before they reach her, plus bodily immunities to extreme heat, melting and vaporization, DNA and cellular damage, plasma, molecular bond damage, electrical and magnetic effects, pressure, impact and fluid forces, dehydration, and structural gravity damage. The field adds to her existing radiation immunity from the earlier space pursuit. See [the amulet's Sun adaptations](../../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md#protections-acquired-after-passing-through-the-sun) for the full distinction.
 
 ### Containing the Impact
 
