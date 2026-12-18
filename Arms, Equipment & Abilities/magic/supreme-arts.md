@@ -274,6 +274,12 @@ The [G-Rank Free For All](../../arcs/glyph-vs-navy.md#the-g-rank-free-for-all) r
 
 Francesca's physical disturbance of the cave interrupts the combatants' execution. The detailed account remains in the arc document; this moment does not establish a completed clash whose winner must be invented from the general priority rules.
 
+### Specificity and Physical Force
+
+The priority of competing laws is comparable to CSS specificity: a more specifically stated rule usually takes precedence where the rules actually conflict. The ordinary Supreme Art rule above already uses specificity to settle competing jurisdictional claims, followed by activation timing if specificity is approximately equal.
+
+This does not mean that every clash is decided by specificity. One fireball can overpower another by being stronger. Overriding an abstract effect such as the [Reversal of Decay Amulet](../reversal-of-decay-amulet.md#what-could-override-the-amulet) instead requires contesting the law that produces the effect. This broader principle does not reintroduce a jurisdiction stage for Liberated Supreme Arts or imply that coexisting Arts automatically cancel.
+
 ## Liberated Supreme Arts
 
 ### No Jurisdiction
@@ -314,7 +320,7 @@ He nevertheless understands what she has done and immediately creates his own Li
 
 The first two Liberated Arts are thus invented within one confrontation: Francesca produces an unprecedented advancement beyond the already exceptional ordinary Supreme Art, and Malu grasps and reproduces the principle on the spot.
 
-Francesca's Art locks a completely accurate calculated outcome into a predetermined sequence while leaving her free to act; Malu's divides what he wills to divide. The precision requirement, divergent external events, and actual exchanges are documented in [the main-story fight](../../arcs/endgame-francesca-vs-malu.md), rather than treating the laws as ordinary jurisdictional effects.
+Francesca's Art locks a completely accurate calculated outcome into a predetermined sequence while leaving her free to act; Malu's divides space itself wherever he wills a division. The law directly halves the chosen space, independent of physical force, attack energy, or the durability of anything occupying it. The precision requirement, divergent external events, and actual exchanges are documented in [the main-story fight](../../arcs/endgame-francesca-vs-malu.md), rather than treating the laws as ordinary jurisdictional effects.
 
 ### Collective Reconstruction and Francesca's Imprisonment
 

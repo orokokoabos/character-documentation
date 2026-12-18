@@ -58,7 +58,7 @@ Salore's first manifestation initially fights automatically beside her; she does
 
 ## Two Sequel Stages and the Newly Supplied Rematch Feats
 
-**Before the later reality-warping abilities**, Francesca develops an explanation and mathematics for time travel after observing Malu's past and future selves meet, then reproduces it through movement. Her two temporal versions coordinate through their corresponding Salore manifestations, transferring individual molecular and mana-particle information repeatedly at combat processing speeds and applying her predetermined-outcome Liberated Supreme Art to both Malus.
+**Before the later reality-warping abilities**, Francesca develops an explanation and mathematics for time travel after observing Malu's past and future selves meet, then reproduces it through movement. Her two temporal versions coordinate through their corresponding Salore manifestations, sharing fresh predictions at each interval that calculate interactions across the entire Earth and its atmosphere, including fine-grained ordinary matter and every individual mana particle observed through the Eyes of Epiphany. No numerical prediction cadence is established. They coordinate in applying her predetermined-outcome Liberated Supreme Art to both Malus.
 
 She casts through Salore, reconstructs remembered gravity magic, invents body enhancements, and reproduces the bag's soul-attacking and unstoppable-motion effects in bodily strikes. Losing Salore would remove that casting route. The two temporal Salores are not independently summoned copies.
 

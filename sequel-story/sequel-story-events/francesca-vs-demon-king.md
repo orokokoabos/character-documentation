@@ -52,7 +52,9 @@ There are now two Francescas, two Malus, and two corresponding temporal instance
 
 The past and future Francescas do not stop for a spoken tactical discussion. One places blueprints and instructions into her Salore manifestation. That manifestation transmits them to the other temporal Salore, who communicates them to his Francesca. Ideas and commands are thus placed directly into the relevant minds without spoken conversation.
 
-The information includes the state of individual molecules and individual mana particles throughout the relevant area. Multiple transfers, analysis, and updates happen at the fighters' extraordinary relative processing speed, not as a single static instruction sent before the fight.
+At their combat speed, Malu and Francesca can reach any part of Earth during the exchange. At **every interval**, Francesca performs a fresh, complete prediction of what is happening across **the entire Earth and its atmosphere**, calculating how the individual constituents interact and what follows from those interactions. It is a full calculation, not just a snapshot or a transfer of observations. “Molecular scale” is shorthand for this fine-grained treatment of ordinary matter, comparable to a Laplace's demon calculation; the author has not fixed whether the units should be called atoms, molecules, or something else. Using the Eyes of Epiphany, she also accounts for every individual mana particle across that area as a separate set from ordinary matter.
+
+Both temporal Francescas can calculate at this cadence. Each interval leaves enough time from their perspective to think, transmit the information through Salore, and for the other version to receive and read it while carrying out her own calculations. No numerical duration or calculation rate is established. Light appears practically frozen to them, and their movement during the exchange carries them backward in time.
 
 Their coordination lets them outperform Malu in this exchange. Francesca applies her Liberated Supreme Art of predetermined outcomes to her completely accurate predictions about both Malus. The precise calculations and shared information are the basis of that advantage; it is not an invented removal of the Art's accuracy requirement.
 
@@ -90,7 +92,7 @@ Francesca jumps after him toward the Moon.
 
 During her pursuit, the conditions of space, including cold and the energy associated with her extreme movement, repeatedly destroy her body and kill her. The amulet immediately restores her each time.
 
-Because the same conditions keep removing her, the restoration resolves the recurring causes instead of merely rebuilding a body that fails in exactly the same way again. She becomes immune to the ways space is killing her, including radiation, freezing, and the relevant destructive energy. The amulet also removes her need for oxygen.
+Because the same conditions keep removing her, the restoration resolves the recurring causes instead of merely rebuilding a body that fails in exactly the same way again. She becomes immune to the ways space is killing her, including freezing, the relevant destructive energy, and radiation ranging from ultraviolet light to fast-moving particles striking her in space. She already has this radiation immunity before reaching the Sun. The amulet also removes her need for oxygen.
 
 These are demonstrated developments during the sequel fight. They are not ordinary biological adaptation or proof she had all of those particular protections before encountering the conditions.
 
@@ -106,7 +108,7 @@ The movement is an outcome of the amulet's restoration in this sequence, distinc
 
 Their pursuit continues toward the Sun. Malu is moving through space and Francesca runs after him without needing a surface. They are going so fast, and the pursuit leaves so little opportunity to turn, that they pass straight through the Sun and continue almost out of the solar system on the far side before returning toward Earth.
 
-Francesca dies from the Sun's energy during the passage. The amulet restores her and grants immunity to the kind of energy that killed her. This is another observed correction of a recurring cause, not a claim that she consciously develops her later unrestricted reality-warping powers at this point.
+Francesca dies from the Sun's energy during the passage. The amulet restores her with a personal force field that stops or deflects incoming solar energy and particles before they reach her, plus bodily immunities to extreme heat, melting and vaporization, DNA and cellular damage, plasma, molecular bond damage, electrical and magnetic effects, pressure, impact and fluid forces, dehydration, and structural gravity damage. The field adds to her existing radiation immunity from the earlier space pursuit. See [the amulet's Sun adaptations](../../Arms%2C%20Equipment%20%26%20Abilities/reversal-of-decay-amulet.md#protections-acquired-after-passing-through-the-sun) for the full distinction.
 
 ### Containing the Impact
 
