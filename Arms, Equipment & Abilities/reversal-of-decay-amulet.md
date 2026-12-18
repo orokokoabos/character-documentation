@@ -84,11 +84,22 @@ See [the endgame confrontation](../arcs/endgame-francesca-vs-malu.md) for the ob
 
 ## Demonstrated Sequel Corrections Before Reality-Warping Abilities
 
-During the rematch with resurrected Malu, Francesca repeatedly dies pursuing him into space and immediately revives. Continued failure under the same conditions prompts correction of their causes. She gains immunity to the space hazards described in that encounter, including radiation, freezing, and the relevant destructive energy, and ceases to require oxygen.
+During the rematch with resurrected Malu, Francesca repeatedly dies pursuing him into space and immediately revives. Continued failure under the same conditions prompts correction of their causes. She gains immunity to the space hazards described in that encounter, including freezing, the relevant destructive energy, and radiation such as ultraviolet light and fast-moving particles. She ceases to require oxygen. This radiation immunity is already present before she enters the Sun.
 
 She initially depends on jumping between fragments of the shattered Moon while Malu can move through space with magic. Her inability to maneuver exposes her to repeated lethal attacks. The amulet resolves that obstacle by giving her omnidirectional movement: she can walk or run through empty space without any surface, changing direction freely, including upward or upside down.
 
-She later dies passing through the Sun. The amulet restores her and grants immunity to the type of energy that killed her.
+### Protections Acquired After Passing Through the Sun
+
+She later dies passing through the Sun. The amulet restores her with multiple new adaptations, including a **personal force field**. Solar particles and energy cannot reach her: the field stops or deflects them, reflects sunlight and heat away, deflects charged solar plasma, blocks harmful radiation, and keeps incoming pressure and particles from reaching her body. The field adds a barrier on top of the radiation immunity she already acquired in space.
+
+Her body also gains the following protections:
+
+- **Heat, melting, and vaporization immunity:** Extreme thermal energy cannot make her body melt, boil, or turn into gas.
+- **DNA and cellular damage immunity**, and **molecular bond immunity**.
+- **Plasma immunity**, and **electrical and magnetic immunity**.
+- **Pressure, impact, and fluid force immunity**.
+- **Dehydration immunity:** Her body's water cannot escape or boil away.
+- **Structural gravity immunity:** Gravity does not damage her body's structure.
 
 These developments demonstrate the distinction between continually repairing the same injury and resolving what continually prevents her functioning. They belong to **sequel Francesca before her later reality-warping abilities**, and should not be moved into the main story or attributed to the later powers.
 
