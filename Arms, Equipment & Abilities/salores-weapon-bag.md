@@ -265,9 +265,11 @@ Salore **frequently proposes** using it with Francesca because he **genuinely lo
 
 ### 22. Soul-Attacking Saber
 
-A sword **somewhat shaped like a saber**, visually distinct from a conventional katana, that **directly damages souls**. Against a person possessing a soul, its blade can **pass through the physical body** without leaving an ordinary visible cut while **damaging the soul itself**. That injury **does not manifest as a matching physical wound**. The exact consequences of soul damage, including lethality, healing, and spiritual resistance, remain unspecified.
+A sword **somewhat shaped like a saber**, visually distinct from a conventional katana, that **cuts souls directly**. When the blade reaches a person's body, it passes through without cutting the body itself. There is no blood, scratch, or visible wound from the strike, even though the person's soul has been cut.
 
-The weapon is **not universally intangible**. **Soul-less material such as armor can obstruct its blade**; a soul inside armor does not automatically cause the armor to become permeable. **Thin clothing may not prevent contact**, but its precise interaction with clothing is unfinalized. It is conceptually reminiscent of the *Soul Split Katana* from *Jujutsu Kaisen*, without automatically sharing that weapon's full mechanics. The saber's exact design is undecided.
+The blade does not interact with every physical obstacle in the same way. It can phase through armor to reach the soul, but it can also make physical contact with a thin layer and cut it. In the author's analogy, a block of wood and a sheet of paper sit above a piece of bread representing the soul. The blade passes through the wood without cutting it, physically splits the paper, and then cuts the bread. Phasing through the wood lets the blade bypass an obstacle rather than having to cut it first.
+
+The exact rule that determines whether the saber phases through or physically cuts a given material remains unspecified. The analogy illustrates both kinds of contact without setting a universal rule for all armor or clothing. The consequences of soul damage, including lethality, healing, and spiritual resistance, also remain unspecified. The saber is conceptually reminiscent of the *Soul Split Katana* from *Jujutsu Kaisen*, without automatically sharing that weapon's full mechanics. Its exact design is undecided.
 
 ### 23. Lightning Execution
 
