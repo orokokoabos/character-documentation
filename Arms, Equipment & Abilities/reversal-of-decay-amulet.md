@@ -110,3 +110,7 @@ Malu also dies when driven through the Moon and immediately revives through his 
 After Rhone joins and the fighters leave Earth again, the fight reaches planets on the other side of the galaxy. His birds recursively clone themselves until they surround an entire planet, then fly inward and explode, each bird's explosion described as capable of destroying a nation.
 
 Francesca takes the full attack without harm because the amulet's earlier adaptation after her death in the Sun already protects her. She does not die or develop another new protection in this particular exchange. See [the staging and attack](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#birds-covering-an-entire-planet).
+
+## Sensory Adaptations in Malu's Enclosed Ocean
+
+After the Leviathan repeatedly kills Francesca, the amulet adds echolocation without replacing ordinary eyesight, touch-based vibration detection, extreme selective hearing, automatic sensory filtering, long-range underwater sensing, and an expanded visual spectrum that lets her see the creature. It also strengthens her neural processing and adds automatic sensory protection. See the [Leviathan encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#malus-second-supreme-art-and-the-leviathan).
