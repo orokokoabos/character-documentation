@@ -104,7 +104,7 @@ Supreme Arts did not exist in Malu's original era. He has no prior experience of
 
 Both the observation and invention occur at thinking and combat speeds massively faster than light. This is not merely copying an ordinary, already practiced spell.
 
-His law divides space itself. Wherever Malu wills a division, that space divides in half. There is no blade, physical cutting force, or energy that must overcome the target's durability. Repeated divisions leave Francesca in millions of pieces immediately, killing her before the amulet restores her. The attack also destroys Salore's manifestation, removing her casting medium for the remainder of the fight. It does not permanently end his vengeful-spirit existence; its unresolved purpose remains.
+His law divides space itself. Wherever Malu wills a division, that space divides in half. There is no blade, physical cutting force, or energy that must overcome the target's durability. Repeated divisions leave Francesca in millions of pieces immediately, killing her before the amulet restores her. The attack also destroys Salore's manifestation. She does not summon him again during the fight. It does not permanently end his vengeful-spirit existence; its unresolved purpose remains.
 
 ## Regeneration and the Counterattack
 
@@ -120,7 +120,7 @@ Francesca exhausts her processing capacity through the Art and destroys her own 
 
 The agreed possession time expires. Malu loses control of Orca's body, ending the confrontation without either side winning. The time limit, not an invented decisive final blow, is what stops the fight.
 
-Francesca has used magic through Salore for her Supreme Art, but otherwise does not use him for ordinary spellcasting in the main story. By the time she recognizes the application, his manifestation is destroyed in Malu's attack. She continues without that casting medium. The sequel's much fuller use of him remains a separate stage of development.
+Francesca has used magic through Salore for her Supreme Art, but otherwise does not use him for ordinary spellcasting in the main story. By the time she recognizes the application, his manifestation is destroyed in Malu's attack. She is satisfied with having used her Art and does not try further casting. She does not yet know she can still cast through him without a manifestation when the spell does not depend on his body. She also has not considered extracting the rules behind his weapons to reuse their magic directly. Both applications come later, in the sequel.
 
 ## Duration and Frozen Light: Intended Presentation
 
