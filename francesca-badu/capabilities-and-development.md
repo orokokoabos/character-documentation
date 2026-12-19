@@ -64,6 +64,6 @@ She casts through Salore, reconstructs remembered gravity magic, invents body en
 
 Her amulet resolves repeated death in space, oxygen dependence, lack of a supporting surface for movement, and lethal Sun energy. These are observed corrections, not ordinary biological adaptation or evidence that she already commands her later unrestricted reality alterations.
 
-Back on Earth, her precise hand chop produces a shock wave that literally halves atoms and individual mana particles, ending Malu's magical attack. This first demonstrated particle-splitting suppression is distinct from merely severing a spell's connections.
+Back on Earth, her precise hand chop produces a shock wave that literally halves ordinary atoms and individual manifested mana particles, ending Malu's magical attack. The actual mana particles outside reality are untouched. This first demonstrated suppression by splitting the manifested particles is distinct from merely severing a spell's connections.
 
 **After the rematch**, she obtains the later reality-warping abilities already documented in the sequel ending. Keeping these stages separate preserves the actual development. See [the detailed sequel fight](../sequel-story/sequel-story-events/francesca-vs-demon-king.md).
