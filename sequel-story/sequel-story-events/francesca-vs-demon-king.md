@@ -58,11 +58,13 @@ Both temporal Francescas can calculate at this cadence. Each interval leaves eno
 
 Their coordination lets them outperform Malu in this exchange. Francesca applies her Liberated Supreme Art of predetermined outcomes to her completely accurate predictions about both Malus. The precise calculations and shared information are the basis of that advantage; it is not an invented removal of the Art's accuracy requirement.
 
+Salore automatically applies the body enhancements he needs. He remains physically below Francesca, but comes close enough to fight alongside her against Malu even at the speeds that produce temporal overlap. The instructions exchanged during the fight coordinate actions Salore is already capable of executing; they do not supply the physical ability to carry them out.
+
 The complete later separation or reconciliation of these temporal instances has not yet been specified.
 
 ## Inventing and Reconstructing Magic Through Salore
 
-At this sequel stage, Francesca actively uses Salore's manifestation as her casting medium. Her own body still cannot request mana, and losing the manifestation would remove that route to casting.
+At this sequel stage, Francesca actively casts through Salore; her own body still cannot request mana. When Malu destroys the manifestation, she can still cast effects that do not require Salore's manifested body, such as enhancing herself or creating a fireball at her position. Effects that act on or originate from Salore's body require him to manifest. She can summon him again immediately, and does so more than once, but she sometimes waits.
 
 She recalls the gravity mage's technique from centuries earlier and reconstructs it on the spot. She also invents other spells during the fight, with particular emphasis on multiple body-enhancement techniques that greatly increase her physical capabilities. Malu uses body-enhancing magic as well.
 
@@ -76,7 +78,7 @@ She reconstructs the soul-attacking saber's effect in her hand and strikes Malu'
 
 She also reproduces the unstoppable sniper projectile's movement principle in a punch. The blow pierces a hole through Malu's body, requiring immediate regeneration. The source calls it an infinitely traveling fist: the connection is the weapon's continuing, unstoppable motion, not a newly established infinitely large quantity of energy or an infinite fist.
 
-The author's broader estimate is that she can probably reproduce most or all of the bag's weapon effects this way. The demonstrated soul strike and unstoppable-motion strike are established here; that estimate does not by itself supply the exact bodily implementation or every limitation of every other item.
+By this stage, she can reverse engineer the underlying rule of any magical ability in the bag and apply it without the original weapon or its restrictions on where the effect comes from. For example, she can place the vampirism weapon's rule on herself or on a manifested Salore, so that what comes close is drawn in. The rule can be reused on other targets as well; it still uses Salore as the casting medium. She had not thought to extract and reuse the weapons' rules in the main story.
 
 All of these reproduced magical effects still depend on Salore as the medium.
 
