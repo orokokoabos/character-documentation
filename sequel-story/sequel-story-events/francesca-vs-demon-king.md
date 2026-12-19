@@ -122,13 +122,9 @@ This return, like the preceding exchanges, happens before ordinary observers hav
 
 ## Literally Splitting Atoms and Mana Particles
 
-After their return to Earth, Malu launches a magical attack at Francesca. She swings her hand in a precise chopping motion, producing a shock wave that slices through atoms along its path and **splits individual mana particles themselves in half**.
+Back on Earth, Malu launches a magical attack at Francesca. Her precise hand chop produces a shock wave that halves ordinary atoms along its path and **physically halves individual manifested mana particles** in the attack. It breaks the attack's structure and stops it. The source particles and their instructions remain outside reality and are untouched.
 
-This is literal division of the particles, not merely breaking connections, disrupting their arrangement, or separating the spell from its caster. The division destroys the magical structure making up Malu's attack and ends it.
-
-It is the first demonstrated discovery of suppressing magic by physically splitting the constituent mana particles. Its intended application is a new method of subduing magical attacks through destruction of what makes them up. The account does not establish that one such chop automatically cancels every conceivable spell regardless of whether she reaches and splits its particles.
-
-The feat belongs to **pre-reality-warping sequel Francesca** and is distinct from the bag's supernatural-nullification weapon.
+This is the first demonstrated suppression of a spell by literally dividing its manifested constituents, rather than merely rearranging them or severing a connection. It does not establish that the chop cancels spells whose manifested constituents it cannot reach. The feat belongs to **pre-reality-warping sequel Francesca** and is distinct from both Malu's division of space and the bag's supernatural-nullification weapon.
 
 ## The Intervention
 
