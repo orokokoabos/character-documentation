@@ -104,7 +104,7 @@ Instead, they possess enough awareness or discrimination to carry out complicate
 
 This characteristic is especially important for certain supernatural weapons.
 
-Because the particles originate from The Researcher and a higher plane of existence, their capabilities include altering reality itself. Ordinary users do not understand the source or full potential of that power. Their practical techniques need not include knowledge of the underlying system.
+The Researcher is the source of the particles, whose capabilities include altering reality itself. The location of the sphere does not make the particles themselves inhabitants of a higher spatial dimension. Ordinary users do not understand the source or full potential of that power. Their practical techniques need not include knowledge of the underlying system.
 
 [Supreme Arts](./supreme-arts.md) exploit those capabilities by imposing personal laws within jurisdictions. During the final fights of the main story, endgame Francesca invents the first **Liberated Supreme Art**, which imposes its law on reality without a jurisdiction. Malu immediately develops his own, and a later collective implementation is used to imprison Francesca. These breakthroughs do not mean their users have discovered the external sphere or the Researcher.
 
@@ -114,9 +114,11 @@ Francesca's full discovery of the mana system still occurs only in the sequel. T
 
 Mana can be visualized as an immense collection of minute particles, approximately comparable in scale to molecules or smaller. The comparison does not establish ordinary molecular chemistry for magic.
 
-People may see a spell’s visible effect without seeing its constituent mana particles. Skilled mages can sense magic and locate it, but cannot ordinarily resolve those particles visually.
+### Source Particles and Physical Manifestation
 
-The [Eyes of Epiphany](../eyes-of-epiphany.md) provide that exceptional visual access. Their information-overload risk and Francesca’s ability to withstand it are documented in the equipment entry.
+Mana particles and the instructions they execute normally remain outside reality itself; they do not reside in another spatial dimension. A source particle can coincide with a physical location without being physically present there. The particle can enter reality if it chooses, but producing an effect does not require it to do so.
+
+A completed spell has a physical manifestation in reality, including the manifested mana structure that makes up the effect. A fireball can hit someone because that result is physically present. The finished effect does not expose the instructions that produced it, just as running a compiled program does not reveal its source code. Ordinary observers see the result. Skilled mages can also sense the manifestation, but cannot see its individual manifested particles or decode the original instructions from it. The [Eyes of Epiphany](../eyes-of-epiphany.md) reveal the underlying particles even outside reality.
 
 ## 4. Requesting Mana
 
@@ -376,8 +378,6 @@ Salore's living inability to request mana does not govern his later magical spir
 
 ## Exceptional Physical Division of Mana in the Sequel
 
-After returning to Earth during her rematch with Malu, Francesca physically splits individual mana particles in half with the shock wave from a precise hand chop, also splitting atoms in its path. This destroys the structure of his incoming magical attack and ends it. It is the first demonstrated discovery of that suppression method.
+After returning to Earth during her rematch with Malu, Francesca's precise hand chop produces a shock wave that physically halves both ordinary atoms and individual **manifested** mana particles along its path. The division breaks the physical structure of Malu's attack and stops it. The underlying mana particles and instructions remain outside reality and untouched.
 
-This is literal division of the constituent particles, not merely changing their arrangement or breaking control connections. The statement that mana particles are not created or destroyed through **ordinary use** must not be interpreted as a prohibition against this exceptional sequel feat. The behavior of the divided particles afterward, including return to the sphere or recombination, has not been supplied.
-
-This attack occurs before Francesca gains her later reality-warping abilities. It is distinct from the supernatural-nullification weapon's interpretive operation. The [fight account](../../sequel-story/sequel-story-events/francesca-vs-demon-king.md#literally-splitting-atoms-and-mana-particles) records the scene.
+This is the first demonstrated use of physically dividing the manifested particles to suppress an attack. It occurs before Francesca gains her later reality-warping abilities and is distinct from the supernatural-nullification weapon's interpretive operation. See the [fight account](../../sequel-story/sequel-story-events/francesca-vs-demon-king.md#literally-splitting-atoms-and-mana-particles).
