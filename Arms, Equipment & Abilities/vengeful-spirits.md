@@ -30,14 +30,24 @@ The collective Liberated Supreme Art holds Francesca's living physical body in t
 
 Francesca first discovers Salore has become a spirit when her persistent thoughts of him accidentally call forth his manifestation during the final battles, after Gordopp's illusion. Its complete appearance and animation are documented in [the endgame account](../arcs/endgame-francesca-vs-malu.md#salore-appears-as-a-vengeful-spirit).
 
-His manifestation protects her automatically rather than forming conscious plans. The best protective action happens without a deliberative thought or conventional reaction process. This does not restore the living Salore's conversational mind.
+His manifestation protects her automatically rather than forming conscious plans. If a protective action is possible for him, he automatically takes the best available option, including the best possible dodge. He does not observe the situation, search for possibilities, deliberate, or react to a perceived cue. The instinct therefore cannot be fooled or manipulated as a decision process. It does not make an impossible defense possible. This does not restore the living Salore's conversational mind.
 
 She can pilot his body and her own together, but does that in the sequel rather than in this first main-story manifestation. The hypothetical capacity to manage a hundred or more bodies illustrates her processing; independently summoned simultaneous copies of the spirit are not possible. The sequel's time-travel encounter instead produces overlapping temporal instances of the same spirit alongside past and future Francescas; this is a distinct circumstance.
 
-During the main-story fight with Malu, she realizes the manifestation can cast her Supreme Art as a magical medium. Malu destroys it during his own Art, leaving her without it for the rest of that fight. This is not permanent passage into death: his protective objective remains unresolved. She does not otherwise use him for ordinary casting in the main story; the sequel expands that application.
+During the main-story fight with Malu, she realizes the manifestation can cast her Supreme Art as a magical medium. Malu destroys it during his own Art, ending that manifestation for the rest of that fight. She is satisfied with having used her Art and does not try casting through an unmanifested Salore or discover that she can. This is not permanent passage into death: his protective objective remains unresolved. She does not otherwise use him for ordinary casting in the main story; the sequel expands that application.
 
 ## Salore as the Sequel Communication and Casting Medium
 
 During the rematch's temporal overlap, each Francesca sends blueprints and commands through her corresponding Salore manifestation. One temporal Salore relays information to the other, who communicates it to his Francesca. The direct exchange includes detailed molecular and mana-particle states and permits coordinated fighting without spoken discussion.
 
-This transmission does not give Salore the living man's conversational intelligence. Francesca also casts reconstructed and newly invented magic through him, including effects applied to her body. The route still depends on his manifestation. See [the temporal coordination](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#coordination-through-salore).
+This transmission does not give Salore the living man's conversational intelligence. Francesca also casts reconstructed and newly invented magic through him, including effects applied to her body. 
+
+Salore applies the body-enhancing magic he needs to himself automatically, without waiting for an instruction. Even enhanced, he does not equal Francesca's physical abilities, but he can approach them. A command tells him what to do; it does not grant the speed, strength, or durability to do it. Keeping up with Francesca and Malu during the time-travel exchange is a feat of the enhanced spirit himself.
+
+### When Salore Must Manifest
+
+Francesca can cast through Salore without summoning him when the spell does not require his manifested body. She can create a fireball at her own position or enhance her own body while he is unmanifested. If the spell uses his body as its target or origin, he must be present: armor for Salore needs a body to cover, and a beam from his eyes needs those eyes to be present.
+
+Malu destroys Salore's manifestation during the sequel, but Francesca continues to cast through him. The manifestation can return immediately when she summons it again, though she does not always choose to do so right away.
+
+See [the temporal coordination](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#coordination-through-salore).
