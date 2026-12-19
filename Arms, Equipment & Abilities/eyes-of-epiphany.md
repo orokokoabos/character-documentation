@@ -12,15 +12,11 @@ Francesca receives them from the Grand Navy and becomes able to use them because
 
 ## Seeing Magic and Sensing Magic
 
-Magic can produce visible effects, such as a fireball. Seeing that effect is different from seeing the individual mana particles and the structures that produce it.
+A fireball is a completed effect inside reality: it is visible and can physically strike someone. A skilled mage can sense and locate the manifestation, but cannot visually resolve its manifested mana particles or recover the original instructions from it.
 
-A sufficiently skilled mage can sense magic and determine where it is. That awareness is not equivalent to visually resolving each constituent particle.
+The Eyes reveal the actual mana particles and their instructions even while they remain outside reality. These particles can coincide with a location in the physical world without occupying it as ordinary matter would. They are not in a hidden spatial dimension. The distinction is like seeing the source code behind a compiled program rather than just observing the running program.
 
-The Eyes provide that visual resolution. Looking at a fireball through them reveals an enormous mass of individual magical particles rather than only its ordinary visible appearance.
-
-The scale can be compared to molecules, or even smaller constituents. “Molecules of magic” is an illustration of the density and minuteness of the information, not a claim that mana actually consists of conventional molecules.
-
-Similarly, imagining a person looking at a table and seeing every constituent atom helps convey the amount of information involved. That comparison does not establish that the glasses also grant microscopic vision of ordinary matter.
+The amount of detail is comparable to seeing every constituent of an ordinary object. That is an analogy for the volume of information, not a claim that mana is made of molecules or that the Eyes grant microscopic vision of ordinary matter. Seeing the source also does not guarantee understanding it: Francesca can inspect aspects of spell structure against Gektor's team, but only later develops the mastery to read and understand a spell in full.
 
 ## Information Overload
 

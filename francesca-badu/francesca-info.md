@@ -45,6 +45,14 @@ The supplied visual references show a dark military-style peaked cap with a broa
 The lower half consists of a black pleated skirt, thigh-high stockings, and black boots. Together, the cap, jacket, skirt, stockings, and boots form the officer outfit she voluntarily adopts for its appearance.
 
 
+## Presentation in the Main Story and Sequel
+
+Through her sealing, the main story generally presents Francesca as beautiful or angelic, or frames her neutrally. Most shots of her use angles and lighting that flatter her. Even when she does something cruel, the production does not usually give her a sinister villain atmosphere. A character's subjective reaction in a fight, such as Gektor's, is distinct from the story's usual framing. She has no dedicated theme in the main story; her scenes use ordinary incidental music or silence.
+
+Her design is deliberately ordinary enough to blend into a crowd. Her hair and clothing do not give her a signature silhouette: her Navy uniforms and Leon's officer uniform are standard designs, and her civilian clothing as Pheme is plain. The Navy-era facial scar is an unusual feature, and she later removes it through surgery. In-world observers notice her because they find her face exceptionally beautiful. From behind, her clothes and silhouette would not reliably identify her in a crowd.
+
+The sequel changes the presentation. Francesca is framed with a devil-like, ominous atmosphere, and the music becomes ritualistic, operatic, and closer to horror. The devil imagery is a reference for mood and staging; it does not describe a literal change in her appearance.
+
 ## Wanted Status and Versions
 
 After the G-rank free-for-all, she becomes the world's **#1 most-wanted criminal**. She is not given that status throughout her earlier career. Main-story Francesca is a high-end G rank; sequel Francesca reaches GM rank and later develops reality-warping capabilities. The [timeline](./francesca-timeline.md) and [capabilities guide](./capabilities-and-development.md) distinguish those versions.
