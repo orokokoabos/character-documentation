@@ -193,11 +193,11 @@ The attack therefore demonstrates the consequence of a protection acquired earli
 
 Rhone's Future Sight lets him see far into the future and inspect any possible outcome. Against Francesca, he realizes that even seeing an attack coming far in advance does not make him fast enough to react to it.
 
-Late in the fight, on the far side of the galaxy, Rhone sends an immense number of birds converging on a single point. They collide and collapse into a black hole. Black holes were unknown in the setting. Malu has never seen one and does not know what it is. Francesca works out what it is and how it behaves almost instantly by observing its formation and its effect on the surrounding spacetime.
+Late in the fight, on the far side of the galaxy, Rhone sends an immense number of birds converging on a single point. They collide and collapse into a black hole. In a wide shot of the galaxy, roughly a third of its stars vanish instantly from the lower-left portion of the frame. The black hole's mass is estimated at roughly 500 billion solar masses; this is an approximate scale, not a measurement given in the scene. Black holes were unknown in the setting. Malu has never seen one and does not know what it is. Francesca works out what it is and how it behaves almost instantly by observing its formation and its effect on the surrounding spacetime.
 
 Partway through the fight, Francesca and Malu separately recognize that her deaths can trigger both revival and new adaptations. Francesca starts seeking lethal conditions deliberately. Malu fights mostly defensively while looking for a way to stop her without triggering another resurrection and adaptation. Rhone has still been trying to kill her; he only learns why that would make things worse when Malu tells him at the black hole.
 
-Francesca predicts that dying inside it will give her powerful new adaptations. She sprints toward it across empty space with no surface underfoot, visibly thrilled, while Malu and Rhone fly after her. Rhone cannot catch up. At the last moment Malu points at the black hole and divides it cleanly in half, thinking he has stopped her. Francesca calculates that there is still a place inside it where she can die. She reaches that exact spot, switches off her body enhancements, and casts several spells to severely weaken herself. She predicts the black hole could not kill her at her current strength. With those protections reduced, it kills her and the amulet brings her back.
+Francesca predicts that dying inside it will give her powerful new adaptations. She sprints toward it across empty space with no surface underfoot, visibly thrilled, while Malu and Rhone fly after her. Rhone cannot catch up. At the last moment Malu points a finger at the black hole and divides it cleanly in half, thinking he has stopped her. Francesca calculates that there is still a place inside it where she can die. She reaches that exact spot, switches off her body enhancements, and casts several spells to severely weaken herself. She predicts the black hole could not kill her at her current strength. With those protections reduced, it kills her and the amulet brings her back.
 
 ### What the Amulet Changes
 
@@ -210,6 +210,26 @@ Her existing immunity to gravitational forces predates this event. The new adapt
 - **Time manipulation and spacetime travel:** She can alter her experience of time, move between moments, and travel through dimensions or along spacetime shortcuts.
 
 These abilities belong to pre-reality-warping Francesca. The ability to alter local spacetime for escape is distinct from her later ability to rewrite the rules of reality.
+
+## Consciousness Transfer and Rhone's Death
+
+After the black hole adaptation, Francesca can persist as consciousness without her original body, transfer into Salore or dead creatures, and later distribute that consciousness across multiple bodies. The amulet recognizes when she deliberately leaves her body and does not pull her back. If the separation were involuntary, it would restore her consciousness to her body.
+
+Francesca remembers necromancy she saw in the main story, devises a more effective version, and casts it through Salore to raise Rhone's fallen birds from the fighting **after** the first black hole. She does not resurrect the birds that formed that black hole. While her physical body bends space to travel to the far side of the galaxy, she switches her consciousness rapidly from bird to bird and casts through them, since Rhone's birds can use magic.
+
+She copies Rhone's bird-cloning magic and turns his tactic against him. The raised birds multiply while piling onto Rhone, then collapse inward into a second, much smaller black hole. Francesca is relying on the birds and Salore for mana; together they cannot match what Rhone drew for the first collapse. The smaller black hole still traps Rhone at its center and kills him. He dies once and does not return; Francesca and Malu both die multiple times and revive during the confrontation.
+
+## The Black Ring and the Salore Clones
+
+Malu flies to find Francesca's original body. When they meet again, they trade attacks for several minutes. Malu concludes that his best chance of defeating the amulet is to make Francesca herself devise a spell that can overpower it. He uses the Black Ring to try to control her emotions, mind, and memories, force her into sleep, and make her design a way to disable the amulet and permanently kill herself. As soon as the ring touches her mind, the amulet recognizes the outside interference as an unwanted change, restores her, and gives her immunity to outside interference with her consciousness. This is distinct from a transfer she chooses to make herself.
+
+Francesca applies Rhone's cloning magic to Salore's manifested body, creating dozens of copies of that body. These are neither separately summoned spirits nor the temporal overlaps from earlier in the fight. She splits her consciousness across the clones, controls all of them at the same time, and runs separate predictions for each body's fight against Malu.
+
+## The Last Exchanges with Malu
+
+The animating style here is deliberately chaotic and loose, with a swarm of Salore bodies descending on Malu in space. When Malu sweeps his hand and cuts the local reality in half, the black of space parts around a blank white gap. The white represents nothing being there; it is not another material or light source.
+
+After returning to her own body, Francesca grabs Malu by the neck and drives him through a planet, leaving a hole through it. She bends space to reach other regions and throws him through dozens of planets and stars. She also pulls three planets toward Malu and crushes him between them. These are selected beats from a much longer exchange, with ordinary back-and-forth fighting omitted. Francesca still has not developed her later reality-rewriting Art; Malu's cut and her spacetime abilities during the duel do not mark that later breakthrough.
 
 ## Outcome
 

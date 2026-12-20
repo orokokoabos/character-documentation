@@ -29,3 +29,9 @@ His supplied main-story feats are now documented in [the fight with Francesca th
 ## Second Supreme Art in the Sequel
 
 After the return to Earth, Malu creates a second Supreme Art and summons an ancient Leviathan into a dark, enclosed ocean with no surface. It is the first known instance of one person developing two distinct Arts. Francesca eventually kills the Leviathan and ends the Art. See the [full encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#malus-second-supreme-art-and-the-leviathan).
+
+## Age and Mana Mastery
+
+The hero party killed Malu at about twenty. He existed for thousands of years afterward, so his accumulated existence and mental age are distinct from the approximate age of his resurrected body and his years actually spent alive. During his original life, he set the historical benchmark for drawing and using mana; Rhone, with centuries of lived practice, later surpasses him in that particular skill.
+
+In the sequel Malu divides Rhone's first black hole with a point of his finger. Later he attempts to use the Black Ring to make Francesca devise a spell that defeats her own amulet, and he cuts local reality during the final exchange. He heals and returns after multiple deaths before his final defeat. See the [sequel fight](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#the-black-ring-and-the-salore-clones).

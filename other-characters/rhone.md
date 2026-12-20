@@ -98,3 +98,9 @@ At his signal, the birds fly inward and explode. Francesca is unharmed because h
 ## Sequel: Future Sight and the Black Hole
 
 Rhone can see far into the future and inspect any possible outcome. He realizes during the fight that knowing an attack is coming does not make him fast enough to respond to Francesca. Late in the fight, he converges enough birds on one point to create a black hole. He only learns from Malu at that point that killing Francesca can make her come back with new adaptations. By the time both pursue her, Rhone is too slow to reach her before she enters. See the [black hole encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#future-sight-and-the-black-hole).
+
+## Sequel: Mana Mastery and Final Defeat
+
+By the sequel, Rhone is arguably the strongest mage in the series at drawing and using mana, surpassing even Malu in that particular skill. He has spent centuries alive developing it. Malu held the historical benchmark at about twenty and remained the benchmark until Rhone surpassed him. The difference in mana mastery does not make Rhone faster than Francesca or mean that he wins their fight.
+
+Francesca raises birds fallen in the fighting after his first black hole, casts through them while switching bodies, and uses Rhone's own cloning technique to trap and kill him in a smaller black hole. See [Rhone's defeat](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#consciousness-transfer-and-rhones-death).
