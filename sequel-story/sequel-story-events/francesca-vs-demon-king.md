@@ -189,11 +189,33 @@ Francesca withstands the entire attack without harm. This does not require her t
 
 The attack therefore demonstrates the consequence of a protection acquired earlier in the same fight. The battle continues afterward. The subsequent exchanges and a precise total number of birds have not yet been supplied.
 
+## Future Sight and the Black Hole
+
+Rhone's Future Sight lets him see far into the future and inspect any possible outcome. Against Francesca, he realizes that even seeing an attack coming far in advance does not make him fast enough to react to it.
+
+Late in the fight, on the far side of the galaxy, Rhone sends an immense number of birds converging on a single point. They collide and collapse into a black hole. Black holes were unknown in the setting. Malu has never seen one and does not know what it is. Francesca works out what it is and how it behaves almost instantly by observing its formation and its effect on the surrounding spacetime.
+
+Partway through the fight, Francesca and Malu separately recognize that her deaths can trigger both revival and new adaptations. Francesca starts seeking lethal conditions deliberately. Malu fights mostly defensively while looking for a way to stop her without triggering another resurrection and adaptation. Rhone has still been trying to kill her; he only learns why that would make things worse when Malu tells him at the black hole.
+
+Francesca predicts that dying inside it will give her powerful new adaptations. She sprints toward it across empty space with no surface underfoot, visibly thrilled, while Malu and Rhone fly after her. Rhone cannot catch up. At the last moment Malu points at the black hole and divides it cleanly in half, thinking he has stopped her. Francesca calculates that there is still a place inside it where she can die. She reaches that exact spot, switches off her body enhancements, and casts several spells to severely weaken herself. She predicts the black hole could not kill her at her current strength. With those protections reduced, it kills her and the amulet brings her back.
+
+### What the Amulet Changes
+
+Her existing immunity to gravitational forces predates this event. The new adaptations are:
+
+- **Extreme durability:** Further protects her body against gravitational stretching, crushing, and tearing.
+- **Gravity manipulation and spacetime perception:** She can control gravity around herself and sense distortions in space and time, including paths through curved spacetime.
+- **Event horizon escape:** She can alter local spacetime to leave a region ordinary matter and light cannot escape.
+- **Pocket universe creation and nonphysical existence:** She can create a separate space in which to survive independently, and her consciousness can persist without an ordinary physical body.
+- **Time manipulation and spacetime travel:** She can alter her experience of time, move between moments, and travel through dimensions or along spacetime shortcuts.
+
+These abilities belong to pre-reality-warping Francesca. The ability to alter local spacetime for escape is distinct from her later ability to rewrite the rules of reality.
+
 ## Outcome
 
 Francesca kills Rhone and Malu. By killing Malu she stops his threat to end the world, although she remains a villain herself. This does not erase the casualties of the confrontation or mean that her later aims are benevolent.
 
-She subsequently exploits the magic system to develop the reality-warping Art described in [New Reality](./new-reality.md). [Extinction of Infinity](./extinction-of-infinity.md) occurs much later. The end-of-sequel revelation concerning [her visits to her past self](./francescas-future-visits.md) explains another aspect of how the franchise's main story was preserved. Those later capabilities must not be retroactively treated as abilities of teenage Francesca.
+She defeats both fighters before using reality manipulation, then returns to Earth. Her new senses reveal other dimensions and routes between universes. Reflecting on that information back on Earth, she realizes that the mana particles revealed by the Eyes of Epiphany can do more than she had understood: her earlier limits came in part from not knowing what was possible. That change in understanding leads her to develop the reality-warping Art described in [New Reality](./new-reality.md). The amulet gave her new capabilities and new information; it did not grant that Art directly. [Extinction of Infinity](./extinction-of-infinity.md) occurs much later. The end-of-sequel revelation concerning [her visits to her past self](./francescas-future-visits.md) explains another aspect of how the franchise's main story was preserved. Those later capabilities must not be retroactively treated as abilities of teenage Francesca.
 
 ## Main-Story Prerequisites and Later Abilities
 

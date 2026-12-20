@@ -114,3 +114,17 @@ Francesca takes the full attack without harm because the amulet's earlier adapta
 ## Sensory Adaptations in Malu's Enclosed Ocean
 
 After the Leviathan repeatedly kills Francesca, the amulet adds echolocation without replacing ordinary eyesight, touch-based vibration detection, extreme selective hearing, automatic sensory filtering, long-range underwater sensing, and an expanded visual spectrum that lets her see the creature. It also strengthens her neural processing and adds automatic sensory protection. See the [Leviathan encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#malus-second-supreme-art-and-the-leviathan).
+
+## Black Hole Adaptations
+
+Francesca deliberately weakens herself enough for Rhone's black hole to kill her. The amulet revives her and adapts to the event.
+
+Her existing immunity to gravitational forces predates this event. The new adaptations are:
+
+- **Extreme durability:** Further protects her body against gravitational stretching, crushing, and tearing.
+- **Gravity manipulation and spacetime perception:** She can control gravity around herself and sense distortions in space and time, including paths through curved spacetime.
+- **Event horizon escape:** She can alter local spacetime to leave a region ordinary matter and light cannot escape.
+- **Pocket universe creation and nonphysical existence:** She can create a separate space in which to survive independently, and her consciousness can persist without an ordinary physical body.
+- **Time manipulation and spacetime travel:** She can alter her experience of time, move between moments, and travel through dimensions or along spacetime shortcuts.
+
+These are still pre-reality-warping abilities. What Francesca learns through them helps her later develop reality manipulation independently. See the [black hole encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#future-sight-and-the-black-hole).
