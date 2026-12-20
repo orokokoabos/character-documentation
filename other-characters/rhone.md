@@ -94,3 +94,7 @@ After joining Francesca and Malu's fight, Rhone leaves Earth with Francesca to p
 Rhone's birds can use magic, including cloning. He has them clone themselves repeatedly, with the clones also producing clones, until they surround an entire planet. One bird's explosion is described as capable of destroying a nation. From the surface Francesca cannot see the sky through the birds; the animation zooms out to show their planetary coverage.
 
 At his signal, the birds fly inward and explode. Francesca is unharmed because her amulet already adapted to the destructive energy during the earlier Sun encounter. This is the result of that existing protection, not a new adaptation caused by this attack. The fight continues; see [the sequel sequence](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#after-rhone-arrives-leaving-earth).
+
+## Sequel: Future Sight and the Black Hole
+
+Rhone can see far into the future and inspect any possible outcome. He realizes during the fight that knowing an attack is coming does not make him fast enough to respond to Francesca. Late in the fight, he converges enough birds on one point to create a black hole. He only learns from Malu at that point that killing Francesca can make her come back with new adaptations. By the time both pursue her, Rhone is too slow to reach her before she enters. See the [black hole encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#future-sight-and-the-black-hole).
