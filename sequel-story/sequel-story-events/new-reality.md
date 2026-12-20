@@ -4,6 +4,10 @@ After defeating Rhone and Malu without reality manipulation, Francesca returns t
 
 This art allows Francesca to alter reality itself.
 
+Francesca writes reality from outside reality itself. Her own reality and other possible realities are objects she can inspect, rewrite, or erase from that vantage; she is not restricted to editing events or dimensions within her home reality. Imagine the possible realities laid out on a table and Francesca looking down at them: the table is an analogy for her vantage, not a literal place.
+
+The first use described here changes her home reality. That choice does not define the limits of the Art; she later uses it across separate realities in [Extinction of Infinity](./extinction-of-infinity.md).
+
 With this art, she could end suffering, as in remove suffering from reality, stop all conflicts, create peace forever.
 
 However she chooses the use the art for one specific purpose, she uses the art to rewrite/rewire everybody's brains so that they consider Francesca as the most beautiful person to ever exist.

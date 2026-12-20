@@ -36,7 +36,11 @@ The animation cuts from the last monk's death to several seemingly unrelated pla
 
 The destruction is the result of a conversation and fight that have already taken place between Malu and the newly freed Francesca. Their exchange is so fast that ordinary people have not even registered her release. They have fought and pursued one another around the world in that interval.
 
-Malu chases Francesca, and Francesca later chases Malu. They crash through a shop, take food, sit down with food and drinks, have a conversation, get up, and resume fighting. Those pauses are part of their experienced sequence, not an ordinary-length break that lets the outside world catch up.
+Malu chases Francesca, and Francesca later chases Malu. They crash through a shop, take food, sit down at a café with food and drinks, have a conversation, get up, and resume fighting. Those pauses are part of their experienced sequence, not an ordinary-length break that lets the outside world catch up.
+
+Later, on a hill on the other side of the world, Malu talks about his life as Demon King. He encourages Francesca to study Salore's weapon bag because he wants to fight her at her strongest. She studies every mana-based ability in the bag, and can subsequently reproduce those rules through Salore, applying them to herself or to his manifested body as needed. She still has the bag, but no longer needs the original weapons to invoke those effects.
+
+From her release to the time-travel exchange, light appears almost motionless and shadows barely change, including during the café snack and the conversation on the hill. Their perspective accounts for roughly forty minutes of animation; that is an estimate of presentation length, not a measure of elapsed time outside the fight.
 
 The abrupt cuts therefore conceal an extensive sequence of fighting, conversation, and movement within what appears externally to be the instant of her release. The subsequent sky, time-travel, and space sequences continue at their relative speeds. No exact external elapsed time is assigned.
 
@@ -227,9 +231,24 @@ Francesca applies Rhone's cloning magic to Salore's manifested body, creating do
 
 ## The Last Exchanges with Malu
 
-The animating style here is deliberately chaotic and loose, with a swarm of Salore bodies descending on Malu in space. When Malu sweeps his hand and cuts the local reality in half, the black of space parts around a blank white gap. The white represents nothing being there; it is not another material or light source.
+The animating style here is deliberately chaotic and loose, with a swarm of Salore bodies descending on Malu in space. When Malu sweeps his hand and cuts the local reality in half, the black of space parts around a blank white gap. The white represents nothing being there; it is not another material or light source. The cut destroys the Salore clones in its path. Whether the cut is best described as severing local reality or spacetime is unspecified; it is distinct from Francesca's later ability to rewrite realities from outside them.
 
 After returning to her own body, Francesca grabs Malu by the neck and drives him through a planet, leaving a hole through it. She bends space to reach other regions and throws him through dozens of planets and stars. She also pulls three planets toward Malu and crushes him between them. These are selected beats from a much longer exchange, with ordinary back-and-forth fighting omitted. Francesca still has not developed her later reality-rewriting Art; Malu's cut and her spacetime abilities during the duel do not mark that later breakthrough.
+
+## Malu Reseals Francesca and She Escapes
+
+Malu abandons the rematch and copies the Supreme Art that sealed Francesca centuries earlier. It works immediately, sending her back into the In-Between. The In-Between is an actual separate dimension of the setting, not a construct made of mana. The Art sends her there; it does not create the dimension.
+
+Francesca combines her firsthand familiarity with the In-Between, her new perception of spacetime and dimensions, and what she learned from watching Malu's cut against the Salore clones. Casting through Salore, she combines several effects in her fist:
+
+- The never-stopping projectile's rule lets the strike continue without being stopped.
+- The soul-splitting katana's rule lets it strike what is not physically present.
+- The nullification effect disables supernatural phenomena that might obstruct the strike.
+- Her new perception tells her where to strike, her spacetime bending creates the conditions for the hit, and the principle she learned from Malu's cut lets her split the dimension itself in half.
+
+She steps through the split into absolute nothingness, where even the concept of Francesca is erased because nothing can exist there. She bends spacetime to connect the In-Between to her original reality and walks back into it at a distant point in the universe. She then bends spacetime again to return to Malu's galaxy, to his shock. The exact distance of her reentry point is unspecified.
+
+This escape takes place before she defeats Malu and before she develops the Art that lets her rewrite realities from outside them.
 
 ## Outcome
 
