@@ -47,11 +47,13 @@ The lower half consists of a black pleated skirt, thigh-high stockings, and blac
 
 ## Presentation in the Main Story and Sequel
 
-Through her sealing, the main story generally presents Francesca as beautiful or angelic, or frames her neutrally. Most shots of her use angles and lighting that flatter her. Even when she does something cruel, the production does not usually give her a sinister villain atmosphere. A character's subjective reaction in a fight, such as Gektor's, is distinct from the story's usual framing. She has no dedicated theme in the main story; her scenes use ordinary incidental music or silence.
+Francesca is the only character in the main story whose animation and scene direction consistently aim to make her look as beautiful, attractive, and angelic as possible. The drawing, lighting, camera angles, and shot composition are deliberately chosen for that effect. She gets this treatment even though she is a side character or a background presence for almost the entire story, becoming central only near the end.
+
+Through her sealing, the atmosphere of her scenes stays neutral, even during her worst actions. The presentation neither casts her as a hero nor gives her the ominous atmosphere of a villain. A shot from another character's perspective, such as Gektor's reaction during their fight, shows that character's experience. Francesca has no dedicated main-story theme; her scenes use ordinary incidental music or silence.
 
 Her design is deliberately ordinary enough to blend into a crowd. Her hair and clothing do not give her a signature silhouette: her Navy uniforms and Leon's officer uniform are standard designs, and her civilian clothing as Pheme is plain. The Navy-era facial scar is an unusual feature, and she later removes it through surgery. In-world observers notice her because they find her face exceptionally beautiful. From behind, her clothes and silhouette would not reliably identify her in a crowd.
 
-The sequel changes the presentation. Francesca is framed with a devil-like, ominous atmosphere, and the music becomes ritualistic, operatic, and closer to horror. The devil imagery is a reference for mood and staging; it does not describe a literal change in her appearance.
+Francesca remains beautiful in the sequel. The presentation around her changes: lighting and scene direction make her feel monstrous, and the music becomes ominous, ritualistic, and operatic, with the atmosphere of horror. The devil is a reference for that atmosphere and staging, not a literal change in her appearance.
 
 ## Wanted Status and Versions
 
