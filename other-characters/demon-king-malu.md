@@ -25,3 +25,7 @@ Malu is dead as a vengeful spirit: his soul remains in the In-Between and the Bl
 During their rematch, Malu actually resurrects, that is in the sequel though. The mechanics are explained better there.
 
 His supplied main-story feats are now documented in [the fight with Francesca through Orca](../arcs/endgame-francesca-vs-malu.md). He immediately learns the unprecedented Liberated Supreme Art principle without prior exposure or Eyes of Epiphany, invents a division law, destroys her body and Salore's manifestation, and then learns extraordinary healing and a brain reset after observing her restoration. His learned healing is below the amulet's full conceptual scope. The possession time expires before either fighter wins; this remains distinct from his sequel rematch in his own body.
+
+## Second Supreme Art in the Sequel
+
+After the return to Earth, Malu creates a second Supreme Art and summons an ancient Leviathan into a dark, enclosed ocean with no surface. It is the first known instance of one person developing two distinct Arts. Francesca eventually kills the Leviathan and ends the Art. See the [full encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#malus-second-supreme-art-and-the-leviathan).
