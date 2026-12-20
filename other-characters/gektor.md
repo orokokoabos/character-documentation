@@ -300,6 +300,8 @@ She tells him:
 
 > “If you let your emotions cloud your thinking, you'll lose.”
 
+For Francesca, this is an offhand remark. She sees what he is doing wrong and says it because she can, much as a senior colleague might offer a passing tip without being invested in what the junior does with it. She has no particular stake in whether Gektor listens or succeeds.
+
 He does not take the advice or regain his composure. She overpowers him and sends him crashing into a wall.
 
 ### The Final Clash
