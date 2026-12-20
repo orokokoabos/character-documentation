@@ -110,3 +110,17 @@ Malu also dies when driven through the Moon and immediately revives through his 
 After Rhone joins and the fighters leave Earth again, the fight reaches planets on the other side of the galaxy. His birds recursively clone themselves until they surround an entire planet, then fly inward and explode, each bird's explosion described as capable of destroying a nation.
 
 Francesca takes the full attack without harm because the amulet's earlier adaptation after her death in the Sun already protects her. She does not die or develop another new protection in this particular exchange. See [the staging and attack](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#birds-covering-an-entire-planet).
+
+## Black Hole Adaptations
+
+Francesca deliberately weakens herself enough for Rhone's black hole to kill her. The amulet revives her and adapts to the event.
+
+Her existing immunity to gravitational forces predates this event. The new adaptations are:
+
+- **Extreme durability:** Further protects her body against gravitational stretching, crushing, and tearing.
+- **Gravity manipulation and spacetime perception:** She can control gravity around herself and sense distortions in space and time, including paths through curved spacetime.
+- **Event horizon escape:** She can alter local spacetime to leave a region ordinary matter and light cannot escape.
+- **Pocket universe creation and nonphysical existence:** She can create a separate space in which to survive independently, and her consciousness can persist without an ordinary physical body.
+- **Time manipulation and spacetime travel:** She can alter her experience of time, move between moments, and travel through dimensions or along spacetime shortcuts.
+
+These are still pre-reality-warping abilities. What Francesca learns through them helps her later develop reality manipulation independently. See the [black hole encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#future-sight-and-the-black-hole).
