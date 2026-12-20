@@ -128,3 +128,7 @@ Her existing immunity to gravitational forces predates this event. The new adapt
 - **Time manipulation and spacetime travel:** She can alter her experience of time, move between moments, and travel through dimensions or along spacetime shortcuts.
 
 These are still pre-reality-warping abilities. What Francesca learns through them helps her later develop reality manipulation independently. See the [black hole encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#future-sight-and-the-black-hole).
+
+### Voluntary Transfer and Outside Interference
+
+Once Francesca can exist as consciousness without her body, the amulet distinguishes voluntary transfers from involuntary separation. It leaves a deliberate transfer alone and would restore an involuntarily displaced consciousness to her body. Malu's Black Ring touches her mind from the outside; the amulet treats that as unwanted interference, restores her, and makes her consciousness immune to outside interference. See the [Black Ring encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#the-black-ring-and-the-salore-clones).

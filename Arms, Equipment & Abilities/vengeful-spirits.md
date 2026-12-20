@@ -51,3 +51,7 @@ Francesca can cast through Salore without summoning him when the spell does not 
 Malu destroys Salore's manifestation during the sequel, but Francesca continues to cast through him. The manifestation can return immediately when she summons it again, though she does not always choose to do so right away.
 
 See [the temporal coordination](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#coordination-through-salore).
+
+### Cloning Salore's Manifested Body
+
+Late in the sequel duel, Francesca applies Rhone's cloning magic to an already manifested Salore and produces dozens of copies of his body. This does not independently summon additional copies of his spirit. Francesca distributes her own consciousness across the clones, consciously pilots them simultaneously, and calculates separately for each body's actions. See the [clones in the fight](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#the-black-ring-and-the-salore-clones).
