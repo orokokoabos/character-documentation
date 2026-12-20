@@ -4,11 +4,13 @@ This is a time skip thousands of years into the future since the events of [New 
 
 Francesca reasons and discovers with evidence that there are countless parallel dimensions and alternate universes and realities. She then reasons that in these alternate timelines and realities, there may be realities where she may be ugly in some way, or not perfect. That possibility makes Francesca think basically, "Oh shit, I don't want people in alternate universes to think I'm ugly, but I'm already perfect attractiveness in this world, so it would be ideal if this was the only world that exists, because that ensures that I am always perfect. But if alternate universes exist that I'm not aware of, then I might be ugly in them, and that is unacceptable". This is not what Francesca says word for word, this is just the authorial explanation of her thought process.
 
-So, using the Supreme Art she invented in New Reality, with its immense power, she quickly decides to erase all alternate realities and universes and dimensions, effectively ending all possible life outside of her own universe.
+So, using the Supreme Art she invented in New Reality, with its immense power, she quickly decides to erase all alternate realities and universes and dimensions, ending the lives within the realities she erases.
 
 Basically, she has to ensure she is perfect and always attractive, but if she cannot see what is happening and existing in other universes, she cannot ensure that she is also attractive and perfect in those alternate universes. They exist without her being able to monitor her alternate selves, so she cannot allow that to exist with the possibility of being unattractive.
 
 ### The Reality She Allows to Continue
+
+Francesca writes reality from outside reality itself. Her own reality and other possible realities are objects she can inspect, rewrite, or erase from that vantage; she is not restricted to editing events or dimensions within her home reality. Imagine the possible realities laid out on a table and Francesca looking down at them: the table is an analogy for her vantage, not a literal place. The purge includes whole alternate realities, along with alternate universes and dimensions; it is not limited to other places inside her own reality. The Researcher remains outside Francesca's reach.
 
 Francesca erases the separate alternate realities rather than allowing any unverified version of herself to exist. This extends even to realities she has never personally encountered. She preserves the universe followed in the main story because she has made sure that this Francesca meets her standard of perfection. Her selective guidance of her younger self is part of that guarantee. It does not mean she erases every useful setback, such as the TTC fight.
 
