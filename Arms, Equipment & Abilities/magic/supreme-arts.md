@@ -66,7 +66,7 @@ A user normally develops **one Supreme Art**. Learning it requires such extensiv
 
 Multiple-art users exist, but they are exceptional rather than the normal next step after learning a first art. Intelligence, precision, and sustained mastery matter; merely possessing enough magical power does not make multiple arts practical.
 
-Francesca and Malu each have only one Supreme Art in the main story, as specified under [Liberated Supreme Arts](#liberated-supreme-arts). Their later ability to use multiple arts belongs to the [sequel](../../sequel-story/), not to earlier versions of either character.
+Francesca and Malu each have only one Supreme Art in the main story, as specified under [Liberated Supreme Arts](#liberated-supreme-arts). Their later ability to use multiple arts belongs to the [sequel](../../sequel-story/), not to earlier versions of either character. Malu's [Leviathan Art](../../sequel-story/sequel-story-events/francesca-vs-demon-king.md#malus-second-supreme-art-and-the-leviathan) is the first known instance of one person developing a second distinct Supreme Art. Its classification as Liberated has not been confirmed.
 
 ## Anchors and Activation
 

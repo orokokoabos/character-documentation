@@ -128,6 +128,24 @@ Back on Earth, Malu launches a magical attack at Francesca. Her precise hand cho
 
 This is the first demonstrated suppression of a spell by literally dividing its manifested constituents, rather than merely rearranging them or severing a connection. It does not establish that the chop cancels spells whose manifested constituents it cannot reach. The feat belongs to **pre-reality-warping sequel Francesca** and is distinct from both Malu's division of space and the bag's supernatural-nullification weapon.
 
+## Malu's Second Supreme Art and the Leviathan
+
+Sometime after they crash back onto Earth, Malu creates a second Supreme Art, distinct from the space-dividing Art he used in the main story. This is the first known instance in the story of one person developing two distinct Supreme Arts. Whether the second Art is technically a Liberated Supreme Art is unconfirmed. Its exact placement relative to the other exchanges after the return to Earth is also unspecified.
+
+The Art summons a gigantic, powerful Leviathan inside an enclosed space filled entirely by an ocean. There is no surface to swim toward. The creature was already considered ancient in Malu's original era, and people in the current era do not even know it exists. Its coloration lies outside ordinary human vision. The Leviathan is a mystical creature, but it is not made of magic, so Francesca cannot track its body by reading mana through the Eyes of Epiphany.
+
+Malu fills the ocean with supernatural darkness that night vision and ordinary magical detection cannot bypass. He also floods it with loud, random sounds that mask useful cues. The noise would overwhelm most people. Francesca's problem is distinguishing meaningful signals from the noise, not sensory overload itself. She cannot run her Laplace-style prediction effectively because she has too little usable information about the creature and her surroundings to calculate from.
+
+The Leviathan kills her several times. After repeated revivals, the Reversal of Decay amulet gives her new ways to sense the ocean and its inhabitant:
+
+- Powerful echolocation alongside her existing eyesight, plus touch-based detection through materials that transmit vibrations.
+- Extreme selective hearing and automatic filtering to separate useful signals from the surrounding noise.
+- Long-range underwater sensing that can reach across the enclosed ocean.
+- An expanded visual spectrum that includes colors humans cannot perceive, allowing her to see the Leviathan.
+- Increased neural processing and automatic sensory protection.
+
+Francesca eventually kills the Leviathan, ending Malu's second Art.
+
 ## The Intervention
 
 Their battle causes catastrophic damage and deaths worldwide. Rhone eventually decides he cannot keep watching and descends from the sky into the space between them. Malu and Francesca both stop and look at him. The entrance has a godlike visual impression, but his hands shake and he sweats because Francesca is there. He acts while still afraid.
