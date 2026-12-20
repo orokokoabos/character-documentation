@@ -1,6 +1,6 @@
 # New Reality
 
-Following the events of [Francesca vs Demon King (Sequel Fight)](./francesca-vs-demon-king.md), Francesca having discovered the secret to exploiting the magic system, develops a new [Supreme Art](../../Arms%2C%20Equipment%20%26%20Abilities/magic/supreme-arts.md).
+After defeating Rhone and Malu without reality manipulation, Francesca returns to Earth and considers what she learned from her [black hole adaptations](./francesca-vs-demon-king.md#what-the-amulet-changes). Her new perception of spacetime, dimensions, and paths between universes changes what she understands the mana particles revealed by the Eyes of Epiphany to be capable of. The amulet did not grant reality manipulation directly. Francesca uses this new understanding to develop a new [Supreme Art](../../Arms%2C%20Equipment%20%26%20Abilities/magic/supreme-arts.md).
 
 This art allows Francesca to alter reality itself.
 
