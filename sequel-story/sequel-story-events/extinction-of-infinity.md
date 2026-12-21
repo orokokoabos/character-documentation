@@ -8,6 +8,8 @@ So, using the Supreme Art she invented in New Reality, with its immense power, s
 
 Basically, she has to ensure she is perfect and always attractive, but if she cannot see what is happening and existing in other universes, she cannot ensure that she is also attractive and perfect in those alternate universes. They exist without her being able to monitor her alternate selves, so she cannot allow that to exist with the possibility of being unattractive.
 
+Her explanation describes what she wants and how she feels. She does not believe that wanting this gives her a right to erase other realities, does not consider the erasure justified, and makes no attempt to justify it. She recognizes that she is acting entitled and proceeds anyway. See [Francesca's distinction between behavior and considered belief](../../francesca-badu/psychology/god-complex.md#what-she-feels-what-she-believes-and-what-she-does).
+
 ### The Reality She Allows to Continue
 
 Francesca writes reality from outside reality itself. Her own reality and other possible realities are objects she can inspect, rewrite, or erase from that vantage; she is not restricted to editing events or dimensions within her home reality. Imagine the possible realities laid out on a table and Francesca looking down at them: the table is an analogy for her vantage, not a literal place. The purge includes whole alternate realities, along with alternate universes and dimensions; it is not limited to other places inside her own reality. The Researcher remains outside Francesca's reach.

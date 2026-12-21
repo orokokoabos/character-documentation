@@ -12,6 +12,8 @@ She fears possessing unjustified confidence in her understanding of a situation,
 
 This concern influences how she evaluates herself, compares herself with others, responds to setbacks, and approaches situations in which her own abilities or position are uncertain.
 
+For the distinction between a measurable advantage, a feeling of superiority, and a considered judgment of human worth, see [What She Feels, What She Believes, and What She Does](./god-complex.md#what-she-feels-what-she-believes-and-what-she-does).
+
 ## 1. Her Relationship With Physical Beauty
 
 Francesca experiences genuine aesthetic pleasure from physical beauty.
