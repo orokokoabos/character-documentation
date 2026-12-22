@@ -252,7 +252,7 @@ This escape takes place before she defeats Malu and before she develops the Art 
 
 ## Outcome
 
-Francesca kills Rhone and Malu. By killing Malu she stops his threat to end the world, although she remains a villain herself. This does not erase the casualties of the confrontation or mean that her later aims are benevolent.
+Francesca kills Rhone and Malu. After killing Malu, she takes his [Black Ring](../../Arms%2C%20Equipment%20%26%20Abilities/black-ring.md), gaining its ritual abilities and the ability to see and speak with deceased Demon Kings and other past users through its inner dimension. By killing Malu she stops his threat to end the world, although she remains a villain herself. This does not erase the casualties of the confrontation or mean that her later aims are benevolent.
 
 She defeats both fighters before using reality manipulation, then returns to Earth. Her new senses reveal other dimensions and routes between universes. Reflecting on that information back on Earth, she realizes that the mana particles revealed by the Eyes of Epiphany can do more than she had understood: her earlier limits came in part from not knowing what was possible. That change in understanding leads her to develop the reality-warping Art described in [New Reality](./new-reality.md). The amulet gave her new capabilities and new information; it did not grant that Art directly. [Extinction of Infinity](./extinction-of-infinity.md) occurs much later. The end-of-sequel revelation concerning [her visits to her past self](./francescas-future-visits.md) explains another aspect of how the franchise's main story was preserved. Those later capabilities must not be retroactively treated as abilities of teenage Francesca.
 
