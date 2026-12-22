@@ -14,6 +14,14 @@ The inner dimension is distinct from where Malu's soul remained after his origin
 
 The wearer can alter other people's memories and emotions, control minds, induce dread, guilt, hallucinations, or disturbing dreams, and corrupt people, places, or oaths. The ring also provides a means of possession. When the host already has a consciousness, the ring's possession overpowers and suppresses it. Francesca's adaptation works differently: she transfers her consciousness into the body, directly displacing its existing consciousness if there is one, and the displaced consciousness returns when she leaves.
 
+## Binding Contracts
+
+The Black Ring can bind parties to an agreement through its demonic ritual. It does not use mana, rewrite a law of reality, or make it impossible to break the terms. A breach instead carries a supernatural penalty: the ring takes the violator's soul, killing them.
+
+Orca refused to let Malu possess him without a fixed time limit, since Malu might otherwise keep his body permanently. Malu accepted the terms, and Orca used the ring to bind the agreement. Malu relinquished the body when the agreed time ran out rather than breach the contract. Francesca gains access to the same binding ability when she takes the ring.
+
+Rulers originally used these contracts to make deals with one another when demons inhabited most of the world. Demons are native to the setting and appeared before humans. Humans nevertheless came to be regarded as the original or “true” species, while demons came to be classified as demi-humans. These labels reflect the later social order, not the order in which the species appeared. How that shift happened is unspecified.
+
 ## Use Against Francesca in the Sequel
 
 Malu attempts to use the ring to control Francesca's emotions, mind, and memories and force her into sleep. His objective is to make her use her own intelligence to invent magic capable of overriding the Reversal of Decay amulet. The attempt fails as soon as the ring touches her mind: the amulet treats it as outside interference, restores her, and grants immunity to further interference with her consciousness. See the [fight account](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#the-black-ring-and-the-salore-clones).

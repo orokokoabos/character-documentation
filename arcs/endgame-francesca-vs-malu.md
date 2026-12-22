@@ -118,7 +118,7 @@ Francesca exhausts her processing capacity through the Art and destroys her own 
 
 ## End of the Possession
 
-The agreed possession time expires. Malu loses control of Orca's body, ending the confrontation without either side winning. The time limit, not an invented decisive final blow, is what stops the fight.
+Before allowing possession, Orca required Malu to accept a fixed duration under a [binding Black Ring contract](../Arms%2C%20Equipment%20%26%20Abilities/black-ring.md#binding-contracts), so Malu could not keep the body without forfeiting his soul. When the agreed time expires, Malu relinquishes Orca's body, ending the confrontation without either side winning. The time limit, not an invented decisive final blow, is what stops the fight.
 
 Francesca has used magic through Salore for her Supreme Art, but otherwise does not use him for ordinary spellcasting in the main story. By the time she recognizes the application, his manifestation is destroyed in Malu's attack. She is satisfied with having used her Art and does not try further casting. She does not yet know she can still cast through him without a manifestation when the spell does not depend on his body. She also has not considered extracting the rules behind his weapons to reuse their magic directly. Both applications come later, in the sequel.
 
