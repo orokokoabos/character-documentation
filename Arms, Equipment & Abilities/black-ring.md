@@ -14,6 +14,12 @@ The inner dimension is distinct from where Malu's soul remained after his origin
 
 The wearer can alter other people's memories and emotions, control minds, induce dread, guilt, hallucinations, or disturbing dreams, and corrupt people, places, or oaths. The ring also provides a means of possession. When the host already has a consciousness, the ring's possession overpowers and suppresses it. Francesca's adaptation works differently: she transfers her consciousness into the body, directly displacing its existing consciousness if there is one, and the displaced consciousness returns when she leaves.
 
+## Physical Enhancement and Demon Population
+
+The Black Ring grants its wielder physical power, endurance, durability, and other physical enhancements. Its power increases exponentially with the number of demons living in the world. This population-based scaling belongs to the ring's supernatural ritual powers, rather than ordinary mana casting. No numerical formula or rate has been specified.
+
+By the sequel, the demon population is far larger than it was in Malu's original era. The ring therefore makes the resurrected Malu leagues stronger than he was in his original life; his sequel strength must not be treated as identical to his historical strength.
+
 ## Binding Contracts
 
 The Black Ring can bind parties to an agreement through its demonic ritual. It does not use mana, rewrite a law of reality, or make it impossible to break the terms. A breach instead carries a supernatural penalty: the ring takes the violator's soul, killing them.
@@ -29,3 +35,5 @@ Malu attempts to use the ring to control Francesca's emotions, mind, and memorie
 ## Francesca Takes the Ring
 
 After killing Malu, Francesca takes the Black Ring. She gains access to its ritual powers and to the past rulers and users she can contact through its inner dimension.
+
+By taking the ring, Francesca technically becomes the Demon King. She is the first non-demon wielder in the ring's history. This is a succession in status, not an account of public acceptance or political control: she does not announce that she has the ring, and most people do not know she has become Demon King. It does not mean the demon factions have accepted her or united under her.

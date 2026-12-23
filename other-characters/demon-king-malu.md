@@ -37,3 +37,9 @@ The hero party killed Malu at about twenty. He existed for thousands of years af
 In the sequel Malu divides Rhone's first black hole with a point of his finger. Later he attempts to use the Black Ring to make Francesca devise a spell that defeats her own amulet, and he cuts local reality during the final exchange. He heals and returns after multiple deaths before his final defeat. See the [sequel fight](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#the-black-ring-and-the-salore-clones).
 
 Malu was the last ruler to unite all demon factions under one banner. The [Black Ring](../Arms%2C%20Equipment%20%26%20Abilities/black-ring.md) was originally the symbol of sovereignty for all demons, though many factions have opposed its authority. Francesca takes it from Malu after killing him in the sequel.
+
+## The Ring's Population-Based Boost in the Sequel
+
+The Black Ring's power increases exponentially as the world's demon population grows. It grants physical power, endurance, and durability as well as its other ritual abilities. The sequel's much larger demon population makes the resurrected Malu leagues stronger than he was in his original era. No numerical scaling formula has been supplied.
+
+After his defeat, Francesca takes the ring and technically succeeds him as Demon King, becoming its first non-demon wielder. She does not announce the succession, most people do not know about it, and possession of the ring does not establish acceptance by the demon factions.
