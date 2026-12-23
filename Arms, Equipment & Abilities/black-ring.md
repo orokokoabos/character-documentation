@@ -12,6 +12,8 @@ The inner dimension is distinct from where Malu's soul remained after his origin
 
 ## Powers and Possession
 
+While Francesca is wearing the ring, she can activate its mind control simply by willing it. No additional action or special activation procedure is required. This describes activation, not an exemption from the protections demonstrated when Malu tried to control her.
+
 The wearer can alter other people's memories and emotions, control minds, induce dread, guilt, hallucinations, or disturbing dreams, and corrupt people, places, or oaths. The ring also provides a means of possession. When the host already has a consciousness, the ring's possession overpowers and suppresses it. Francesca's adaptation works differently: she transfers her consciousness into the body, directly displacing its existing consciousness if there is one, and the displaced consciousness returns when she leaves.
 
 ## Physical Enhancement and Demon Population
