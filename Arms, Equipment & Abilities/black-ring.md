@@ -34,6 +34,20 @@ Rulers originally used these contracts to make deals with one another when demon
 
 Malu attempts to use the ring to control Francesca's emotions, mind, and memories and force her into sleep. His objective is to make her use her own intelligence to invent magic capable of overriding the Reversal of Decay amulet. The attempt fails as soon as the ring touches her mind: the amulet treats it as outside interference, restores her, and grants immunity to further interference with her consciousness. See the [fight account](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#the-black-ring-and-the-salore-clones).
 
+## The Demon Nation's Money and Hidden Treasures
+
+Across its history, the Demon Nation has generally controlled around thirty percent of the world's money. This is a long-term average and historical norm, not a constant share in every era. It concerns money alone; it does not include the nation's countless priceless treasures.
+
+Apart from the nation's impoverished beginnings, its historical financial low occurs under Orca and his immediate predecessor during the main story's demi-human conflict. The Demon Nation becomes one of the poorest nations. Demons desert in large numbers, and hired mercenary work becomes their most common profession. Meursault takes advantage of that supply of fighters: at the relevant stage of the Succession's expansion, roughly half of its membership consists of hired mercenaries. By the sequel, the Demon Nation's share of world money has recovered to around its historical average.
+
+The Black Ring guides its holder to the nation's hidden wealth and serves as the key to it. Countless priceless treasures are concealed within the Demon Nation; only the Demon King, through the ring, can know where they are, find them, and gain access. Their concealment is demonic ritual work, not the Researcher's mana-based magic. An ordinary spell for revealing magical concealment therefore does not simply expose them.
+
+### The Old Ritual Tradition
+
+Demonic ritual practice is ancient. Most of it was invented and used during Malu's reign and the period shortly after his death. Even then it was rare, practiced chiefly by royalty, high-ranking figures, and generals. In the current era it is extraordinarily rare, and knowledge of how to perform it has largely been lost. Francesca can use this ritual tradition through the Black Ring.
+
+Taking the ring therefore gives Francesca access to immense monetary wealth as well as the hidden treasures. Her material wealth follows from the ring's access, independently of whether the public knows she has succeeded Malu or accepts her as ruler.
+
 ## Francesca Takes the Ring
 
 After killing Malu, Francesca takes the Black Ring. She gains access to its ritual powers and to the past rulers and users she can contact through its inner dimension.

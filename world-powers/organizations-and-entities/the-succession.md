@@ -40,7 +40,7 @@ Its fighters significantly strengthen the Succession's defenses. Their leader ha
 
 During later expansion, the organization also hires demon mercenaries. These later recruits should not automatically be equated with the original guerrilla group.
 
-Many demons seek work outside their nation partly because Orca struggles to manage it. Mercenary work is one common livelihood among those who leave.
+During the demi-human conflict, the Demon Nation reaches its historical financial low under Orca and his immediate predecessor, excluding its impoverished founding period. Demons desert in large numbers, and hired mercenary work becomes their most common profession. Meursault takes advantage of the available fighters: at this stage of the Succession's expansion, roughly half of the organization consists of hired mercenaries. This composition describes its later expansion, not the original voluntary community. See [the Demon Nation's monetary history](../../Arms%2C%20Equipment%20%26%20Abilities/black-ring.md#the-demon-nations-money-and-hidden-treasures).
 
 The original guerrillas remain affiliated during the Morgan period but are operating elsewhere, not participating in the particular final squad confrontation described in Meursault's file.
 
