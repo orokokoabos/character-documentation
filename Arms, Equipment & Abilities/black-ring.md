@@ -46,7 +46,7 @@ The Black Ring guides its holder to the nation's hidden wealth and serves as the
 
 Demonic ritual practice is ancient. Most of it was invented and used during Malu's reign and the period shortly after his death. Even then it was rare, practiced chiefly by royalty, high-ranking figures, and generals. In the current era it is extraordinarily rare, and knowledge of how to perform it has largely been lost. Francesca can use this ritual tradition through the Black Ring.
 
-Taking the ring therefore gives Francesca access to immense monetary wealth as well as the hidden treasures. Her material wealth follows from the ring's access, independently of whether the public knows she has succeeded Malu or accepts her as ruler.
+Taking the ring therefore gives Francesca access to immense monetary wealth as well as the hidden treasures. This contrasts with her [main-story finances and housing](../francesca-badu/francesca-info.md#money-and-housing-across-the-main-story): she has essentially no personal money or home through her sealing, relying on Navy bases, Salore, Hideki, and regime lodging at different stages. Her material wealth follows from the ring's access, independently of whether the public knows she has succeeded Malu or accepts her as ruler.
 
 ## Francesca Takes the Ring
 
