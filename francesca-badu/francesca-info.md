@@ -55,6 +55,21 @@ Her design is deliberately ordinary enough to blend into a crowd. Her hair and c
 
 Francesca remains beautiful in the sequel. The presentation around her changes: lighting and scene direction make her feel monstrous, and the music becomes ominous, ritualistic, and operatic, with the atmosphere of horror. The devil is a reference for that atmosphere and staging, not a literal change in her appearance.
 
+## Money and Housing Across the Main Story
+
+Francesca has essentially no personal money or home throughout the main story, up to her sealing. The places she stays and the resources she uses come from institutions or other people.
+
+- **Childhood:** She grows up poor in the countryside.
+- **Navy service:** Her pay amounts to almost nothing, and she lives in Navy bases rather than maintaining her own home.
+- **After dismissal:** She travels without a place to sleep and, having no money for accommodation, goes without sleep while wandering.
+- **Travelling with Salore:** Salore pays for what they need. His resources also connect to Katarina and the Assassin Syndicate.
+- **Bounties:** She hunts exceptional opponents for the achievement and reputation, including feats associated with her bounty poster, rather than for payment. She genuinely does not care about collecting the reward and can forget it altogether, leaving Salore to collect the money instead.
+- **Hideki's crew:** Hideki's money supports her while she is with the crew.
+- **After the G-rank free-for-all:** She still has no money or home and continues wandering.
+- **Leon's regime:** A room in one of the regime's bases becomes her lodging. It is not a home she owns or pays for, and she remains without personal funds through her sealing.
+
+Her lack of money does not mean she lacks access to food, clothing, or other comforts when someone else provides them. Nor do her fame and extraordinary victories establish that she has accumulated savings. Her later acquisition of the [Black Ring](../Arms%2C%20Equipment%20%26%20Abilities/black-ring.md#the-demon-nations-money-and-hidden-treasures) gives her access to immense wealth after a main story spent living on institutional lodging and other people's resources.
+
 ## Wanted Status and Versions
 
 After the G-rank free-for-all, she becomes the world's **#1 most-wanted criminal**. She is not given that status throughout her earlier career. Main-story Francesca is a high-end G rank; sequel Francesca reaches GM rank and later develops reality-warping capabilities. The [timeline](./francesca-timeline.md) and [capabilities guide](./capabilities-and-development.md) distinguish those versions.
