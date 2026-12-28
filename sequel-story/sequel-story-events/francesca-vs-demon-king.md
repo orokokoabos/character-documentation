@@ -74,6 +74,14 @@ She recalls the gravity mage's technique from centuries earlier and reconstructs
 
 The original gravity encounter and this much later reconstruction must not be treated as the same feat or as evidence she personally cast magic in the earlier battle.
 
+### Blueprint Casting Rather Than Spell Copying
+
+Francesca does not have an innate spell-copying ability. Normal mages cast through intent; they do not consciously specify every particle's behavior. Francesca's body cannot request mana. Using the Eyes, she resolves the source particles and the spell's construction, then builds a detailed blueprint in her mind. She specifies how the immense number of particles should organize, interact, and execute the effect, and sends the complete blueprint to Salore, who executes it directly.
+
+This is active reconstruction, not a one-to-one copying power. Once she understands the structure, she can reproduce it, revise it, add to it, or improve it. Her apparent ease is comparable to reading a sentence and typing it elsewhere, but the information involved is vastly beyond ordinary cognitive capacity. Trying to track and organize every grain of sand on Earth gives an analogy for why an ordinary person could not cast this way. Francesca's processing and perception make it her workable alternative to normal spellcasting.
+
+For non-mana rituals she cannot read the hidden structure with the Eyes. She can instead model the observable effect and recreate it with mana through Salore. Genuine use of the Black Ring's ritual powers remains a separate route.
+
 ### Reconstructing Weapon Effects
 
 She studies the magical construction of the weapons in Salore's bag and reproduces their effects through the spirit, applying them to her own body rather than relying only on the original items.
@@ -195,9 +203,11 @@ The attack therefore demonstrates the consequence of a protection acquired earli
 
 ## Future Sight and the Black Hole
 
-Rhone's Future Sight lets him see far into the future and inspect any possible outcome. Against Francesca, he realizes that even seeing an attack coming far in advance does not make him fast enough to react to it.
+Rhone's Future Sight lets him see far into the future and inspect many possible futures. Against Francesca, he realizes that even seeing an attack coming far in advance does not make him fast enough to react to it.
 
-Late in the fight, on the far side of the galaxy, Rhone sends an immense number of birds converging on a single point. They collide and collapse into a black hole. In a wide shot of the galaxy, roughly a third of its stars vanish instantly from the lower-left portion of the frame. The black hole's mass is estimated at roughly 500 billion solar masses; this is an approximate scale, not a measurement given in the scene. Black holes were unknown in the setting. Malu has never seen one and does not know what it is. Francesca works out what it is and how it behaves almost instantly by observing its formation and its effect on the surrounding spacetime.
+Late in the fight, on the far side of the galaxy, Rhone sends an immense number of birds converging on a single point. They collide and collapse into a black hole. In a wide shot of the galaxy, roughly a third of its stars vanish instantly from the lower-left portion of the frame. The black hole's mass is estimated at roughly 500 billion solar masses; this is an approximate scale, not a measurement given in the scene. The possibility of Francesca becoming stronger is among the many futures Rhone sees, but he does not yet understand the amulet or her regeneration. Unlike Malu, he does not grasp what the black hole would do for her. Seeing a possible outcome does not mean he understands its cause or knows it will occur.
+
+Black holes were unknown in the setting. Malu has never seen one and does not know what it is. Francesca works out what it is and how it behaves almost instantly by observing its formation and its effect on the surrounding spacetime.
 
 Partway through the fight, Francesca and Malu separately recognize that her deaths can trigger both revival and new adaptations. Francesca starts seeking lethal conditions deliberately. Malu fights mostly defensively while looking for a way to stop her without triggering another resurrection and adaptation. Rhone has still been trying to kill her; he only learns why that would make things worse when Malu tells him at the black hole.
 
@@ -246,7 +256,7 @@ Francesca combines her firsthand familiarity with the In-Between, her new percep
 - The nullification effect disables supernatural phenomena that might obstruct the strike.
 - Her new perception tells her where to strike, her spacetime bending creates the conditions for the hit, and the principle she learned from Malu's cut lets her split the dimension itself in half.
 
-She steps through the split into absolute nothingness, where even the concept of Francesca is erased because nothing can exist there. She bends spacetime to connect the In-Between to her original reality and walks back into it at a distant point in the universe. She then bends spacetime again to return to Malu's galaxy, to his shock. The exact distance of her reentry point is unspecified.
+She steps through the split into absolute nothingness, where the concept of Francesca is erased. Her consciousness is self-sufficient and necessarily persists even there; the concept erasure does not remove the consciousness that can act. The amulet undoes the concept erasure, and she bends spacetime to connect the In-Between to her original reality and walks back into it at a distant point in the universe. She then bends spacetime again to return to Malu's galaxy, to his shock. The exact distance of her reentry point is unspecified.
 
 This escape takes place before she defeats Malu and before she develops the Art that lets her rewrite realities from outside them.
 

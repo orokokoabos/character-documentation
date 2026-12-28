@@ -12,7 +12,7 @@ By this stage the Grand Navy has faded away following the G-rank free-for-all. O
 
 Glasgow Biotechnology and the World Government organize an appeal for help. Glasgow deploys drones throughout the world, reaching every civilization and corner, including isolated ancient Atlantean tribes deep in the ocean, the highest mountains, and Leon's headquarters.
 
-The drones assemble into large screens in the sky to broadcast the World Government's message. Francesca sees the screen at the regime's headquarters and is excited that everyone is talking about her.
+The drones assemble into immense screens in the sky, described as nation-sized, to broadcast the World Government's message. Their light makes the broadcast difficult to ignore even indoors: someone stepping outside sees an enormous image of the World Government's boardroom, with the board and Glasgow personnel gathered to speak. Francesca sees the screen at the regime's headquarters and is excited that everyone is talking about her.
 
 ## The Enemy of All Humankind
 
@@ -27,6 +27,8 @@ The appeal is the first time the World Government drops its posture as the power
 ## Understanding Without a Shared Language
 
 A recurring protagonist, a librarian from a guild hall in Tarmi, supplies an Ultimate Art that communicates concepts directly into listeners' minds. It bypasses language barriers and differences of understanding: people understand the intended concepts without needing a spoken language in common.
+
+The audience must receive the broadcast by seeing or hearing it; the Art does not simply deliver a message to everyone independently of that exposure. Sound waves still travel from the broadcast. On reaching a listener, however, the message registers directly as the intended ideas rather than being consciously decoded as spoken sounds or a particular language. There is an acoustic carrier, but the listener experiences understanding rather than ordinary language comprehension.
 
 The librarian's own arc occurred just after Rhone's earlier arc, before the vengeful-spirit arc involving Rhone. The librarian is not Gordopp, although the conceptual communication is similar. The character's name has not been supplied. The notes call this ability an Ultimate Art; they do not establish its exact technical classification as an ordinary or Liberated Supreme Art.
 

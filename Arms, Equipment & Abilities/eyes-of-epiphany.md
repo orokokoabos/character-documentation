@@ -101,3 +101,9 @@ The author's comparison is to duplicating an enormous collection of assets in a 
 After studying through the glasses, her practical understanding of magic surpasses the vast majority of users, including experienced masters. “Better than 99%” is the author's broad comparison, not a measured census or automatic comprehension upon putting the glasses on. She still cannot cast through her own body and does not yet know the external mana system.
 
 During [Alexander's fight](../other-characters/divine-general-alexander.md#francesca-arrives-during-the-civil-war), she observes the magical structure of reversed Decay. That discovery leads to the [amulet's healing scroll](./reversal-of-decay-amulet.md). Later, she uses her accumulated understanding when inventing her first Liberated Supreme Art through Salore.
+
+## Reconstructing Spells and the Boundary with Rituals
+
+Francesca can use the Eyes' detailed view of mana to reconstruct a spell as a blueprint, alter or improve it, and have Salore execute the instructions. This is not an innate spell-copying ability and does not let her personally request mana. Normal mages use intent rather than consciously specifying the behavior of an immense number of particles; Francesca's method would overwhelm an ordinary person.
+
+The Eyes do not expose the inner structure of demonic rituals. To reproduce a ritual effect without the ring, she observes its interactions with the world and builds a mana-based equivalent. That recreates an effect rather than performing the original ritual. See [blueprint casting](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#blueprint-casting-rather-than-spell-copying) and [ritual knowledge](./black-ring.md#learning-rituals-versus-recreating-their-effects).
