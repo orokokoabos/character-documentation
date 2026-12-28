@@ -50,7 +50,7 @@ The deaths and retaliation in Meursault's history precede an increasingly violen
 
 The Succession moves through protests, confrontations, and attacks on governments and nations that persecute demi-humans. It causes fear and destruction while demanding freedom and policy changes.
 
-Meursault presents consequences for persecutors as necessary. Under his leadership, the organization increasingly treats violent enforcement as a way to correct what ordinary condemnation has failed to stop.
+Meursault presents consequences for persecutors as necessary. His reasoning goes beyond deterrence: he treats punishment as what establishes that an act was wrong, and impunity as a verdict that it was right. By becoming the punishment, he tries to force his preferred moral verdict into existence. His own violence then reinforces his belief that the target was wrong and he was justified. He partly recognizes the flaws but resists confronting them because the framework protects his identity. See [his former framework](../../other-characters/meursault.md#his-former-framework-punishment-makes-the-wrong) and [his later change with Gordopp](../../other-characters/meursault.md#gradual-change-and-gordopp). This describes Meursault's thinking, not a proven belief of every Succession member or of Oro.
 
 Some original members leave because they cannot support the methods. New members and mercenaries join, changing the movement's composition.
 
