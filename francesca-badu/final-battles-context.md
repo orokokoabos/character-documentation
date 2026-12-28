@@ -42,3 +42,9 @@ The complete fighter roster and full order of all final-war encounters remain un
 Thousands maintain the Art at the temple in overlapping rotations every few minutes so that one person's interruption does not end it. This explains the attackers' objective in Leon's final stand. By the sequel, roughly twelve thousand maintainers work at a heavily fortified temple in one of the world's most important and highest-paying roles.
 
 After being resurrected in his own body, Malu kills every maintainer to obtain his rematch. The last death ends the seal, releasing Francesca alive at the temple. This release is not her resurrection.
+
+## The Appeal and Mobilization Before Leon's Declaration
+
+The [worldwide broadcast](../arcs/worldwide-broadcast-and-war-declaration.md) precedes Leon's formal speech within roughly the same week. Resistance is initially fragmented. The appeal uses Glasgow's drones and a Tarmi librarian's concept-transmitting Art to ask the world to unite, calling Francesca **"The Enemy of All Humankind"**. The regime calls her **"The Savior of Humanity"**. Her excitement at being discussed does not make the world's belief that she is the mastermind correct.
+
+The Morgan–Marveillan–Brishka coalition grows from [the earlier logging dispute](../other-characters/unsui.md), and Jakob returns to captaining to transport southwestern troops, including Cecily's squad and Meursault, northeast. The Grand Navy has already faded away; its remnants are not a unified institutional participant.

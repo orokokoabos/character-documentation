@@ -491,3 +491,7 @@ Meursault survives the main story. He is one of the exceptions to the overwhelmi
 ### The Supplied Gordopp Encounter
 
 Meursault and Gordopp confront Francesca alone. She recognizes Gordopp's illusion but willingly stays in its pleasant beach scene with Salore. Once it turns into a nightmare, she breaks free. Meursault looks toward Gordopp and finds Francesca already beside them and Gordopp already dead. Her glance leaves him frozen in fear; she then leaves him alive. See [the full scene](../arcs/endgame-francesca-vs-malu.md#gordopps-beach-illusion). His survival remains consistent with his later command role and fight against Leon.
+
+## The Voyage with Jakob Before the Final Fronts
+
+Meursault travels northeast with Cecily's squad aboard Jakob's ship after the worldwide appeal. Neither man recognizes his old friend. They become friends again, and on the last day Jakob discusses his destroyed village without enough details for Meursault to identify it. Meursault says he would not forgive someone for that act but respects Jakob's willingness to do so. They never realize whose past they are discussing. See [Jakob's wartime return](./jakob.md#return-for-the-worldwide-war).

@@ -28,4 +28,4 @@ She challenges the practical consequence of his methods: he claims to protect de
 
 This confrontation begins a change in his understanding. It does not establish that his past actions are forgiven or that every consequence of the occupation has been resolved.
 
-For the detailed outcome, see [The Morgan Conflict](./meursault.md#the-morgan-conflict). Her rank, abilities, biography, and full later role remain unspecified.
+For the detailed outcome, see [The Morgan Conflict](./meursault.md#the-morgan-conflict). Her rank, abilities, and full biography remain unspecified. After the worldwide appeal in the final-arc lead-up, her squad travels from the Southwest to the Northeast aboard Jakob's ship, with Meursault now serving in the squad. See [Jakob's wartime return](./jakob.md#return-for-the-worldwide-war).
