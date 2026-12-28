@@ -2,6 +2,8 @@
 
 ## Overview
 
+**Ačilite**, **Achilite**, and **Accialite** are all valid spellings for the same mineral. Their variation does not indicate different materials.
+
 **Accialite** is a crystalline mineral with an exceptionally strong affinity for magical energy.
 
 Its most important property is its ability to absorb and store magic, making it an important material in the development of magical technology and military equipment.

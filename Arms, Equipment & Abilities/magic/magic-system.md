@@ -114,7 +114,7 @@ Francesca's full discovery of the mana system still occurs only in the sequel. T
 
 Mana can be visualized as an immense collection of minute particles, approximately comparable in scale to molecules or smaller. The comparison does not establish ordinary molecular chemistry for magic.
 
-### Source Particles and Physical Manifestation
+## 3. Source Particles and Physical Manifestation
 
 Mana particles and the instructions they execute normally remain outside reality itself; they do not reside in another spatial dimension. A source particle can coincide with a physical location without being physically present there. The particle can enter reality if it chooses, but producing an effect does not require it to do so.
 
@@ -198,7 +198,7 @@ Many believe that their magical abilities originate from a demon god or other re
 
 Their magical practices therefore emphasize prayer, devotion, and requests for power.
 
-However, the particles underlying their magic come from the same external sphere used by humans.
+The particles underlying their ordinary mana-based magic come from the same external sphere used by humans. Ancient demonic rituals are a separate, non-mana supernatural practice, even though demons themselves do not recognize that distinction.
 
 ### Why Demon Magic Is Often Stronger
 
@@ -236,9 +236,11 @@ They may use different rituals, techniques, terminology, and training methods.
 
 Some may consider their magic fundamentally distinct from that of other species.
 
-However, these traditions ultimately operate through the same system of requesting and shaping mana particles.
+When these traditions practice mana-based magic, they ultimately operate through the same system of requesting and shaping mana particles.
 
-Their differences arise from how they access, visualize, and control the shared resource.
+Those mana-based differences arise from how they access, visualize, and control the shared resource.
+
+This does not mean every supernatural practice uses mana. Ancient demonic rituals are one non-mana type of what inhabitants call magic, and a few other extremely rare non-mana types also exist. Their mechanisms have not all been described. Demons consider their rituals a special part of their magic, not a separate system, and incorrectly consider all their magic fundamentally different from other peoples'. The actual distinction between ordinary demon spellcasting and ancient rituals must not be confused with that cultural belief. See the [Black Ring](../black-ring.md#learning-rituals-versus-recreating-their-effects).
 
 ## 9. Individuals Unable to Use Magic
 

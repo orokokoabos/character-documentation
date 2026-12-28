@@ -80,22 +80,6 @@ Their destruction was not the result of a conventional confrontation with The Re
 
 The Researcher's technological advancement eventually culminated in her attainment of an absolute state.
 
-At this stage, her existence ceased to depend upon the physical, temporal, causal, and metaphysical conditions under which she had originally developed.
-
-She gained the capacity to restructure the foundational principles governing creation itself.
-
-Through this authority, she established herself as the ultimate ontological source of all creation belonging to the franchise.
-
-This transformation also altered the relationship between her existence and her original history.
-
-Although The Researcher was historically born within a universe that preceded her, she subsequently restructured the foundations of creation such that even her original cosmos ultimately derives its existence from her.
-
-Her human origin remains historically true. However, it no longer determines, sustains, or limits her completed state.
-
-## The Final Ascension
-
-The Researcher's technological advancement eventually culminated in her attainment of an absolute state.
-
 Before this transformation, she was genuinely an ordinary, contingent human. Her knowledge, abilities, and existence were limited by the conditions of the original cosmos. Her technological development and eventual ascension were real events, not manifestations of an already-existing necessary being.
 
 Through her technological ascension, she gained the capacity to restructure the foundational principles governing existence, causality, possibility, and creation itself.

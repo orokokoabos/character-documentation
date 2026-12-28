@@ -140,7 +140,7 @@ However, **enjoying their company did not imply a correspondingly deep concern f
 
 After leaving home, she did not feel a strong need to visit them or maintain close contact. This was not caused by resentment, hatred, or a desire to punish them. She simply did not care enough to make seeking them out a personal priority.
 
-Her parents remain alive during the final period of the main story. They know about Francesca's public role in the worldwide conflict, and the war could threaten their lives. Francesca does not experience meaningful concern over the possibility of their deaths.
+Her parents remain alive during the final period of the main story. They recognize Francesca as their daughter despite the plastic surgery and altered appearance that prevent others from recognizing her. They know about her public role in the worldwide conflict, even though the public does not know Pheme's former identity. The war could threaten their lives. Francesca does not experience meaningful concern over the possibility of their deaths.
 
 ### Why the TTC Grudge Does Not Prevent the Later Relationship
 

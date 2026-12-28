@@ -47,7 +47,7 @@ Gordopp is an S-rank creature who becomes deeply attached to Meursault during hi
 
 ## Rhone's Fight With Francesca
 
-In the final arcs, the World Government brings together powerful fighters against Pheme. Her former identity as Francesca is still concealed. Gordopp attempts an illusion-based Supreme Art against her, and she kills it in front of Meursault. She leaves him alive, frozen in shock. The exact sequence and circumstances of Gordopp's death are reserved for the final arc.
+In the final arcs, the World Government brings together powerful fighters against Pheme. Her former identity as Navy Captain Francesca is still concealed from the public. Her parents nevertheless recognize her despite the surgery and other changes; their recognition does not establish a public revelation of her identity. Gordopp attempts an illusion-based Supreme Art against her, and she kills it in front of Meursault. She leaves him alive, frozen in shock. The exact sequence and circumstances of Gordopp's death are reserved for the final arc.
 
 Rhone is miles away with several of the series' other fighters, some of whom he has only just met. When Gordopp's messages stop, he knows Meursault was with it and assumes that Meursault is dead too. He leaves the group to find Francesca. His assumption is wrong.
 

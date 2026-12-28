@@ -40,7 +40,7 @@ She fights powerful opponents because defeating them contributes to the extraord
 
 She does not deliberately organize a political campaign, pursue demi-humans as a group, or attempt to alter the international political balance.
 
-Her immediate intervention in the final confrontation also follows the discovery of Salore's death and her intense grief and rage. Reputation-seeking explains much of her earlier activity, but it should not erase that immediate personal trigger. Aidos, one of the fighters opposing her, dies from Tarlylox during the battle rather than being killed by her. The sequence is documented in [Glyph vs the Grand Navy](./glyph-vs-navy.md).
+Her immediate intervention in the final confrontation also follows the discovery of Salore's death and her intense grief and rage. Reputation-seeking remains a motive in this confrontation alongside grief and rage; it is not confined to her earlier activity. Aidos, one of the fighters opposing her, dies from Tarlylox during the battle rather than being killed by her. The sequence is documented in [Glyph vs the Grand Navy](./glyph-vs-navy.md).
 
 Nevertheless, the deaths of these exceptionally powerful individuals significantly affect the world's balance of power.
 
@@ -52,7 +52,7 @@ This death contributes to a change in the balance of political power within the 
 
 These developments create new opportunities and concerns for opposing political movements.
 
-Sola Sola, Fleet Admiral Horus, and Gestor were all Demi Humans, with the dead after the G Rank FFA inside the Glyph vs Navy arc, Leon basically sees that these powerful demi humans, who would pose one of the biggest challenge if we fully declared war on demi humans as a whole, because they were so powerful, are now dead. This basically tells him "the strongest demi humans are gone, one of the biggest challenges are gone, this is the opportunity to get rid of demi humans." G Rank FFA explained here: [Glyph vs the Grand Navy](./glyph-vs-navy.md).
+Sola Sola, Fleet Admiral Horus, and Gektor were all Demi Humans, with the dead after the G Rank FFA inside the Glyph vs Navy arc, Leon basically sees that these powerful demi humans, who would pose one of the biggest challenge if we fully declared war on demi humans as a whole, because they were so powerful, are now dead. This basically tells him "the strongest demi humans are gone, one of the biggest challenges are gone, this is the opportunity to get rid of demi humans." G Rank FFA explained here: [Glyph vs the Grand Navy](./glyph-vs-navy.md).
 
 ## Leon's First Appearance
 
@@ -90,7 +90,7 @@ However, his interpretation of Francesca's actions does not accurately reflect h
 
 Francesca did not kill her opponents in order to assist Leon or advance an extermination campaign.
 
-She was pursuing her own reputation.
+She was pursuing her own reputation while also acting out of grief and rage over Salore's death.
 
 Despite this, the growing admiration directed toward her is something she personally enjoys.
 
@@ -132,7 +132,7 @@ The news becomes a defining turning point for him. His previous despair and help
 
 Leon interprets Francesca's victories as an extraordinary opportunity for humanity. He begins to regard her as a savior whose actions have made it possible to pursue what he considers humanity's necessary liberation.
 
-However, Francesca has not acted on Leon's behalf. She is unaware of, or indifferent to, the ideological significance he assigns to her victories. Her objective during the G-Rank Free For All was to improve her own reputation by defeating powerful opponents.
+However, Francesca has not acted on Leon's behalf. She is unaware of, or indifferent to, the ideological significance he assigns to her victories. Her motives during the G-Rank Free For All included both improving her reputation by defeating powerful opponents and grief and rage over Salore's death.
 
 Nevertheless, her actions inspire Leon to begin pursuing his ideology on an international scale.
 
