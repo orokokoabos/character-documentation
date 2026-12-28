@@ -132,3 +132,7 @@ These are still pre-reality-warping abilities. What Francesca learns through the
 ### Voluntary Transfer and Outside Interference
 
 Once Francesca can exist as consciousness without her body, the amulet distinguishes voluntary transfers from involuntary separation. It leaves a deliberate transfer alone and would restore an involuntarily displaced consciousness to her body. Malu's Black Ring touches her mind from the outside; the amulet treats that as unwanted interference, restores her, and makes her consciousness immune to outside interference. This includes commands and compulsions: any effect that orders or forces her to act is canceled immediately and has no effect. See the [Black Ring encounter](../sequel-story/sequel-story-events/francesca-vs-demon-king.md#the-black-ring-and-the-salore-clones).
+
+### Restoration After Concept Erasure
+
+When Francesca leaves the In-Between through the split dimension, her concept is erased in absolute nothingness. Her consciousness remains self-sufficient and necessarily exists independently of that erasure. The amulet restores the erased concept; she then bends spacetime to return. This explains her continued ability to act without attributing the escape to her later reality-rewriting Art.

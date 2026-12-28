@@ -6,9 +6,17 @@ The demons discovered the Black Ring and gave it to the Demon King. It tradition
 
 ## Ritual and Inner Dimension
 
-The ring's abilities come from a demonic ritual, rather than ordinary mana casting. It is an example of a supernatural phenomenon that does not rely on mana. The ring contains a separate dimension, distinct from the In-Between. Through that inner dimension, Francesca can see and speak with deceased Demon Kings and other past users of the ring.
+Demonic ritual powers exist independently of the Black Ring; the ring was itself made using those powers. Its abilities are ritual effects rather than ordinary mana casting. It is an example of a supernatural phenomenon that does not rely on mana. The ring contains a separate dimension, distinct from the In-Between. Through that inner dimension, Francesca can see and speak with deceased Demon Kings and other past users of the ring.
 
-The inner dimension is distinct from where Malu's soul remained after his original death. As a [vengeful spirit](./vengeful-spirits.md), he remained in the In-Between. The ring provided a connection to him without imprisoning his soul inside it. A wearer could request an audience, or Malu could choose to speak in the wearer's mind. In the main story, Orca used the ring to seek Malu's help against Francesca. Malu possessed Orca until the possession expired, ending their stalemate.
+Malu's consciousness is present in both the ring's own dimension and the In-Between at the same time. The other deceased past users are in the ring's dimension; Malu's dual presence must not be generalized to them. A wearer can request an audience, or Malu can choose to speak in the wearer's mind. In the main story, Orca uses the ring to seek Malu's help against Francesca. Malu possesses Orca until the agreed time expires and the possession ends automatically.
+
+## Learning Rituals Versus Recreating Their Effects
+
+Malu is well versed in ancient demon rituals and can perform them without the ring. Francesca, after acquiring the ring but before her later reality-rewriting stage, has never learned that tradition. By the sequel almost nobody knows it, and the old texts have largely been lost. Wearing the ring gives her ready access to its built-in powers without teaching her the underlying ritual system.
+
+The Eyes of Epiphany do not reveal a ritual's structure. Francesca cannot read it as though it were a mana spell and copy its mechanism. Instead, she can observe how a ritual effect interacts with the world, use her predictive reasoning to understand those interactions, and construct a mana-based effect that reproduces the observed concept. The result is her own mana spell, executed through Salore, not a copied ritual.
+
+She might learn the ritual system by studying the ring for long enough; this possibility does not mean she has already done so. At this stage she uses genuine ritual powers through the ring. The limits on her current knowledge must not be carried forward as fixed limits of her later reality-warping version.
 
 ## Powers and Possession
 
@@ -24,9 +32,9 @@ By the sequel, the demon population is far larger than it was in Malu's original
 
 ## Binding Contracts
 
-The Black Ring can bind parties to an agreement through its demonic ritual. It does not use mana, rewrite a law of reality, or make it impossible to break the terms. A breach instead carries a supernatural penalty: the ring takes the violator's soul, killing them.
+The Black Ring can bind parties to an agreement through its demonic ritual. It does not use mana, rewrite a law of reality, or make it impossible to break the terms. A breach carries a supernatural penalty: the ring takes the violator's soul, killing them. Failure counts even if it was unavoidable or the terms were impossible to fulfill. Intent and ability to comply do not excuse a breach, so parties must be careful what they accept.
 
-Orca refused to let Malu possess him without a fixed time limit, since Malu might otherwise keep his body permanently. Malu accepted the terms, and Orca used the ring to bind the agreement. Malu relinquished the body when the agreed time ran out rather than breach the contract. Francesca gains access to the same binding ability when she takes the ring.
+Orca refused to let Malu possess him without a fixed time limit, since Malu might otherwise keep his body permanently. Malu accepted the terms, and Orca used the ring to bind the agreement. The agreement ended the possession automatically when the time ran out. Malu could have left earlier voluntarily without violating it, but did not. The timed ending is not a scene in which he consciously chooses to relinquish the body to avoid the penalty. Francesca gains access to the same binding ability when she takes the ring.
 
 Rulers originally used these contracts to make deals with one another when demons inhabited most of the world. Demons are native to the setting and appeared before humans. Humans nevertheless came to be regarded as the original or “true” species, while demons came to be classified as demi-humans. These labels reflect the later social order, not the order in which the species appeared. How that shift happened is unspecified.
 
