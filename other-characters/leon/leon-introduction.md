@@ -20,7 +20,7 @@ The world contains humans and demi-humans, with demi-humans including various po
 
 Demi-humans are affected by an incurable disease that can spread to other individuals through proximity. The disease is capable of killing demi-humans and humans alike. Humans who contract it do not themselves transmit it to others.
 
-No known cure or effective treatment exists.
+No known cure or treatment prevents eventual death. Available treatments can slow Tarlylox and prolong life, but do not prevent the fatal outcome; this is the sense in which Leon regards treatment as ineffective.
 
 The existence of this disease creates an ongoing political, social, and humanitarian conflict.
 
@@ -97,7 +97,7 @@ Several of those killed are demi-humans.
 
 However, Francesca's decisions are not motivated by hostility toward demi-humans or support for Leon's ideology.
 
-Her objective is to improve her reputation by defeating exceptionally powerful opponents.
+She wants to improve her reputation by defeating exceptionally powerful opponents, while also acting out of grief and rage over Salore's death. Both motives drive her during the free-for-all.
 
 The identities, political affiliations, and species of those opponents are not the primary reasons she fights them.
 

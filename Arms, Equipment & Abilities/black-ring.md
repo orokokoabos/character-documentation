@@ -10,6 +10,8 @@ Demonic ritual powers exist independently of the Black Ring; the ring was itself
 
 Malu's consciousness is present in both the ring's own dimension and the In-Between at the same time. The other deceased past users are in the ring's dimension; Malu's dual presence must not be generalized to them. A wearer can request an audience, or Malu can choose to speak in the wearer's mind. In the main story, Orca uses the ring to seek Malu's help against Francesca. Malu possesses Orca until the agreed time expires and the possession ends automatically.
 
+The demons themselves do not know that their ancient rituals are a separate non-mana system. They regard them as a special area of their own magic and believe demon magic as a whole differs fundamentally from other peoples' magic. In fact, their ordinary spells use the same mana system as other species, while the old rituals are genuinely different. This is a distinction in the setting's mechanics, not knowledge to attribute to its inhabitants.
+
 ## Learning Rituals Versus Recreating Their Effects
 
 Malu is well versed in ancient demon rituals and can perform them without the ring. Francesca, after acquiring the ring but before her later reality-rewriting stage, has never learned that tradition. By the sequel almost nobody knows it, and the old texts have largely been lost. Wearing the ring gives her ready access to its built-in powers without teaching her the underlying ritual system.

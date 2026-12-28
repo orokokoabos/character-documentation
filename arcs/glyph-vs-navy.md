@@ -348,7 +348,7 @@ The gathering represents roughly half of the world's contemporary G-rank-level c
 
 The deaths remove major military, political, and personal actors and change the wider balance of power. Nevertheless, this single confrontation does not settle the Navy–Glyph war. Its full resolution and numerous other decisive wartime events are not documented here.
 
-Francesca does not fight the group to win the war for either side. Her reputation-seeking activities and, in this confrontation, her intense response to Salore's death intersect with the war without becoming an ideological commitment to its objectives.
+Francesca fights the group both to increase her reputation by defeating powerful opponents and out of grief and rage over Salore's death. These motives operate at the same time. Neither makes her intervention an attempt to win the war for either side or an ideological commitment to its objectives.
 
 ### Baku and the World Government's Political Balance
 

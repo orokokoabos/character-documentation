@@ -252,7 +252,7 @@ Malu abandons the rematch and copies the Supreme Art that sealed Francesca centu
 Francesca combines her firsthand familiarity with the In-Between, her new perception of spacetime and dimensions, and what she learned from watching Malu's cut against the Salore clones. Casting through Salore, she combines several effects in her fist:
 
 - The never-stopping projectile's rule lets the strike continue without being stopped.
-- The soul-splitting katana's rule lets it strike what is not physically present.
+- The soul-attacking saber's rule lets it strike what is not physically present.
 - The nullification effect disables supernatural phenomena that might obstruct the strike.
 - Her new perception tells her where to strike, her spacetime bending creates the conditions for the hit, and the principle she learned from Malu's cut lets her split the dimension itself in half.
 

@@ -55,7 +55,7 @@ The guild ranking system did not exist during Malu's original lifetime. His main
 
 **The established GM-rank combatants are resurrected Malu, sequel Francesca, and sequel Rhone.** Rhone's earlier reputation as effectively the only G rank active in the sequel era describes how he was regarded before the three-way battle, not his demonstrated ceiling. Main-story Francesca remains at the high end of G rank.
 
-Their three-way fight establishes why the provisional tier is needed. Its feats are unprecedented even compared with the G-rank free-for-all and the main-story duel between Francesca and Malu in Orca's body. During the sequel battle, their movement is so fast that they actually travel backward in time. This is a literal event in the fight, not a figurative description of speed. It is evidence of the gulf between the tiers, not a universal qualification test for GM rank. The detailed fight and how this occurs remain to be documented.
+Their three-way fight establishes why the provisional tier is needed. Its feats are unprecedented even compared with the G-rank free-for-all and the main-story duel between Francesca and Malu in Orca's body. During the opening duel, before Rhone arrives, Malu and Francesca move fast enough to travel backward in time. This specific feat is not attributed to Rhone. This is a literal event in the fight, not a figurative description of speed. It is evidence of the gulf between the tiers, not a universal qualification test for GM rank. The [detailed fight account](./sequel-story/sequel-story-events/francesca-vs-demon-king.md#movement-through-time-and-two-versions-of-each-fighter) explains the sequence.
 
 ## Why the power levels are misleading
 
