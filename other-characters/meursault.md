@@ -24,9 +24,25 @@ His worldview eventually centers on the belief:
 
 > “If someone commits an atrocity and never experiences any consequences, then the wrongness of their actions becomes almost meaningless to them.”
 
-He believes that condemnation, laws, and moral judgments are ineffective if perpetrators continue living without suffering consequences for their cruelty. His response is to become that consequence himself.
+He does not merely believe that punishment should follow an independently established wrong. In his former framework, punishment helps determine whether an act counts as wrong at all. If an act goes unpunished, he treats that absence of consequence as making it right; by supplying punishment himself, he tries to make it wrong. His emotional rejection of persecution drives him to change the verdict his own framework would otherwise assign.
 
 The belief develops within the history below. It should not be mistaken for proof that every person he attacks is guilty or that his claimed purpose makes his methods harmless.
+
+## His Former Framework: Punishment Makes the Wrong
+
+Meursault knows that people differ in moral values. Personally, he does not want demi-humans to suffer or die. But he also judges right and wrong by whether an act receives punishment: if something were genuinely bad, he expects it to have a bad consequence. Without punishment, his framework treats the act as right, rather than merely as a wrong for which nobody has yet been held accountable.
+
+For example, if people massacre a demi-human village and escape consequences, he takes that impunity as a verdict that their actions were right. He cannot tolerate that verdict. Emotionally he rejects what happened, so he makes himself the consequence. Once he has punished the perpetrators, he takes their punishment as establishing that the massacre was wrong.
+
+This contains a conflict between the verdict of his framework and what he personally wants. He does not accept that conflict honestly and revise the framework. Instead, he uses his power to force the desired verdict into existence. He recognizes to a degree that this amounts to might making right, but does not want to sit with the possibility that his framework could call the persecution good.
+
+### A Self-Protecting Moral Verdict
+
+When he punishes someone, he also takes the punishment as evidence that the punished person was wrong and he was right to act. His own violence becomes confirmation of his moral high ground. An atrocity committed as punishment can therefore reinforce the same reasoning that licensed it: he treats the suffering he causes as proof of the target's wrongdoing rather than a reason to examine his own actions.
+
+The framework ultimately serves what Meursault wants. He starts from his attachment to demi-humans and his desire to oppose their persecutors, then uses punishment to make his preferred judgment appear established. This is the character's reasoning and rationalization, not a statement that suffering really proves guilt or that impunity really establishes moral rightness.
+
+He is not wholly unaware of the flaws. To a degree he knows the argument does not hold, but avoids confronting it. It protects his identity as a defender and his account of why his past violence was justified. Challenges therefore feel like threats to his whole self, almost like threats to his life. He defends the framework because giving it up would also mean honestly facing what he has done.
 
 ## Glyph's Anti-Demi-Human Policy
 
@@ -444,15 +460,23 @@ Morgan's permission is part of this particular arrangement. It is not a statemen
 
 ### Gradual Change and Gordopp
 
-His recognition at Morgan begins a process of change; it does not erase his earlier actions.
+Cecily's demand that he look around at Morgan makes him confront the injured and dead on both sides, including demi-humans he claims to protect. These are consequences of his own methods. The recognition starts his change; it is not an instant replacement of his habits or an erasure of his earlier responsibility.
 
-During his time at headquarters, he increasingly shifts from fighting and punishing humans in order to save demi-humans toward protecting demi-humans directly.
+At Glasgow, he eventually gains more freedom to move around the headquarters and befriends **[Gordopp](./gordopp.md)**, an S-rank creature that communicates concepts directly rather than speaking a human language. As their conversations continue, Meursault opens up about how he really judges right and wrong. Gordopp repeatedly and directly challenges the flaws he has avoided facing. The blunt exchanges described here are summaries of their meaning, not newly supplied verbatim dialogue.
 
-Eventually he is allowed to move around the headquarters more freely.
+Over time he accepts that he cannot make an act wrong by punishing someone, or establish his own righteousness simply by becoming the punisher. He does not preserve the old framework as secretly correct while deciding to use a more convenient one. He increasingly admits that it was wrong and acknowledges his past wrongdoing without hiding behind its justification.
 
-He meets **Gordopp**, an S-rank creature living at the headquarters, and they become friends.
+### Learning to Apply the Change
 
-[Gordopp](./gordopp.md) communicates concepts directly without spoken language and can create illusions. Their full relationship remains to be explained. It becomes one of his closest companions. Rhone later befriends Meursault, who mentors him while in custody; Rhone's sympathy and listening are part of why Glasgow entrusts him with those visits.
+Understanding the flaw does not immediately remove his attachment to the framework. For a long time, the old reasoning remains emotionally familiar and easier to fall back on. He actively chooses the new approach despite that attachment. Gordopp often sits on his shoulder and points out when he slips into the old pattern. Meursault also learns to catch himself, stop, and reconsider.
+
+His new questions concern what his action will do to the person affected: what they experience, what suffering it causes, and how it changes their life. His moral assessment becomes directed toward those effects rather than his preferred outcome or the fact that he has inflicted a punishment. This is not a complete formal philosophical system, nor does it establish that every later judgment is correct.
+
+Practice makes the new thinking more natural. He slips less often and becomes less attached to the original reasoning. His development is an extended struggle involving honest conversations, reminders, self-correction, and repeated application, not a single realization at Morgan followed by a flawless transformation.
+
+His original wish to protect demi-humans remains, but he increasingly protects them directly instead of rationalizing atrocities as necessary punishment. A caring aim does not vindicate those atrocities. Over time he becomes able to acknowledge that what he did was wrong rather than defending his identity by insisting that he had been right all along.
+
+Gordopp becomes one of his closest companions. Rhone later befriends Meursault, who mentors him while in custody; Rhone's sympathy and listening are part of why Glasgow entrusts him with those visits.
 
 ## The Succession After His Arrest
 
