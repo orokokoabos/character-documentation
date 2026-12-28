@@ -55,3 +55,9 @@ Meursault's origin and Morgan are documented in [his character file](../other-ch
 - [Divine General Alexander](../other-characters/divine-general-alexander.md) contains the Liskara civil-war encounter, before the free-for-all. [Liskara](../world-powers/liskara.md) holds the national history and revolution. These stay in character/world files rather than duplicating a whole unrelated arc here.
 - [Katarina's Anubari sub-arc](../other-characters/katarina.md#after-the-syndicate--denver-george-and-anubari) remains in her character file, with [Denver](../other-characters/denver.md) and [George](../other-characters/george.md) separately documented.
 - [Endgame Francesca: Gordopp, Salore, and Malu](./endgame-francesca-vs-malu.md) supplies a detailed portion of the final battles. It does not claim to replace the complete final war or the still-unexplained sealing mechanism.
+
+## Coalition Background and the Worldwide Appeal
+
+[Unsui and Krishna's logging conflict](../other-characters/unsui.md) is documented in Unsui's character entry as supporting context for the later Morgan–Marveillan–Brishka coalition. Its exact place among all arcs remains unspecified.
+
+[The worldwide broadcast and declaration of war](./worldwide-broadcast-and-war-declaration.md) cover the appeal shortly before Leon's formal speech. They do not supply the complete final-war chronology.

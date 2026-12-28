@@ -30,9 +30,15 @@ The actual source is an imprisoned child with exceptionally powerful water magic
 
 His wide-area magic draws enormous quantities of ocean water toward Liskara. Underground tunnels channel the flow through wheels and machinery that generate electricity. The intake areas are forbidden to fishers and other civilians: the pull is so strong that someone falling into the water would be dragged into the tunnels almost immediately.
 
-Past dual leaders devised the arrangement. Not every subsequent leader approves of it, but stopping it would remove the energy on which millions depend. One current leader objects yet believes the nation would collapse if it stopped; the illusionist leader accepts it willingly. The population sees a flourishing energy system while the child remains confined for decades.
+Past dual leaders devised the arrangement. Not every subsequent leader approves of it, but stopping it would remove the energy on which millions depend. The non-illusionist leader objects yet believes the nation would collapse if it stopped. He devotes substantial tax funding to alternative-energy research and gradual implementation, but efforts fail. The enormous output of the child-powered system has raised expectations so far that replacements seem like a return to the stone age. Much infrastructure depends on that output, making immediate replacement impractical. He also tries to reduce the child's suffering while preserving the supply, without success. The illusionist knows and does not obstruct those efforts, but does not help. He treats the child as an energy source, detached from the suffering, rather than pursuing the suffering as an end in itself. The population sees a flourishing energy system while the child remains confined for decades.
 
 One mage involved in the project eventually decides that people should know. Rumors circulate for decades as an unproven conspiracy theory. Mages who reveal the secret face execution, along with their families.
+
+## Citizens, Interpretation, and Ondine
+
+Liskara's civilians are not all alike. Some embrace prejudice; others repeat what they have been taught. Some believe that their responsibility as pure humans is to reinterpret doctrine for their era and for what they consider morally good. A passage praising and instructing enslavement need not, on this reading, be obeyed literally; they ask what it means and how it should apply now. The government particularly discourages and looks down on this interpretive approach.
+
+Ondine is a well-known public speaker in Liskara whose ideas are radical from the government's perspective. He argues against treating approval of an act in scripture as sufficient reason to perform it: the act may be morally bad and require reinterpretation. Some officials have tried and failed to assassinate him, then held back because repeated attempts would look bad. His stance is not a claim that every citizen shares his interpretation.
 
 ## The Church of Rising
 

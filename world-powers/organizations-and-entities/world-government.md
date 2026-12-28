@@ -37,3 +37,7 @@ The new majority matters heavily when Leon builds the anti-demi-human coalition 
 That later stance follows from the changed board, rather than an assumption that the World Government had always been firmly pro-demi-human.
 
 For the political consequences and Leon's rise, see [Post–G-Rank Free For All](../../arcs/post-g-rank-free-for-all.md).
+
+## Worldwide Appeal Before the Formal War
+
+Shortly before Leon's declaration, the World Government and Glasgow Biotechnology broadcast a plea for unity worldwide. Glasgow's drones assemble screens even over remote communities and Leon's headquarters. A Tarmi librarian's concept-transmitting Art makes the message understandable across language barriers. The Government names Francesca **"The Enemy of All Humankind"**, believing the figurehead is the mastermind, and drops its usual posture of authority to ask for help. See [the broadcast and declaration](../../arcs/worldwide-broadcast-and-war-declaration.md).

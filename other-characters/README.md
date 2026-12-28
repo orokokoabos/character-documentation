@@ -17,3 +17,10 @@ Characters who need more information / we want to add more have folders, charact
 
 - [Divine General Alexander](./divine-general-alexander.md): Liskara's manipulated divine warrior, reversed Decay, and the origin of The Devil alias. Distinct from Alexander at TTC.
 - [Denver](./denver.md) and [George](./george.md): Katarina's companions after her removal from the Syndicate; her full Anubari sub-arc remains in [her character file](./katarina.md#after-the-syndicate--denver-george-and-anubari).
+
+## Unsui, the Logging Conflict, and Jakob's Return
+
+- [Unsui, Krishna, and Luke](./unsui.md): the board game tournament and Ofen dispute that precede the Morgan–Marveillan–Brishka coalition.
+- [Jakob](./jakob.md#captain-of-unsuis-first-voyage): Unsui's captain, his crisis over kindness and guilt, and his unrecognized reunion with Meursault during wartime transport.
+- [Ondine](../world-powers/liskara.md#citizens-interpretation-and-ondine): Liskara's public advocate for reinterpreting scripture.
+- The unnamed Tarmi librarian's conceptual Art is described in [the worldwide broadcast](../arcs/worldwide-broadcast-and-war-declaration.md#understanding-without-a-shared-language).

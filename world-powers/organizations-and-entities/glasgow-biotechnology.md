@@ -91,3 +91,7 @@ Glasgow's military is stronger than Morgan's, making it better able to hold him.
 He begins there as a prisoner. His later development, increasing freedom to move around the facility, and friendship with the S-rank creature **Gordopp** are documented in [his entry](../../other-characters/meursault.md#custody-at-glasgow).
 
 The detailed conditions of that movement and the full account of [Gordopp](../../other-characters/gordopp.md) remain to be explained. Rhone befriends Meursault during these visits and receives mentorship from him. The company does not acquire universal arrest powers from Morgan's permission in this particular case.
+
+## The Worldwide Appeal
+
+Before Leon's formal declaration of war, Glasgow deploys drones throughout the world to broadcast the World Government's plea for unity. The drones form screens in the sky, reaching remote Atlantean communities, mountain populations, and even Leon's headquarters. A separate librarian's concept-transmitting Art supplies understanding across languages; this is not merely drone translation technology. See [the broadcast](../../arcs/worldwide-broadcast-and-war-declaration.md).

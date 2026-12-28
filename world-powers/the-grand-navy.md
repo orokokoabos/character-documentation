@@ -153,3 +153,7 @@ The Navy's general willingness to provide peacekeeping services does not extend 
 It avoids providing those services within the empire and does not treat Glyph as an ordinary recipient of its protection.
 
 This exceptional relationship reflects the unresolved history between the two powers. Glyph's development into an established state did not erase its attack on Meekaz or reconcile the institutions that survived it.
+
+## After the G-Rank Free-for-All
+
+Following the free-for-all, the Navy fades away. By the worldwide appeal immediately preceding Leon's formal declaration of war, it no longer exists as the intact institution described above. Small remnants survive, but are not a unified Grand Navy. The World Government and Glasgow organize the [worldwide broadcast](../arcs/worldwide-broadcast-and-war-declaration.md).
