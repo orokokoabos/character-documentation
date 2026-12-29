@@ -44,6 +44,56 @@ The framework ultimately serves what Meursault wants. He starts from his attachm
 
 He is not wholly unaware of the flaws. To a degree he knows the argument does not hold, but avoids confronting it. It protects his identity as a defender and his account of why his past violence was justified. Challenges therefore feel like threats to his whole self, almost like threats to his life. He defends the framework because giving it up would also mean honestly facing what he has done.
 
+## Nightmares, Identity, and Escape During His Leadership
+
+### Melissa's Death in His Recurring Dreams
+
+After Melissa dies, Meursault has recurring nightmares. In the dream, she lies dead on the ground while human persecutors tower over him as exaggerated, gigantic monsters and laugh in his face. These are dream distortions, not the attackers' literal size or an objective replay of the event.
+
+He wakes frightened, angry, sweating, and distressed. In the first depicted awakening, he smashes a lamp and nearly sets his camp on fire, then has to extinguish it quickly. Each repetition feeds his hatred. Thinking of anti-demi-human persecutors can make his blood boil; seeing them brings back an image he cannot simply put aside.
+
+The hatred is not directed at every human simply for being human. It is attached to those he associates with persecution. He nevertheless worries whether recklessly hurting them makes him a good person. His punishment framework disguises and rationalizes that violence to himself, allowing him to preserve an image of moral and rational superiority. Deep down he has some awareness of what he is doing, but his attachment to the framework lets him defend it as justified.
+
+### His Private Framework and His Public Message
+
+Meursault does not teach the Succession his private theory that punishment establishes wrongdoing. He is deeply insecure about exposing a belief he suspects he may not be able to defend. His framework supports the private conviction that he is rational while his opponents are not, but public scrutiny of it would threaten that conviction.
+
+Instead, he offers a simpler story: the demi-humans are his people and the good side, and the humans who oppose demi-humans are the enemy. His opposition is not literally to every human, but his rhetoric draws broad, emotionally persuasive lines between sides. This framing gradually develops from the raw hatred after Melissa's death into a story with clear heroes and villains that can rally followers.
+
+The public leader's identity serves as a second shield around his more vulnerable private identity. He does not invest in that public persona in quite the same way as his deepest self-conception, so criticism of it still hurts but feels less exposing. Presenting the simpler collective identity lets him defend a side without displaying the reasoning he most fears having challenged.
+
+Followers repeat and reinforce the claim that the movement's opponents are wrong or evil. Meursault takes shelter in that agreement. When outsiders challenge him, he can listen to the voices of his own supporters instead of confronting the possibility that he is mistaken. The resulting echo chamber helps sustain the movement and protects him from the doubts he avoids. It does not mean every member has identical motives or knows his private framework.
+
+### The Wolf-Ear Headband
+
+His claim to be demi-human is also a practical disguise. He wears a carefully made wolf-ear headband convincing enough that people cannot tell it is false. During his leadership, the people around him do not know that he is biologically human.
+
+On one occasion he loses the headband and keeps his hood up to hide the absence of ears. His main fear is not a calculation that the organization will collapse if its leader is exposed as a liar. He fears being judged and rejected as someone who is not one of them. Belonging to the demi-human side is part of the identity he is protecting.
+
+He becomes intensely anxious and vigilant, neglecting leadership duties and other missions to find a replacement. He cannot sleep because someone might enter and discover the missing ears. This is genuinely one of the most frightening episodes of his life. Eventually he obtains another headband.
+
+### Music, Daydreams, and Other Lives
+
+Music is one of the things Meursault feels he cannot live without. While listening, he imagines himself as the narrator or protagonist of the song and inhabits sad, happy, or alternative situations. In camp, a bunker, or a break in the fighting, he may rest beneath the night sky and imagine another life.
+
+The same imaginative role-play happens without music. Walking alone, he might imagine himself as a travelling merchant on a journey rather than as the Succession's leader. Like a child imagining an adventure, he is not actually becoming that person or mistaking the scenario for reality. It is a private, secure way to step away from the identity he feels compelled to defend.
+
+He daydreams about being different while resisting actual change. Change would feel like admitting that his previous identity was wrong and risking other people's judgment. He can dislike the identity he has and still cling to it. These imagined lives give him relief without requiring that risk.
+
+He does not deliberately formulate all of this as a psychological strategy. He naturally listens, imagines, and takes refuge in other roles without asking himself why. He has at most a limited awareness of the function those habits serve. The explanation here describes that function, not thoughts he routinely articulates to himself.
+
+### Work as Avoidance
+
+When insecure or under exceptional strain, Meursault often works harder and returns to his supporters' agreement. He fills his attention with Succession work so that he has less room for the doubts and painful thoughts he does not want to face. The movement's productivity can effectively double during such periods; this describes the intensity of the response rather than a precise operational statistic. More work is not proof that he has resolved what troubles him.
+
+### The Church Visit and Social Mirroring
+
+On a separate mission, while other Succession members are elsewhere, Meursault buys local clothes and walks among people who do not recognize him as their leader. He stops to listen to preaching at a local church. Its god belongs to the fictional setting, not Christianity.
+
+When people engage him, he quietly agrees and mirrors their behavior. He does not genuinely adopt their faith or independently reason himself into all their beliefs. He also does not invent a rich set of opinions from the congregation's perspective. He avoids saying much beyond agreement because disagreement might invite questions he fears he cannot answer or expose personal values he cannot defend.
+
+This chameleon-like behavior is context-dependent. He can stand his ground when defending the Succession. Alone, unrecognized, and seeking escape from his usual role, he can instead shelter in the identity accepted by the people around him. His outward assent is therefore not evidence of a stable religious conversion.
+
 ## Glyph's Anti-Demi-Human Policy
 
 Glyph is strongly anti-demi-human in the period described. Its troops' treatment of settlements forms the immediate political environment of Meursault's childhood and adolescence.
@@ -176,7 +226,7 @@ He believes that presenting himself as one of the oppressed gives him greater sy
 
 He remains biologically human. His identification with his adoptive community is genuine; the public claim about his biology is not.
 
-Which early companions know the truth, and who later believes his claim, remain unspecified.
+During his leadership he conceals his humanity from those around him with a convincing wolf-ear headband. His fear of losing that disguise and belonging is described in [the headband episode](#the-wolf-ear-headband).
 
 ## Melissa's Last Journey — Meursault Approximately Eighteen
 
@@ -462,7 +512,21 @@ Morgan's permission is part of this particular arrangement. It is not a statemen
 
 Cecily's demand that he look around at Morgan makes him confront the injured and dead on both sides, including demi-humans he claims to protect. These are consequences of his own methods. The recognition starts his change; it is not an instant replacement of his habits or an erasure of his earlier responsibility.
 
+His arrest also brings a severe identity crisis. The collapse of the role he has defended makes it difficult to hide from the questions that role protected him against.
+
 At Glasgow, he eventually gains more freedom to move around the headquarters and befriends **[Gordopp](./gordopp.md)**, an S-rank creature that communicates concepts directly rather than speaking a human language. As their conversations continue, Meursault opens up about how he really judges right and wrong. Gordopp repeatedly and directly challenges the flaws he has avoided facing. The blunt exchanges described here are summaries of their meaning, not newly supplied verbatim dialogue.
+
+### Why He Opens Up to Gordopp
+
+Gordopp can read minds, but Meursault desperately asks it not to read his. It respects the request and instead asks him to be honest about what is happening. Their early conversations do not immediately reach the cause. Only when he tells Gordopp about Melissa's death does it fully understand the experience behind his reasoning and the division into sides.
+
+The creature's nature helps him speak. Imagining other people judging him brings back the nightmare image of huge humans laughing over Melissa's body. Gordopp is not human and does not match that frightening image, so he does not experience the same fear of judgment with it. He also knows it could read his mind if it chose, making concealment seem less secure. That knowledge helps prompt disclosure; it does not mean Gordopp ignores his boundary or secretly reads what he withholds.
+
+### From Sides to Suffering
+
+The key change Gordopp helps him make is to stop evaluating an incident mainly as demi-humans versus anti-demi-humans. It asks him to consider an innocent person and someone causing suffering, regardless of their side. That change lets him examine harm without first deciding that his group's identity guarantees the moral verdict.
+
+This is connected to, but distinct from, rejecting punishment as a source of moral truth. He has to question both the argument that lets him declare himself right and the group narrative that shields it. He initially continues defending his old reasoning. Reaching the source of it through honest disclosure makes sustained change possible; it does not make him immediately willing or able to change every habit.
 
 Over time he accepts that he cannot make an act wrong by punishing someone, or establish his own righteousness simply by becoming the punisher. He does not preserve the old framework as secretly correct while deciding to use a more convenient one. He increasingly admits that it was wrong and acknowledges his past wrongdoing without hiding behind its justification.
 

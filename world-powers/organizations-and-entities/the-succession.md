@@ -30,7 +30,7 @@ When establishing the Succession, Meursault begins claiming to be demi-human.
 
 He does so because he believes that being perceived as one of the oppressed gives him greater symbolic authority.
 
-The claim is false. Which participants know his actual biology remains unspecified.
+The claim is false. He wears a convincing wolf-ear headband and conceals his humanity from the people around him. Losing it provokes severe fear of judgment and exclusion, leading him to hide beneath his hood and neglect duties while seeking a replacement. See [the headband episode](../../other-characters/meursault.md#the-wolf-ear-headband).
 
 ## Demon Guerrillas and Later Mercenaries
 
@@ -50,7 +50,7 @@ The deaths and retaliation in Meursault's history precede an increasingly violen
 
 The Succession moves through protests, confrontations, and attacks on governments and nations that persecute demi-humans. It causes fear and destruction while demanding freedom and policy changes.
 
-Meursault presents consequences for persecutors as necessary. His reasoning goes beyond deterrence: he treats punishment as what establishes that an act was wrong, and impunity as a verdict that it was right. By becoming the punishment, he tries to force his preferred moral verdict into existence. His own violence then reinforces his belief that the target was wrong and he was justified. He partly recognizes the flaws but resists confronting them because the framework protects his identity. See [his former framework](../../other-characters/meursault.md#his-former-framework-punishment-makes-the-wrong) and [his later change with Gordopp](../../other-characters/meursault.md#gradual-change-and-gordopp). This describes Meursault's thinking, not a proven belief of every Succession member or of Oro.
+Meursault presents consequences for persecutors as necessary. His reasoning goes beyond deterrence: he treats punishment as what establishes that an act was wrong, and impunity as a verdict that it was right. By becoming the punishment, he tries to force his preferred moral verdict into existence. His own violence then reinforces his belief that the target was wrong and he was justified. He partly recognizes the flaws but resists confronting them because the framework protects his identity. See [his former framework](../../other-characters/meursault.md#his-former-framework-punishment-makes-the-wrong) and [his later change with Gordopp](../../other-characters/meursault.md#gradual-change-and-gordopp). This is Meursault's private justification, not the doctrine he teaches his followers. He fears exposing it to criticism. Publicly he emphasizes a simpler division between the good demi-human side and its anti-demi-human enemies. Followers' reinforcement creates an echo chamber he can shelter behind when challenged. See [his public message and private framework](../../other-characters/meursault.md#his-private-framework-and-his-public-message). Neither account establishes identical beliefs among every member or attributes Meursault's private reasoning to Oro.
 
 Some original members leave because they cannot support the methods. New members and mercenaries join, changing the movement's composition.
 
