@@ -15,3 +15,11 @@ As Meursault opens up at Glasgow, Gordopp repeatedly confronts his belief that p
 Meursault eventually accepts the criticism, but applying a different approach remains difficult. Gordopp often sits on his shoulder and points out his returns to the old thinking. He learns to pause and ask how his actions affect people and what suffering they cause, rather than using punishment as proof of moral truth. Repeated conversations and corrections help him become less attached to the old framework and more able to acknowledge his wrongdoing honestly.
 
 Gordopp communicates these challenges as concepts, not newly established spoken human dialogue. See [Meursault's full development](./meursault.md#gradual-change-and-gordopp).
+
+## Respecting Meursault's Boundary and Understanding Melissa's Death
+
+Gordopp can read minds, but Meursault desperately asks it not to read his. It honors that boundary and asks him to speak honestly instead. It does not fully understand the source of his group-based reasoning until he voluntarily describes Melissa's death.
+
+Meursault associates anticipated judgment with his nightmares of exaggerated, towering humans laughing over Melissa's body. Gordopp's nonhuman form does not fit that image, making disclosure feel safer. Knowing it could read his mind also makes him feel that hiding indefinitely would be difficult, though it does not actually violate his request.
+
+Once it understands, Gordopp helps him replace demi-human versus anti-demi-human judgments with attention to an innocent person and the person causing suffering, regardless of side. This work accompanies his struggle to abandon punishment-based morality. His identity crisis, reluctance, and repeated corrections are detailed in [Meursault's entry](./meursault.md#why-he-opens-up-to-gordopp). The conversations unfold over time; they are not a single cure for his distress.
