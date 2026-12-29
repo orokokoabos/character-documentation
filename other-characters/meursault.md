@@ -66,11 +66,21 @@ Followers repeat and reinforce the claim that the movement's opponents are wrong
 
 ### The Wolf-Ear Headband
 
-His claim to be demi-human is also a practical disguise. He wears a carefully made wolf-ear headband convincing enough that people cannot tell it is false. During his leadership, the people around him do not know that he is biologically human.
+His claim to be demi-human is also a practical disguise. He wears a carefully made wolf-ear headband convincing enough that people cannot tell it is false. Most later followers do not know that he is biologically human. The original companions from Melissa's village already know; some keep his secret, while others have left the movement.
 
 On one occasion he loses the headband and keeps his hood up to hide the absence of ears. His main fear is not a calculation that the organization will collapse if its leader is exposed as a liar. He fears being judged and rejected as someone who is not one of them. Belonging to the demi-human side is part of the identity he is protecting.
 
 He becomes intensely anxious and vigilant, neglecting leadership duties and other missions to find a replacement. He cannot sleep because someone might enter and discover the missing ears. This is genuinely one of the most frightening episodes of his life. Eventually he obtains another headband.
+
+### Original Companions Who Know the Truth
+
+Some demi-humans who left Melissa's village with Meursault later leave the movement. They know he is human, and he becomes frightened that they might expose his new public identity. He does not want to hurt them, but wants some way to keep them from revealing it. He cannot get hold of them to secure that silence. Every day he worries in the background that today or tomorrow might be the day they tell someone. This fear does not establish that they actually threaten to expose him.
+
+Those who stay are people he loves as family and confides in to a degree. They keep his biological identity secret. Even with them, he does not disclose his punishment-based account of right and wrong: being challenged by the people closest to him would be especially painful.
+
+Love and trust coexist with insecurity. He becomes more of a people-pleaser around these companions, trying to remain on their good side because they could reveal the secret. From time to time he checks whether they have told anyone. He disguises the question as ordinary conversation, perhaps introducing a similar situation and steering the discussion until he can ask naturally. They can still tell what he really wants to know.
+
+These relationships qualify the claim that nobody around him knows he is human. The concealment belongs to the identity he develops as the movement expands, not to his whole history or every original companion.
 
 ### Music, Daydreams, and Other Lives
 
@@ -228,13 +238,13 @@ These original guerrilla fighters should not automatically be treated as identic
 
 ### His Public Claim
 
-When Meursault establishes the Succession, he begins publicly claiming that he is demi-human.
+Meursault is openly human among the original companions from Melissa's village, and he enters Jakob's village as a human. At that point he has not fully developed his later us-versus-them identity: his anger is directed more at particular perpetrators and people like them. As the movement grows, the sharper division into sides develops, and he begins publicly presenting himself as demi-human.
 
 He believes that presenting himself as one of the oppressed gives him greater symbolic power than presenting himself as a human acting on their behalf.
 
 He remains biologically human. His identification with his adoptive community is genuine; the public claim about his biology is not.
 
-During his leadership he conceals his humanity from those around him with a convincing wolf-ear headband. His fear of losing that disguise and belonging is described in [the headband episode](#the-wolf-ear-headband).
+During his later leadership he conceals his humanity from most followers with a convincing wolf-ear headband. The original companions are an exception because they knew him before the disguise. His fear of losing that disguise and belonging is described in [the headband episode](#the-wolf-ear-headband).
 
 ## Melissa's Last Journey — Meursault Approximately Eighteen
 

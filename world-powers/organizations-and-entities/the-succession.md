@@ -26,11 +26,11 @@ Membership is initially voluntary. Groups and individuals can accompany the comm
 
 ### Public Identity of the Founder
 
-When establishing the Succession, Meursault begins claiming to be demi-human.
+Meursault is openly human among the original companions from Melissa's village. As the movement expands and his us-versus-them identity develops, he begins publicly presenting himself as demi-human.
 
 He does so because he believes that being perceived as one of the oppressed gives him greater symbolic authority.
 
-The claim is false. He wears a convincing wolf-ear headband and conceals his humanity from the people around him. Losing it provokes severe fear of judgment and exclusion, leading him to hide beneath his hood and neglect duties while seeking a replacement. See [the headband episode](../../other-characters/meursault.md#the-wolf-ear-headband).
+The claim is false. He wears a convincing wolf-ear headband and conceals his humanity from most later followers. His original companions already know. Those who remain keep his secret; he fears exposure by those who leave, cannot get hold of them, and worries about it daily. He loves the remaining companions as family but seeks their approval and indirectly checks whether they have told anyone. Even they are not trusted with his private punishment-based moral framework. Losing it provokes severe fear of judgment and exclusion, leading him to hide beneath his hood and neglect duties while seeking a replacement. See [the headband episode](../../other-characters/meursault.md#the-wolf-ear-headband).
 
 ## Demon Guerrillas and Later Mercenaries
 
