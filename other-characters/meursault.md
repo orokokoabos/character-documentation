@@ -82,6 +82,14 @@ He daydreams about being different while resisting actual change. Change would f
 
 He does not deliberately formulate all of this as a psychological strategy. He naturally listens, imagines, and takes refuge in other roles without asking himself why. He has at most a limited awareness of the function those habits serve. The explanation here describes that function, not thoughts he routinely articulates to himself.
 
+### Ambition Within Expected Approval
+
+Meursault is highly ambitious, but his ambition operates within the bounds of what he expects other people to accept. He wants to achieve a great deal while believing that others will agree with what he is doing. Anticipated judgment and rejection constrain which ambitions he is willing to pursue.
+
+These are the limits of expected social approval, not necessarily limits on violence or harm. His supporters may approve of actions that outsiders condemn. Their agreement can therefore give him room to be ambitious without making him comfortable exposing his private reasoning or risking the identity he protects.
+
+This is distinct from working harder when distressed: overwork describes how he avoids painful thoughts, while approval-bound ambition describes the conditions under which he feels able to pursue a goal.
+
 ### Work as Avoidance
 
 When insecure or under exceptional strain, Meursault often works harder and returns to his supporters' agreement. He fills his attention with Succession work so that he has less room for the doubts and painful thoughts he does not want to face. The movement's productivity can effectively double during such periods; this describes the intensity of the response rather than a precise operational statistic. More work is not proof that he has resolved what troubles him.
