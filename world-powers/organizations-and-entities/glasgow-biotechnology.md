@@ -95,3 +95,7 @@ The detailed conditions of that movement and the full account of [Gordopp](../..
 ## The Worldwide Appeal
 
 Before Leon's formal declaration of war, Glasgow deploys drones throughout the world to broadcast the World Government's plea for unity. The drones form screens in the sky, reaching remote Atlantean communities, mountain populations, and even Leon's headquarters. A separate librarian's concept-transmitting Art supplies understanding across languages; this is not merely drone translation technology. See [the broadcast](../../arcs/worldwide-broadcast-and-war-declaration.md).
+
+## Desert Branch and Kári's Earlier Mission
+
+Glasgow has a branch in the desert region associated with Anubari, where Katarina travels much later. [Kári](../../other-characters/kari.md#after-leaving-hrímey) helps that branch on one mission using the Law of the Sky's powers. This occurs before the Navy–Syndicate war and long before Katarina's Anubari story. The mission's objective has not yet been supplied.

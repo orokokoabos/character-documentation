@@ -61,3 +61,7 @@ Meursault's origin and Morgan are documented in [his character file](../other-ch
 [Unsui and Krishna's logging conflict](../other-characters/unsui.md) is documented in Unsui's character entry as supporting context for the later Morgan–Marveillan–Brishka coalition. Its exact place among all arcs remains unspecified.
 
 [The worldwide broadcast and declaration of war](./worldwide-broadcast-and-war-declaration.md) cover the appeal shortly before Leon's formal speech. They do not supply the complete final-war chronology.
+
+## Hrímey and the Law of the Sky
+
+[Hrímey — Kári's Arc](./hrimey.md) preserves the full supplied rough account, its ancient background, conclusion, and supporting cast. [Kári's entry](../other-characters/kari.md) connects it to his later Glasgow mission and final-war role. His desert mission occurs before the Navy–Syndicate war; the island arc necessarily precedes that mission. Other intervening arcs remain unspecified.

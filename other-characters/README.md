@@ -24,3 +24,7 @@ Characters who need more information / we want to add more have folders, charact
 - [Jakob](./jakob.md#captain-of-unsuis-first-voyage): Unsui's captain, his crisis over kindness and guilt, and his unrecognized reunion with Meursault during wartime transport.
 - [Ondine](../world-powers/liskara.md#citizens-interpretation-and-ondine): Liskara's public advocate for reinterpreting scripture.
 - The unnamed Tarmi librarian's conceptual Art is described in [the worldwide broadcast](../arcs/worldwide-broadcast-and-war-declaration.md#understanding-without-a-shared-language).
+
+## Kári and Hrímey
+
+[Kári Einarsson](./kari.md) gains the Law of the Sky's powers, later assists Glasgow, recruits island guards for the war, and dies against Francesca and Salore. The [complete Hrímey account](../arcs/hrimey.md), including all supplied supporting-character notes, explains the island and his earlier development.
