@@ -331,7 +331,7 @@ Leon's movement regards Francesca as a savior and guiding figure.
 
 The opposing World Government regards her as an extraordinarily dangerous enemy associated with the anti-demi-human coalition.
 
-The World Government identifies her as **the Enemy of Humanity**, while Leon's movement glorifies her as **the Savior**.
+The World Government identifies her as **the Enemy of All Humankind**, while Leon's movement glorifies her as **the Savior**.
 
 Both sides assign Francesca major symbolic significance, but neither properly understands her personal motivations.
 
@@ -684,3 +684,7 @@ This is the famous speech by Leon thenight before the start of his full campaign
 This is for documents where Leon is very relevant, but we haven't included a link to every document Leon is in: [Biological Weapon Arc](../../arcs/leon-blueprint-pursuit-and-shipwreck.md)
 
 How he looks: [Leon's Apperance](./leon-appearance.md)
+
+## First Extermination Campaign: Available Account
+
+The [first campaign reference](./first-extermination-campaign.md) collects the established village burning and Leon's resulting collapse. The full sequence remains missing; the later [Kidlat and Cartuuz incident](./kidlat-and-cartuuz.md) is a separate event and must not be substituted for it.

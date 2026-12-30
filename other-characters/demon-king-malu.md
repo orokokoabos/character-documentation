@@ -1,6 +1,6 @@
 # Demon King Malu (The Original Demon King)
 
-Before the main events of the story, this is established history of the past. It is not directly shown in the story. Centuries ago, Malu existed and was the Original Demon King. This is like the classic demon king you see in fantasy, they waant to conquer everything etc.
+Before the main events of the story, this is established history of the past. It is not directly shown in the story. Thousands of years before the main story, Malu lived as the Original Demon King. His original reign is distinct from the roughly five-century interval between the main story and the sequel. This is like the classic demon king you see in fantasy, they waant to conquer everything etc.
 
 Malu is an evil for the sake of evil type of character, actively seeking out suffering. 
 
