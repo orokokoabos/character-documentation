@@ -114,7 +114,7 @@ The order is coercive: the heroes must defeat Francesca or their families will b
 
 The team tracks Francesca down and fights her. They lose.
 
-The detailed choreography, abilities, and individual exchanges of this battle have not yet been documented. This summary establishes the result and its consequences without supplying invented combat details.
+The detailed first battle, including its abilities, choreography, and established individual exchanges, is documented in [Gektor's character entry](../other-characters/gektor.md#first-battle-with-francesca). This overview summarizes the result and its consequences rather than repeating that account.
 
 Gektor is the team's only surviving member. He is so severely injured that Francesca believes he is probably dead and leaves him behind.
 

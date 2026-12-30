@@ -360,7 +360,7 @@ For the separate period and its available context, see the [Sequel Story](../../
 
 ### Counting Practitioners, Collective Users, and Arts
 
-That is not a count of four individual people, nor a limit of four distinct Liberated Arts.
+Individual practitioners, a group jointly executing one Art, and the number of distinct Arts are different counts. The collective sealing implementation must not be counted as one individual practitioner, and the examples in this reference do not establish a fixed upper limit on Liberated Arts.
 
 In the main story, Francesca and Malu each have one art. In the sequel, both become capable of multiple Supreme Arts, including multiple Liberated Arts. Their sequel capabilities must not be attributed to their earlier main-story versions.
 

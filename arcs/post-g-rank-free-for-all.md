@@ -190,7 +190,7 @@ Leon's regime portrays her as its savior, its guiding figure, and the extraordin
 
 The opposing coalition consequently interprets Francesca as one of the principal sources of the regime's power and legitimacy.
 
-Where Leon's followers regard her as **the Savior**, the World Government regards her as **the Enemy of Humanity**.
+Where Leon's followers regard her as **the Savior**, the World Government regards her as **the Enemy of All Humankind**.
 
 The opposing coalition considers Francesca an exceptionally dangerous individual whose continued presence represents an enormous threat.
 
@@ -266,6 +266,6 @@ The political movements and international conflict have causes extending far bey
 
 ## Leon's First Extermination Campaign — The Forest Near His Home
 
-Inside the folder containing Leon's character, you will see everything related to Leon, including the extermination campaign, it is better to read all the material, and hyperlinks/links to other material in each file: [Leon's First Campaign](../other-characters/leon/)
+The [first campaign reference](../other-characters/leon/first-extermination-campaign.md) collects the established village burning and its aftermath. The complete campaign has not yet been supplied; the folder does not currently contain a full account.
 
 
