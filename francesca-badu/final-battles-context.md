@@ -48,3 +48,7 @@ After being resurrected in his own body, Malu kills every maintainer to obtain h
 The [worldwide broadcast](../arcs/worldwide-broadcast-and-war-declaration.md) precedes Leon's formal speech within roughly the same week. Resistance is initially fragmented. The appeal uses Glasgow's drones and a Tarmi librarian's concept-transmitting Art to ask the world to unite, calling Francesca **"The Enemy of All Humankind"**. The regime calls her **"The Savior of Humanity"**. Her excitement at being discussed does not make the world's belief that she is the mastermind correct.
 
 The Morgan–Marveillan–Brishka coalition grows from [the earlier logging dispute](../other-characters/unsui.md), and Jakob returns to captaining to transport southwestern troops, including Cecily's squad and Meursault, northeast. The Grand Navy has already faded away; its remnants are not a unified institutional participant.
+
+## Kári and the Hrímey Guard
+
+After the worldwide appeal, Kári returns to Hrímey with World Government personnel on Marveillan Alliance ships. His speech and, especially, government bribery bring a substantial contingent of island guards to the Northeast. Not all islanders want to participate, frustrating Kári. He later dies in a one-against-two fight against Francesca and Salore's spirit, returning the Sky powers to their source on Hrímey. See [his later role](../other-characters/kari.md#the-worldwide-appeal-and-return-to-hrímey). The separate main-story encounter must not be conflated with the sequel Leviathan fight.
