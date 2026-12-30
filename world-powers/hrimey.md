@@ -26,7 +26,7 @@ Its breathing later drove currents through coastal cracks that forced ships onto
 
 The three routes of influence must be distinguished:
 
-- Knowing what the ritual does and that it is real exposes a person to remote changes of thought, memory, and feeling by the Sky. Strong will can resist.
+- Understanding that the ritual transfers emotional trust and alters memories, and genuinely believing that it exists and works, exposes a person to remote changes of thought, memory, and feeling by the Sky. Strong will can resist. Complete technical understanding is not required.
 - A survivor's rescue memory can be altered when Hrafn consumes their rescuer, without the survivor knowing the ritual.
 - Swallowed white liquid grows inside Hrafn. Complete consumption permanently destroys him and lets the Sky control his body.
 
@@ -34,10 +34,10 @@ These are rules of this particular demonic ritual, not universal rules for all r
 
 ## After the Crisis
 
-Kári takes the Sky's air, wind, and pressure powers without taking its mind or the white liquid. The buried body and possessed bodies stop moving when the gate closes, but damaged memories do not automatically recover.
+Kári takes the Sky's air, wind, and pressure powers without taking its mind or the white liquid. The buried body and possessed bodies stop moving when the gate closes. The two consumed guards are dead, not recoverable hosts. Damaged memories do not automatically recover. Ordinary breathing and weather function without the Sky; it can influence and assist them but is not necessary for their existence.
 
 The assembly gains control of the heating system; implicated officials face proceedings. Seed losses force rationing, and former rose-growing rooms become food-growing space. Hildr gains the paid Guard post and gives trainees a route to report disappearances directly to the assembly.
 
 Kári's breathing still interacts with the buried wings when he is nearby, destabilizing the island's winds. Narrowing the passages endangers the gate holding back the liquid. A test at the reef establishes that leaving the wings' range restores steady wind, so he leaves to protect his home. Ordinary harsh weather remains; the reef-driving current is gone.
 
-He later returns with World Government personnel to recruit island guards. His eventual death against Francesca and Salore returns the powers to the Sky on Hrímey. See [Kári's later role](../other-characters/kari.md#the-worldwide-appeal-and-return-to-hrímey).
+He later returns with World Government personnel to recruit island guards, by which time better control makes the visit safe. His eventual death against Francesca and Salore returns the powers to the Sky on Hrímey. The story does not show or explore what happens there afterward. See [Kári's later role](../other-characters/kari.md#the-worldwide-appeal-and-return-to-hrímey).

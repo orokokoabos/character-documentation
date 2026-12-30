@@ -1,6 +1,6 @@
 # Kári Einarsson
 
-Kári, also written Kari, is a sixteen-year-old farmer on [Hrímey](../world-powers/hrimey.md). He is kind and observant but often waits for his best friend, trainee knight Hákon Bjarnarson, to confront problems. He likes maps, gossip, hot baths, making people laugh, and being useful once he begins a task. He dislikes being counted on beforehand and fears having to live beside people who dislike him.
+Kári, also written Kari, is a sixteen-year-old farmer on [Hrímey](../world-powers/hrimey.md). Before acquiring the Sky powers he is an ordinary, unranked person. He is kind and observant but often waits for his best friend, trainee knight Hákon Bjarnarson, to confront problems. He likes maps, gossip, hot baths, making people laugh, and being useful once he begins a task. He dislikes being counted on beforehand and fears having to live beside people who dislike him.
 
 The [complete rough arc account](../arcs/hrimey.md) preserves the investigation, the Law of the Sky's history, the island's supporting cast, and the aftermath in detail.
 
@@ -18,7 +18,7 @@ During the final underground rescue, Hákon helps evacuate people and tries to e
 
 While touching the feather, Kári shares the Sky's power. An old record establishes that on separation it remains with whoever is directing the air. Kári rejects the offered false memory of Hákon surviving and takes control of both air tunnels, reversing the shared breathing rhythm so the wing follows him.
 
-When he releases it, the air remains under his direction. He passes the gate and it closes. He has taken in the Law of the Sky's ability to sense and control air, wind, and pressure. The Sky's mind and white liquid remain underground. His powers are not ordinary mana-based magic. Their return to the Sky after his later death is separately established.
+When he releases it, the air remains under his direction. He passes the gate and it closes. He has taken in the Law of the Sky's ability to sense and control air, wind, and pressure. The Sky's mind and white liquid remain underground. His powers are not ordinary mana-based magic. Because Kári has assimilated the powers, the Sky no longer has them available to take them back from him. Their return after his later death is separately established.
 
 He unsuccessfully tries to restart Hákon's breathing. Moving lungs does not restore the dead. He later helps finish Hákon's blue funeral coat, with silver buttons outside and the familiar cloth loops inside. He remains angry about the stolen job as well as grieving. He keeps the forged withdrawal and feather drawing together so he can remember both his friend's wrongdoing and what they shared.
 
@@ -42,8 +42,10 @@ After the [worldwide broadcast](../arcs/worldwide-broadcast-and-war-declaration.
 
 They seek recruits from the Guard and other islanders. Some do not care about a conflict they have never heard of, having lived isolated lives. Kári is deeply disappointed and frustrated that his home community does not universally want to help when people will die.
 
-His speech contributes, but government bribery is especially important in persuading the Guard. They take many island guards to the Northeast to fight Leon's regime. The exact arrangements allowing his return without repeating the earlier wind disturbance remain unspecified.
+His speech contributes, but government bribery is especially important in persuading the Guard. They take many island guards to the Northeast to fight Leon's regime. By this return, better control and use of his powers let him visit without repeating the earlier uncontrolled wind disturbance.
 
 ## Death Against Francesca
 
-In the final main-story arcs, Kári fights Francesca and Salore's vengeful-spirit manifestation in a one-against-two confrontation. Even with the Sky powers he dies. The powers return to the Law of the Sky on Hrímey. The detailed fight has not yet been supplied.
+Before confronting her directly, Kári hides and uses the Sky powers to prevent Francesca from breathing while she fights other opponents. She continues fighting without taking a breath for roughly two hours. Kári becomes bewildered that she is not dying, abandons the wait, and attacks her directly. This is a main-story breath-holding feat, distinct from the oxygen independence she develops much later in the sequel.
+
+In the final main-story arcs, Kári fights Francesca and Salore's vengeful-spirit manifestation in a one-against-two confrontation. Even with the Sky powers he dies. The powers return to the Law of the Sky on Hrímey. What happens on Hrímey when the powers return is not shown or explored. The remaining details of the direct fight have not yet been supplied.

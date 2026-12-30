@@ -807,3 +807,10 @@ Before the ritual, the Sky was curious about things it couldn’t predict. It co
 After the ritual, it wanted to be present inside the moment before a living thing acted. It learned to keep that moment going by making people afraid to act without it. Each person it took over completely became as predictable to it as its own tongue.
 
 By the time Kári reaches it, the Sky has spent thousands of years trying to hear somebody else take a breath inside its body. It has almost forgotten how to let them.
+## Subsequent Clarifications
+
+- Exposure requires understanding that this ritual transfers emotional trust and alters memories, together with genuine belief that the process exists and works. Technical mastery of the ritual is unnecessary. This condition is separate from being affected by a stolen rescue memory without knowing the ritual.
+- The two guards fully consumed by the white liquid are dead.
+- The Sky can influence and assist breathing and weather, but neither depends on its existence; they also functioned before it existed.
+- Before taking the Sky powers, Kári is an ordinary, unranked person. After assimilation the Sky does not retain those powers to reclaim them from him.
+- Better control of the powers enables his later wartime return to Hrímey. Their return to the Sky after his death is established, but its effects on the island are not shown or explored.
