@@ -312,7 +312,7 @@ This feat belongs specifically to that version of Francesca under the circumstan
 
 The breakthrough does not mean that she already knows the origin of mana, the external sphere, or the Researcher. Her full discovery of the mana system remains a sequel development.
 
-### Malu: Immediate Replication
+### Malu: Immediate Independent Creation
 
 In Malu's original era, Supreme Arts did not exist. He has never encountered the technique before witnessing Francesca's Liberated Art.
 
@@ -321,6 +321,8 @@ He nevertheless understands what she has done and immediately creates his own Li
 The first two Liberated Arts are thus invented within one confrontation: Francesca produces an unprecedented advancement beyond the already exceptional ordinary Supreme Art, and Malu grasps and reproduces the principle on the spot.
 
 Francesca's Art locks a completely accurate calculated outcome into a predetermined sequence while leaving her free to act; Malu's divides space itself wherever he wills a division. The law directly halves the chosen space, independent of physical force, attack energy, or the durability of anything occupying it. The precision requirement, divergent external events, and actual exchanges are documented in [the main-story fight](../../arcs/endgame-francesca-vs-malu.md), rather than treating the laws as ordinary jurisdictional effects.
+
+Malu does not copy Francesca's Art. Without the Eyes of Epiphany, he cannot see the mana particles or instructions behind it. He sees that an Art without a jurisdiction is possible and builds his own from his existing mastery. Reproducing a similar effect this way does not reproduce the original's exact structure or specificity. This differs from Francesca's blueprint method, which works from the structure the Eyes reveal.
 
 ### Collective Reconstruction and Francesca's Imprisonment
 

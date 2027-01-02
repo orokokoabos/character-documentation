@@ -26,7 +26,7 @@ Her first serious moral analysis and reconstruction of Leon's thinking happen wi
 
 This is an author-established display of exceptional intelligence, not a numerical comparison with historical philosophers. Francesca is intended as the foremost intellect among the principal active characters, with Malu a close peer. The Researcher's status is separately defined and is not a competition Francesca can win through this ranking.
 
-Her ordinary main-story combat scale remains at the high end of G rank. She develops the first Liberated Supreme Art in the final fight against Malu through Orca. She casts through Salore's magical spirit manifestation rather than through her own body. The [endgame fight](../arcs/endgame-francesca-vs-malu.md) supplies that discovery, its limits, and Malu's immediate replication.
+Her ordinary main-story combat scale remains at the high end of G rank. She develops the first Liberated Supreme Art in the final fight against Malu through Orca. She casts through Salore's magical spirit manifestation rather than through her own body. The [endgame fight](../arcs/endgame-francesca-vs-malu.md) supplies that discovery, its limits, and Malu's immediate creation of his own.
 
 ## Sequel and Franchise Ending
 

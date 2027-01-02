@@ -247,7 +247,7 @@ After returning to her own body, Francesca grabs Malu by the neck and drives him
 
 ## Malu Reseals Francesca and She Escapes
 
-Malu abandons the rematch and copies the Supreme Art that sealed Francesca centuries earlier. It works immediately, sending her back into the In-Between. The In-Between is an actual separate dimension of the setting, not a construct made of mana. The Art sends her there; it does not create the dimension.
+Malu abandons the rematch and creates his own version of the Supreme Art that sealed Francesca centuries earlier. He does not copy its underlying structure: he cannot see it without the Eyes of Epiphany. He builds an Art with the same effect from his own mastery of mana. It works immediately, sending her back into the In-Between. The In-Between is an actual separate dimension of the setting, not a construct made of mana. The Art sends her there; it does not create the dimension.
 
 Francesca combines her firsthand familiarity with the In-Between, her new perception of spacetime and dimensions, and what she learned from watching Malu's cut against the Salore clones. Casting through Salore, she combines several effects in her fist:
 

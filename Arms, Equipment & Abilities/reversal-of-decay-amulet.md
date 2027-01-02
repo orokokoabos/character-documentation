@@ -16,9 +16,11 @@ The object need not possess a genuine conscious personality to imitate the reque
 
 ## Francesca's Scroll and Continuous Healing
 
-Francesca devises her own version of Decay, inscribes it on a scroll, reverses the spell, and fits the scroll to the continuously supplied amulet. Wearing it keeps the reversal running. She develops one of the strongest healing effects in the setting's history without becoming a conventional spellcaster.
+Francesca devises her own version of Decay, inscribes it on a scroll, reverses the spell, and fits the scroll to the continuously supplied amulet. The reversal then runs continuously. She develops one of the strongest healing effects in the setting's history without becoming a conventional spellcaster.
 
 The ordinary Decay she learned from Alexander keeps deteriorating a target until it is gone. His reversal rebuilds it. Her revised definition broadens what can count as decay, allowing restoration far beyond the original physical healing.
+
+Applying the scroll uses it up. Its law now operates through the amulet, and no physical scroll remains to be stolen, read, or duplicated.
 
 ## Design Effort and Specificity
 
@@ -35,6 +37,12 @@ Someone attempting it would need to:
 3. Construct a spell whose law is sufficiently specific to take precedence over the restoration it is meant to disable.
 
 This builds on mana's ability to rewrite reality when shaped appropriately. Francesca is the only person established to figure out the underlying system by the end of the sequel. That does not establish that she, or anyone else, has used this approach to disable the amulet. See [Supreme Arts](./magic/supreme-arts.md#specificity-and-physical-force) for the distinction between an ordinary clash of force and a conflict between magical laws.
+
+## Removal or Theft
+
+Francesca's law is written specifically for her. The amulet therefore keeps restoring her even when she is not wearing it. Someone who takes it cannot redirect the healing to themselves, because the law still applies to Francesca. Changing its target would require a law specific enough to override hers.
+
+If removed, the amulet eventually disappears and remanifests around her neck. How long this takes has not been specified.
 
 ## A Finite Supply Without a Temporal Refill Gap
 
@@ -78,7 +86,7 @@ Descriptions such as “200%” mean exceeding her body's safe limits, not a for
 
 She also overcomes the psychological barrier of pain: threatened pain no longer frightens her into stopping. In the main-story fight with Malu, she deliberately destroys and regenerates her head to reset her exhausted brain after using her Supreme Art. It is her first use of that reset, not an action she has routinely performed throughout earlier arcs.
 
-Malu immediately learns a comparable physical healing and reset technique by observing her. His newly learned regeneration exceeds other historical healing, including Alexander's, but does **not** reproduce the full conceptual scope of her amulet.
+Malu immediately learns a comparable physical healing and reset technique by observing her. His newly learned regeneration exceeds other historical healing, including Alexander's, but does **not** reproduce the full conceptual scope of her amulet. He builds his own healing from what he observes rather than copying her law, so he does not gain its specificity.
 
 See [the endgame confrontation](../arcs/endgame-francesca-vs-malu.md) for the observed attacks, regeneration, and timing.
 
